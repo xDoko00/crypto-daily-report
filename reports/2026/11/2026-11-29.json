@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-29",
+  "language": "tr",
+  "title": "29 Kasım 2026, Pazar",
+  "publishedAt": "2026-11-29T07:50:43+03:00",
+  "updatedAt": "2026-11-29T07:50:43+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-11-29T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 59262,
+        "change24h": -1.188082817883575
+      },
+      "ETH": {
+        "priceUsd": 1642.38,
+        "change24h": -1.2193117603316934
+      },
+      "SOL": {
+        "priceUsd": 70.31,
+        "change24h": -1.78655937289129
+      },
+      "BNB": {
+        "priceUsd": 550.42,
+        "change24h": -0.7545735029538687
+      },
+      "XRP": {
+        "priceUsd": 0.932431,
+        "change24h": -1.6079207718487636
+      }
+    },
+    "btcDominance": 57.731574405242455,
+    "ethDominance": 9.718431488935662,
+    "totalMarketCapUsd": 2058673111427.4958,
+    "volume24hUsd": 41433920214.38786,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 11,
+      "label": "Aşırı Korku",
+      "previousValue": 10,
+      "weekAgoValue": 11
+    }
+  },
+  "brief": {
+    "mood": "Riskli",
+    "why": "Kasım ayında ABD spot Bitcoin ETF'lerinden kayıt kıran 5,39 milyar dolarlık net çıkış ve Fed'in Aralık toplantısında faiz artışına neredeyse kesin gözüyle bakılması risk iştahını bastırdı; hafta sonu düşük likiditede bu baskı sürdü.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "OPEC+ 2027 üretim çerçevesi toplantısı"
+      },
+      {
+        "timeTr": null,
+        "title": "Hürmüz Boğazı'nda yeni tanker saldırıları"
+      },
+      {
+        "timeTr": null,
+        "title": "Kripto opsiyon vade sonu baskısı"
+      }
+    ],
+    "mainRisk": "Hürmüz Boğazı'ndaki tanker ve mayın saldırılarının tırmanması petrol fiyatlarını ve genel risk iştahını daha da bozabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Fed'in Aralık toplantısı öncesi faiz artış ihtimalinin %91'den değişip değişmeyeceği",
+        "outcome": "İhtimal yükseldi; CME FedWatch verilerine göre %98-99 bandına çıktı, isabet kaydedildi."
+      },
+      {
+        "item": "Bitcoin ETF'lerinde kasım ayı çıkışlarının ay sonunda 5,39 milyar doları aşıp aşmayacağı",
+        "outcome": "Aşmadı, tam o seviyede kaldı; kasım net çıkışı 5,39 milyar dolarla rekor kırarak kapandı."
+      },
+      {
+        "item": "Hürmüz Boğazı'ndaki tanker saldırılarının tırmanıp tırmanmayacağı ve petrol fiyatlarına etkisi",
+        "outcome": "Tırmandı; 28 Kasım'da yeni mayın saldırıları bildirildi, bölgedeki gerginlik petrolü haftalık bazda yukarı taşıdı."
+      },
+      {
+        "item": "Bitcoin'in hafta sonu düşük likiditede 58.000-60.000 dolar bandını koruyup korumayacağı",
+        "outcome": "Bandı korudu; fiyat 58.935-60.266 dolar aralığında kaldı."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Bitcoin ETF'lerinde kasımda rekor çıkış",
+        "summary": "ABD spot Bitcoin ETF'lerinden kasım ayında net 5,39 milyar dolar çıkış oldu; bu, Ocak 2024 lansmanlarından bu yana görülen en büyük aylık çıkış ve haziran rekorunu yüzde 20 geçti.",
+        "source": {
+          "url": "https://www.cryptopolitan.com/bitcoin-etf-november-outflows-5-39b/",
+          "title": "November bitcoin ETF outflows reach $5.39B, 20% past June's record",
+          "publisher": "Cryptopolitan"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "Fed'de Aralık faiz artışı neredeyse kesinleşti",
+        "summary": "CME FedWatch verilerine göre Fed'in 9 Aralık toplantısında 25 baz puanlık faiz artışı ihtimali yüzde 98-99'a yükseldi; beklentiyi aşan ekim TÜFE verisi ve şahin Fed açıklamaları bu artışı tetikledi.",
+        "source": {
+          "url": "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
+          "title": "Bitcoin ETFs Are Bleeding Cash and the Fed Is Unlikely to Help",
+          "publisher": "CoinDesk"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Hürmüz Boğazı'nda yeni mayın saldırısı",
+        "summary": "İran donanması, 28 Kasım'da bir petrol tankerinin yetkisiz bir rotada Hürmüz Boğazı'nı geçmeye çalışırken mayına çarpıp alev aldığını bildirdi; bölgede son günlerde çift vuruş taktiğiyle birden fazla gemi hedef alındı.",
+        "source": {
+          "url": "https://www.jpost.com/middle-east/iran-news/article-916328",
+          "title": "IRGC: Oil tanker hits naval mine while attempting to transit Strait of Hormuz",
+          "publisher": "The Jerusalem Post"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "MSCI, Strategy ve Metaplanet'i endeksten çıkarıyor",
+        "summary": "MSCI, 1 Aralık'ta Strategy'yi ABD endeksinden, Metaplanet'i Japonya küçük ölçek endeksinden çıkaracağını onayladı; JPMorgan pasif fonlardan kaynaklanabilecek olası çıkışı 8,8 milyar dolar olarak hesaplıyor.",
+        "source": {
+          "url": "https://financefeeds.com/msci-to-remove-strategy-and-metaplanet-from-indexes-as-potential-mstr-outflows-reach-8-8-billion/",
+          "title": "MSCI to Remove Strategy and Metaplanet From Indexes as Potential MSTR Outflows Reach $8.8 Billion",
+          "publisher": "FinanceFeeds"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Binance SAFU fonunda BTC-USDC takası",
+        "summary": "Binance, güvenlik fonu SAFU'ya 500 milyon USDC ekleyip karşılığında 7.500 BTC'yi kendi hazinesine geri çekti; şirket bu adımı düzenleyici gereklilik ve fonun istikrarını artırma amacıyla açıkladı.",
+        "source": {
+          "url": "https://crypto.news/binance-safu-500-million-usdc-7500-btc/",
+          "title": "Binance to add 500 million USDC to SAFU, move 7,500 BTC",
+          "publisher": "crypto.news"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": null,
+        "title": "OPEC+ 21 üye toplantısı: 2027 üretim çerçevesi"
+      },
+      {
+        "timeTr": null,
+        "title": "Hürmüz Boğazı güvenlik durumunun takibi"
+      },
+      {
+        "timeTr": null,
+        "title": "Kripto vadeli ve opsiyon vade sonu etkisi"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin ETF akış verilerinin güncellenmesi"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Hürmüz Boğazı'ndaki saldırıların tırmanması petrol fiyatlarını ve risk iştahını baskılayabilir.",
+      "Fed'in Aralık'ta faiz artırması riskli varlıklarda ek satış baskısı yaratabilir.",
+      "ETF çıkışlarının sürmesi kurumsal güven kaybını derinleştirebilir."
+    ]
+  },
+  "followUps": [
+    "OPEC+'nin 2027 üretim çerçevesi kararının petrol fiyatına etkisi",
+    "Hürmüz Boğazı'ndaki saldırıların yeni bir tırmanma dalgasına dönüşüp dönüşmeyeceği",
+    "Bitcoin ETF çıkış serisinin aralık başında da sürüp sürmeyeceği",
+    "MSCI'nin endeks çıkarma kararının 1 Aralık'ta Strategy ve Metaplanet hisselerinde satış baskısı yaratıp yaratmayacağı"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cryptopolitan.com/bitcoin-etf-november-outflows-5-39b/",
+      "title": "November bitcoin ETF outflows reach $5.39B, 20% past June's record",
+      "publisher": "Cryptopolitan"
+    },
+    {
+      "url": "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
+      "title": "Bitcoin ETFs Are Bleeding Cash and the Fed Is Unlikely to Help",
+      "publisher": "CoinDesk"
+    },
+    {
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916328",
+      "title": "IRGC: Oil tanker hits naval mine while attempting to transit Strait of Hormuz",
+      "publisher": "The Jerusalem Post"
+    },
+    {
+      "url": "https://financefeeds.com/msci-to-remove-strategy-and-metaplanet-from-indexes-as-potential-mstr-outflows-reach-8-8-billion/",
+      "title": "MSCI to Remove Strategy and Metaplanet From Indexes as Potential MSTR Outflows Reach $8.8 Billion",
+      "publisher": "FinanceFeeds"
+    },
+    {
+      "url": "https://crypto.news/binance-safu-500-million-usdc-7500-btc/",
+      "title": "Binance to add 500 million USDC to SAFU, move 7,500 BTC",
+      "publisher": "crypto.news"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
