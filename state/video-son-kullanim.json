@@ -1,25 +1,23 @@
 {
  "kanca-sabah": {
-  "gun": "2026-11-29",
-  "onceki": "sabah-sehir/sabah-sehir-03.mp4",
+  "gun": "2026-11-30",
+  "onceki": "sabah-sehir/sabah-sehir-01.mp4",
   "secilen": [
-   "sabah-sehir/sabah-sehir-01.mp4"
+   "istanbul-sabah/istanbul-sabah-01.mp4"
   ]
  },
  "piyasa-dusus": {
-  "gun": "2026-11-29",
+  "gun": "2026-11-30",
   "onceki": "piyasa-dusus/piyasa-dusus-02.mp4",
   "secilen": [
-   "piyasa-dusus/piyasa-dusus-03.mp4",
-   "piyasa-dusus/piyasa-dusus-01.mp4",
-   "piyasa-dusus/piyasa-dusus-02.mp4"
+   "piyasa-dusus/piyasa-dusus-03.mp4"
   ]
  },
  "hack-guvenlik": {
-  "gun": "2026-11-16",
-  "onceki": "hack-guvenlik/hack-guvenlik-02.mp4",
+  "gun": "2026-11-30",
+  "onceki": "hack-guvenlik/hack-guvenlik-01.mp4",
   "secilen": [
-   "hack-guvenlik/hack-guvenlik-01.mp4"
+   "hack-guvenlik/hack-guvenlik-02.mp4"
   ]
  },
  "borsa-islem-masasi": {
@@ -30,25 +28,25 @@
   ]
  },
  "takvim-veri": {
-  "gun": "2026-11-29",
-  "onceki": "takvim-veri/takvim-veri-04.mp4",
+  "gun": "2026-11-30",
+  "onceki": "takvim-veri/takvim-veri-01.mp4",
   "secilen": [
-   "takvim-veri/takvim-veri-01.mp4"
+   "takvim-veri/takvim-veri-02.mp4"
   ]
  },
  "kapanis": {
-  "gun": "2026-11-29",
-  "onceki": "kapanis/kapanis-04.mp4",
+  "gun": "2026-11-30",
+  "onceki": "kapanis/kapanis-01.mp4",
   "secilen": [
-   "kapanis/kapanis-01.mp4"
+   "kapanis/kapanis-03.mp4"
   ]
  },
  "piyasa-yukselis": {
-  "gun": "2026-11-27",
-  "onceki": "piyasa-yukselis/piyasa-yukselis-04.mp4",
+  "gun": "2026-11-30",
+  "onceki": "piyasa-yukselis/piyasa-yukselis-02.mp4",
   "secilen": [
-   "piyasa-yukselis/piyasa-yukselis-01.mp4",
-   "piyasa-yukselis/piyasa-yukselis-02.mp4"
+   "piyasa-yukselis/piyasa-yukselis-03.mp4",
+   "piyasa-yukselis/piyasa-yukselis-04.mp4"
   ]
  },
  "fed-makro": {
@@ -59,10 +57,10 @@
   ]
  },
  "etf-kurumsal": {
-  "gun": "2026-11-29",
-  "onceki": "etf-kurumsal/etf-kurumsal-02.mp4",
+  "gun": "2026-11-30",
+  "onceki": "etf-kurumsal/etf-kurumsal-01.mp4",
   "secilen": [
-   "etf-kurumsal/etf-kurumsal-01.mp4"
+   "etf-kurumsal/etf-kurumsal-02.mp4"
   ]
  },
  "sakin-yatay": {
