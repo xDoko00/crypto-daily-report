@@ -1,143 +1,125 @@
 {
   "schemaVersion": 1,
-  "id": "2026-11-30",
+  "id": "2026-12-01",
   "language": "tr",
-  "title": "30 Kasım 2026, Pazartesi",
-  "publishedAt": "2026-11-30T07:50:58+03:00",
-  "updatedAt": "2026-11-30T07:50:58+03:00",
+  "title": "1 Aralık 2026, Salı",
+  "publishedAt": "2026-12-01T07:52:08+03:00",
+  "updatedAt": "2026-12-01T07:52:08+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-11-30T07:48:00+03:00",
+    "asOf": "2026-12-01T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 60276,
-        "change24h": 1.7010553770361587
+        "priceUsd": 60377,
+        "change24h": 0.15495467419314116
       },
       "ETH": {
-        "priceUsd": 1677.83,
-        "change24h": 2.147820288118919
+        "priceUsd": 1695.4,
+        "change24h": 1.036438141521938
       },
       "SOL": {
-        "priceUsd": 71.9,
-        "change24h": 2.2480122785504606
+        "priceUsd": 73.47,
+        "change24h": 2.150732012848548
       },
       "BNB": {
-        "priceUsd": 556.21,
-        "change24h": 1.0343951016841444
+        "priceUsd": 563.59,
+        "change24h": 1.3221673405406411
       },
       "XRP": {
-        "priceUsd": 0.94318,
-        "change24h": 1.1427038889252943
+        "priceUsd": 0.950738,
+        "change24h": 0.7344760348512369
       }
     },
-    "btcDominance": 58.65996977699859,
-    "ethDominance": 9.919038037226594,
-    "totalMarketCapUsd": 2062941642635.7302,
-    "volume24hUsd": 58808870364.617645,
+    "btcDominance": 57.72597270843638,
+    "ethDominance": 9.852208501636797,
+    "totalMarketCapUsd": 2100084886193.768,
+    "volume24hUsd": 78558078348.95,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 19,
+      "value": 12,
       "label": "Aşırı Korku",
-      "previousValue": 11,
+      "previousValue": 19,
       "weekAgoValue": 11
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Fiyatlardaki toparlanma, hafta boyunca aşırı satılan pozisyonlarda kapanan açığa satışlardan ve ucuzlayan seviyelerden alım yapan yatırımcılardan geldi; buna karşın kurumsal ETF çıkışları ve Hürmüz'deki jeopolitik gerilim risk iştahını sınırlı tutuyor.",
+    "why": "Bitcoin, 2022'den beri en kötü Kasım ayını yaklaşık 58.000-60.000 dolar bandında tamamladıktan sonra dar bir aralıkta tutunuyor; MSCI'nin Strategy ve Metaplanet'i 1 Aralık itibarıyla endekslerinden çıkarması ve ETF çıkışlarının sürmesi satış baskısını canlı tutuyor.",
     "criticalEvents": [
+      {
+        "timeTr": "18:00",
+        "title": "ISM İmalat PMI verisi"
+      },
       {
         "timeTr": null,
         "title": "MSCI endeks çıkışı yürürlüğe giriyor"
-      },
-      {
-        "timeTr": null,
-        "title": "Hürmüz'de mayın girişimi engellendi"
-      },
-      {
-        "timeTr": null,
-        "title": "Kasım ayı kripto kapanışı"
       }
     ],
-    "mainRisk": "Hürmüz Boğazı'ndaki saldırıların tırmanması petrol fiyatlarını ve risk iştahını ani şekilde bozabilir."
+    "mainRisk": "MSCI endeks çıkışının tetikleyebileceği pasif fon satışı ile ETF çıkışlarının sürmesi, zaten zayıf olan talebi daha da bastırabilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "OPEC+'nin 2027 üretim çerçevesi kararının petrol fiyatına etkisi",
-        "outcome": "OPEC+ 2027 kotalarını belirlemeyi Haziran 2027'ye erteledi, mevcut üretim seviyeleri korunuyor; karar belirsizliği petrol fiyatlarındaki baskıyı sürdürdü, isabet etti."
+        "item": "MSCI çıkışı sonrası Strategy ve Metaplanet hisselerinde beklenen pasif fon satışı gerçekleşti mi",
+        "outcome": "Çıkış 1 Aralık itibarıyla resmen yürürlüğe girdi; tahmini satış baskısı JPMorgan'ın öngördüğü 2,8 milyar dolara kadar çıkabilir, ancak endeks fonlarının elindeki pay günlük işlem hacminden az olduğu için etkinin sınırlı kalacağı değerlendiriliyor."
       },
       {
-        "item": "Hürmüz Boğazı'ndaki saldırıların yeni bir tırmanma dalgasına dönüşüp dönüşmeyeceği",
-        "outcome": "Evet, tırmandı: ABD, 29 Kasım'da Hürmüz'de mayın döşemeye çalışan bir İran insansız deniz aracını imha etti; saldırılar savaşın başından beri en yoğun seviyede, isabet etti."
+        "item": "Bitcoin ETF'lerindeki çıkış serisi Aralık'ın ilk işlem günlerinde de sürdü mü",
+        "outcome": "Kasım'ın son işlem günü olan 30 Kasım'da çıkışlar 13,5 milyon dolara kadar yavaşladı; rekor 5,78 milyar dolarlık aylık çıkışın ardından ivme azaldı ama pozitife dönmedi."
       },
       {
-        "item": "Bitcoin ETF çıkış serisinin aralık başında da sürüp sürmeyeceği",
-        "outcome": "Kasım sonuna dek seri sürdü; ETF'ler sekiz işlem günü üst üste net çıkış kaydetti ve aylık toplam yaklaşık 5,78 milyar dolara ulaştı, Aralık'ın ilk verileri henüz netleşmedi."
+        "item": "Hürmüz'deki mayın girişiminin ardından yeni saldırılar yaşandı mı",
+        "outcome": "Evet, Kasım ayında en az 22 yeni saldırı kaydedildi; boğazdaki gerginlik savaşın başından beri en yüksek seviyelerde sürüyor."
       },
       {
-        "item": "MSCI'nin endeks çıkarma kararının 1 Aralık'ta Strategy ve Metaplanet hisselerinde satış baskısı yaratıp yaratmayacağı",
-        "outcome": "Çıkarma kararı bugünkü kapanışın ardından 1 Aralık'ta yürürlüğe giriyor; olası satış baskısının büyüklüğü henüz fiilen ölçülmedi, sonucu yarın görülecek."
+        "item": "Kasım ayının en kötü ay kapanışının ardından Aralık başında toparlanma kalıcı mı",
+        "outcome": "Henüz değil; analistler kalıcı bir toparlanma için gereken sürekli spot alım baskısının ortaya çıkmadığını, fiyatın 58.000-60.000 dolar bandında sıkışık kaldığını belirtiyor."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "MSCI, Strategy ve Metaplanet'i endeksten çıkarıyor",
-        "summary": "MSCI, operasyonel olmayan şirketlere yönelik yeni tarama kuralı kapsamında Strategy'yi ABD endeksinden, Metaplanet'i Japonya küçük ölçek endeksinden 1 Aralık itibarıyla çıkarıyor; iki şirket toplam yaklaşık 895 bin BTC tutuyor ve pasif fonlardan satış riski doğuyor.",
+        "title": "MSCI, Strategy ve Metaplanet'i endekslerinden çıkardı",
+        "summary": "MSCI'nin yeni faaliyet dışı şirket taraması nedeniyle Strategy ve Metaplanet 1 Aralık itibarıyla küresel endekslerden çıkarıldı; pasif fonların zorunlu satışının 2,8 milyar dolara kadar ulaşabileceği tahmin ediliyor.",
         "source": {
-          "url": "https://www.kucoin.com/news/flash/msci-to-remove-strategy-and-metaplanet-from-index-starting-december-1",
-          "title": "MSCI to Remove Strategy and Metaplanet from Index Effective December 1",
-          "publisher": "KuCoin"
-        }
-      },
-      {
-        "importance": "kritik",
-        "title": "Hürmüz'de İran'ın mayın girişimi engellendi",
-        "summary": "ABD Merkez Kuvvetler Komutanlığı, 29 Kasım'da Hürmüz Boğazı'na mayın döşemeye çalışan bir İran insansız deniz aracını imha etti; bölgedeki saldırılar savaşın başından beri en yüksek seviyede.",
-        "source": {
-          "url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544",
-          "title": "US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz",
-          "publisher": "Arab News"
+          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-removed-msci-indexes-risks-071828604.html",
+          "title": "Strategy to be removed from MSCI indexes: What are the risks for Bitcoin?",
+          "publisher": "Yahoo Finance"
         }
       },
       {
         "importance": "onemli",
-        "title": "Bitcoin ETF'lerinde rekor aylık çıkış",
-        "summary": "ABD spot bitcoin ETF'leri sekiz işlem günü üst üste net çıkış kaydetti, Kasım ayı toplamı yaklaşık 5,78 milyar dolara ulaşarak kurumsal talebin zayıfladığını gösterdi.",
+        "title": "Bitcoin 2022'den beri en kötü Kasım ayını tamamladı",
+        "summary": "Bitcoin Kasım'ı yaklaşık 59.000 dolardan, ayın başına göre yüzde 23 düşüşle kapattı; spot ETF'lerden aylık rekor 5,78 milyar dolar çıkış oldu.",
         "source": {
-          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
-          "title": "Crypto Daily Market Report",
-          "publisher": "KuCoin"
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+          "title": "Bitcoin Price Trades Near $59,000 As November Closes With Worst Monthly Loss Since 2022",
+          "publisher": "Bitcoin Magazine"
         }
       },
       {
         "importance": "onemli",
-        "title": "OPEC+ 2027 üretim kotalarında anlaşamadı",
-        "summary": "OPEC+, üye ülkeler arasındaki kapasite anlaşmazlığı nedeniyle 2027 üretim kotalarını belirlemeyi Haziran 2027'ye erteledi, mevcut üretim seviyeleri korunuyor.",
+        "title": "Hürmüz Boğazı'nda saldırılar rekor seviyede sürüyor",
+        "summary": "Boğazdaki gemi saldırıları savaşın başından beri en yüksek seviyeye çıktı; Kasım'da en az 22 olay kaydedildi ve barış görüşmeleri durma noktasında, bu da küresel risk iştahını baskılıyor.",
         "source": {
-          "url": "https://www.spokesman.com/stories/2026/nov/29/opec-fails-to-agree-on-2027-output-targets-amid-in/",
-          "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
-          "publisher": "The Spokesman-Review"
+          "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886",
+          "title": "With attacks in the Strait of Hormuz at record highs, could we see a return to war?",
+          "publisher": "ABC News"
         }
       }
     ],
     "today": [
       {
-        "timeTr": null,
-        "title": "MSCI endeksinden çıkış ABD kapanışı sonrası yürürlüğe giriyor"
+        "timeTr": "18:00",
+        "title": "ISM İmalat PMI verisi açıklanacak"
       },
       {
         "timeTr": null,
-        "title": "Kasım ayı kripto piyasası kapanışı tamamlanıyor"
-      },
-      {
-        "timeTr": null,
-        "title": "Hürmüz Boğazı'ndaki gerginlik yakından takip ediliyor"
+        "title": "MSCI endeks çıkışının MSTR hissesine etkisi izlenecek"
       }
     ],
     "turkey": {
@@ -145,36 +127,31 @@
       "items": []
     },
     "risks": [
-      "Hürmüz Boğazı'ndaki saldırıların tırmanması petrol ve risk iştahını ani etkileyebilir.",
-      "MSCI çıkışının tetikleyebileceği pasif fon satışları Strategy ve Metaplanet üzerinden Bitcoin'e dolaylı baskı yapabilir."
+      "MSCI kaynaklı pasif satışın Strategy üzerinden Bitcoin'e dolaylı baskı yapma riski",
+      "Hürmüz'deki jeopolitik gerginliğin risk iştahını ve enerji fiyatlarını etkileme riski"
     ]
   },
   "followUps": [
-    "MSCI çıkışı sonrası Strategy ve Metaplanet hisselerinde beklenen pasif fon satışı gerçekleşti mi",
-    "Bitcoin ETF'lerindeki çıkış serisi Aralık'ın ilk işlem günlerinde de sürdü mü",
-    "Hürmüz'deki mayın girişiminin ardından yeni saldırılar yaşandı mı",
-    "Kasım ayının en kötü ay kapanışının ardından Aralık başında toparlanma kalıcı mı"
+    "ISM İmalat PMI verisi beklentinin altında mı geldi",
+    "MSCI çıkışı sonrası MSTR hissesinde gerçekleşen satış hacmi tahminlerin üzerinde mi kaldı",
+    "Bitcoin ETF'lerinde çıkış serisi Aralık'ın ilk haftasında tersine döndü mü",
+    "BTC 58.000-60.000 dolar bandını yukarı mı aşağı mı kırdı"
   ],
   "sources": [
     {
-      "url": "https://www.kucoin.com/news/flash/msci-to-remove-strategy-and-metaplanet-from-index-starting-december-1",
-      "title": "MSCI to Remove Strategy and Metaplanet from Index Effective December 1",
-      "publisher": "KuCoin"
+      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-removed-msci-indexes-risks-071828604.html",
+      "title": "Strategy to be removed from MSCI indexes: What are the risks for Bitcoin?",
+      "publisher": "Yahoo Finance"
     },
     {
-      "url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544",
-      "title": "US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz",
-      "publisher": "Arab News"
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+      "title": "Bitcoin Price Trades Near $59,000 As November Closes With Worst Monthly Loss Since 2022",
+      "publisher": "Bitcoin Magazine"
     },
     {
-      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
-      "title": "Crypto Daily Market Report",
-      "publisher": "KuCoin"
-    },
-    {
-      "url": "https://www.spokesman.com/stories/2026/nov/29/opec-fails-to-agree-on-2027-output-targets-amid-in/",
-      "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
-      "publisher": "The Spokesman-Review"
+      "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886",
+      "title": "With attacks in the Strait of Hormuz at record highs, could we see a return to war?",
+      "publisher": "ABC News"
     }
   ],
   "assets": {
