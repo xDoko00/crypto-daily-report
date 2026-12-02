@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-02",
+  "language": "tr",
+  "title": "2 Aralık 2026, Çarşamba",
+  "publishedAt": "2026-12-02T07:50:06+03:00",
+  "updatedAt": "2026-12-02T07:50:06+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-02T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 60149,
+        "change24h": -0.40441123191279704
+      },
+      "ETH": {
+        "priceUsd": 1674.45,
+        "change24h": -1.326581483837779
+      },
+      "SOL": {
+        "priceUsd": 72.78,
+        "change24h": -0.956422196754685
+      },
+      "BNB": {
+        "priceUsd": 568.17,
+        "change24h": 0.7845113867273179
+      },
+      "XRP": {
+        "priceUsd": 0.949545,
+        "change24h": -0.17848628352476073
+      }
+    },
+    "btcDominance": 57.743253449126755,
+    "ethDominance": 9.775439373959777,
+    "totalMarketCapUsd": 2093868448925.885,
+    "volume24hUsd": 68082370340.17905,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 12,
+      "label": "Aşırı Korku",
+      "previousValue": 12,
+      "weekAgoValue": 13
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Hafta sonu Anthropic'in kuantum bilgisayar ve şifreleme üzerine yayınlayacağı araştırmaya dair söylentiler BTC'yi 60.000 doların altına çekti; şirketin bulgunun yakın vadede gerçek bir tehdit oluşturmadığını açıklamasıyla fiyat 61.000 dolara kadar tepki verdi, ardından Kasım ayındaki rekor ETF çıkışlarının etkisiyle kazancın bir kısmı geri verildi.",
+    "criticalEvents": [
+      {
+        "timeTr": "16:15",
+        "title": "ABD ADP istihdam verisi"
+      },
+      {
+        "timeTr": null,
+        "title": "Günlük Bitcoin ETF giriş/çıkış verileri"
+      }
+    ],
+    "mainRisk": "9 Aralık Fed faiz kararına kadar risk iştahının zayıf kalması ve ETF çıkış serisinin sürmesi"
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "ISM İmalat PMI verisi beklentinin altında mı geldi",
+        "outcome": "Hayır, beklentinin üzerinde geldi (55,4 / 55,0 bekleniyordu), tahmin ıska"
+      },
+      {
+        "item": "MSCI çıkışı sonrası MSTR hissesinde gerçekleşen satış hacmi tahminlerin üzerinde mi kaldı",
+        "outcome": "İşlem hacmi üç aylık ortalamanın yaklaşık iki katına çıktı ama endeks kaynaklı satışın net tutarı doğrulanamadı; hisse çıkışın ilk seansında yükseldi"
+      },
+      {
+        "item": "Bitcoin ETF'lerinde çıkış serisi Aralık'ın ilk haftasında tersine döndü mü",
+        "outcome": "Hayır, seri sürdü; bazı kaynaklarda tek günlük küçük bir giriş görülse de ard arda çıkış günleri sayısı artmaya devam etti, tahmin ıska"
+      },
+      {
+        "item": "BTC 58.000-60.000 dolar bandını yukarı mı aşağı mı kırdı",
+        "outcome": "Önce yukarı kırıp 61.000 doların üzerine çıktı, ardından kazancın bir kısmını geri verip 60.000 dolar civarına döndü"
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Kuantum şifreleme endişesi BTC'yi önce düşürdü sonra tepki aldırdı",
+        "summary": "Anthropic'in şifreleme araştırmasına dair hafta sonu söylentileri Bitcoin'i 60.000 doların altına çekti; şirketin bulgunun yakın vadede gerçek bir risk oluşturmadığını açıklaması üzerine fiyat 61.000 dolara kadar tepki verdi.",
+        "source": {
+          "url": "https://fortune.com/2026/12/01/bitcoin-respite-rally-60000-quantum-threats/",
+          "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats",
+          "publisher": "Fortune"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Strategy hissesi MSCI endeksinden çıktıktan sonra yükseldi",
+        "summary": "MSCI'nin endeks dışına aldığı Strategy (MSTR) hissesi, pasif fonların satış baskısı beklentisine karşın endeks dışındaki ilk seansında yüzde 8-9 değer kazandı.",
+        "source": {
+          "url": "https://unusualwhales.com/news/strategy-mstr-stock-jumps-first-session-after-msci-index-exit-2026-12-01",
+          "title": "Strategy stock jumps 8.6% in first session after MSCI index exit",
+          "publisher": "Unusual Whales"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin ETF'leri Kasım'da rekor çıkış yaşadı",
+        "summary": "ABD'deki spot Bitcoin ETF'leri Kasım ayında 6,2 milyar dolarlık net çıkışla rekor kırdı; bu tutarın yaklaşık 5,24 milyar dolarını BlackRock'ın IBIT fonu oluşturdu.",
+        "source": {
+          "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows/",
+          "title": "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
+          "publisher": "Bitcoin.com News"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Ripple 2026'nın son XRP kilit açımını yaptı",
+        "summary": "Ripple, 2026 yılının son aylık emanet çözümünde 1 milyar XRP'yi serbest bıraktı; şirketin bunun önemli bir kısmını yeniden kilitlemesi bekleniyor.",
+        "source": {
+          "url": "https://crypto.news/ripple-unlocks-final-1-billion-xrp-of-2026-as-price-eyes-recovery-above-1/",
+          "title": "Ripple unlocks final 1 billion XRP of 2026 as price eyes recovery above $1",
+          "publisher": "Crypto.news"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "16:15",
+        "title": "ABD ADP özel sektör istihdam verisi"
+      },
+      {
+        "timeTr": null,
+        "title": "Günlük Bitcoin ETF giriş/çıkış verilerinin takibi"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Fed'in 9 Aralık faiz kararına kadar risk iştahının zayıf kalması",
+      "Bitcoin ETF'lerindeki çıkış serisinin sürmesi halinde fiyat üzerindeki baskının artması"
+    ]
+  },
+  "followUps": [
+    "ABD ADP istihdam verisi beklentiyi aştı mı",
+    "Bitcoin ETF'lerindeki çıkış serisi sona erdi mi",
+    "BTC 60.000 dolar seviyesinin üzerinde kapanış yapabildi mi",
+    "MSTR hissesinde MSCI sonrası satış baskısı sürdü mü"
+  ],
+  "sources": [
+    {
+      "url": "https://fortune.com/2026/12/01/bitcoin-respite-rally-60000-quantum-threats/",
+      "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats",
+      "publisher": "Fortune"
+    },
+    {
+      "url": "https://unusualwhales.com/news/strategy-mstr-stock-jumps-first-session-after-msci-index-exit-2026-12-01",
+      "title": "Strategy stock jumps 8.6% in first session after MSCI index exit",
+      "publisher": "Unusual Whales"
+    },
+    {
+      "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows/",
+      "title": "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
+      "publisher": "Bitcoin.com News"
+    },
+    {
+      "url": "https://crypto.news/ripple-unlocks-final-1-billion-xrp-of-2026-as-price-eyes-recovery-above-1/",
+      "title": "Ripple unlocks final 1 billion XRP of 2026 as price eyes recovery above $1",
+      "publisher": "Crypto.news"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
