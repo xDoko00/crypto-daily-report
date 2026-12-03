@@ -1,135 +1,153 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-02",
+  "id": "2026-12-03",
   "language": "tr",
-  "title": "2 Aralık 2026, Çarşamba",
-  "publishedAt": "2026-12-02T07:50:06+03:00",
-  "updatedAt": "2026-12-02T07:50:06+03:00",
+  "title": "3 Aralık 2026, Perşembe",
+  "publishedAt": "2026-12-03T07:54:07+03:00",
+  "updatedAt": "2026-12-03T07:54:07+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-02T07:48:00+03:00",
+    "asOf": "2026-12-03T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 60149,
-        "change24h": -0.40441123191279704
+        "priceUsd": 58783,
+        "change24h": -2.253481170633901
       },
       "ETH": {
-        "priceUsd": 1674.45,
-        "change24h": -1.326581483837779
+        "priceUsd": 1650.63,
+        "change24h": -1.4094794841634926
       },
       "SOL": {
-        "priceUsd": 72.78,
-        "change24h": -0.956422196754685
+        "priceUsd": 70.82,
+        "change24h": -2.6885518292467854
       },
       "BNB": {
-        "priceUsd": 568.17,
-        "change24h": 0.7845113867273179
+        "priceUsd": 558.61,
+        "change24h": -1.6686092358612334
       },
       "XRP": {
-        "priceUsd": 0.949545,
-        "change24h": -0.17848628352476073
+        "priceUsd": 0.923821,
+        "change24h": -2.7060784914827023
       }
     },
-    "btcDominance": 57.743253449126755,
-    "ethDominance": 9.775439373959777,
-    "totalMarketCapUsd": 2093868448925.885,
-    "volume24hUsd": 68082370340.17905,
+    "btcDominance": 57.51243238686433,
+    "ethDominance": 9.811106701657692,
+    "totalMarketCapUsd": 2056309632213.6494,
+    "volume24hUsd": 60628671142.666855,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 12,
+      "value": 13,
       "label": "Aşırı Korku",
       "previousValue": 12,
-      "weekAgoValue": 13
+      "weekAgoValue": 11
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Hafta sonu Anthropic'in kuantum bilgisayar ve şifreleme üzerine yayınlayacağı araştırmaya dair söylentiler BTC'yi 60.000 doların altına çekti; şirketin bulgunun yakın vadede gerçek bir tehdit oluşturmadığını açıklamasıyla fiyat 61.000 dolara kadar tepki verdi, ardından Kasım ayındaki rekor ETF çıkışlarının etkisiyle kazancın bir kısmı geri verildi.",
+    "why": "Fiyatlar, Bitcoin spot ETF'lerindeki net çıkış serisinin 10. işlem gününe uzaması ve Fed'in 9 Aralık'taki toplantısında faiz artırımı beklentisinin yüzde 95'e yükselmesiyle geriledi; MSCI endeks çıkışı sonrası kısa süreli toparlanma kalıcı olmadı.",
     "criticalEvents": [
       {
-        "timeTr": "16:15",
-        "title": "ABD ADP istihdam verisi"
+        "timeTr": "11:00",
+        "title": "ECB Başkanı Lagarde'ın konuşması"
       },
       {
-        "timeTr": null,
-        "title": "Günlük Bitcoin ETF giriş/çıkış verileri"
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları"
+      },
+      {
+        "timeTr": "18:00",
+        "title": "ABD ISM hizmet sektörü PMI"
       }
     ],
-    "mainRisk": "9 Aralık Fed faiz kararına kadar risk iştahının zayıf kalması ve ETF çıkış serisinin sürmesi"
+    "mainRisk": "9 Aralık'taki Fed toplantısında yüzde 95 olasılıkla beklenen faiz artırımı risk iştahını baskılıyor."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "ISM İmalat PMI verisi beklentinin altında mı geldi",
-        "outcome": "Hayır, beklentinin üzerinde geldi (55,4 / 55,0 bekleniyordu), tahmin ıska"
+        "item": "ABD ADP istihdam verisi beklentiyi aştı mı",
+        "outcome": "Hayır, ıska çıktı: özel sektör istihdamı Kasım'da 76 bin kişi arttı, 80 bin kişilik beklentinin altında kaldı."
       },
       {
-        "item": "MSCI çıkışı sonrası MSTR hissesinde gerçekleşen satış hacmi tahminlerin üzerinde mi kaldı",
-        "outcome": "İşlem hacmi üç aylık ortalamanın yaklaşık iki katına çıktı ama endeks kaynaklı satışın net tutarı doğrulanamadı; hisse çıkışın ilk seansında yükseldi"
+        "item": "Bitcoin ETF'lerindeki çıkış serisi sona erdi mi",
+        "outcome": "Hayır, sürdü: seri 1 Aralık'taki 314,4 milyon dolarlık net çıkışla 10. işlem gününe uzadı."
       },
       {
-        "item": "Bitcoin ETF'lerinde çıkış serisi Aralık'ın ilk haftasında tersine döndü mü",
-        "outcome": "Hayır, seri sürdü; bazı kaynaklarda tek günlük küçük bir giriş görülse de ard arda çıkış günleri sayısı artmaya devam etti, tahmin ıska"
+        "item": "BTC 60.000 dolar seviyesinin üzerinde kapanış yapabildi mi",
+        "outcome": "Hayır: BTC yeniden 60.000 doların altına sarktı, şu anda 58.783 dolar seviyesinde."
       },
       {
-        "item": "BTC 58.000-60.000 dolar bandını yukarı mı aşağı mı kırdı",
-        "outcome": "Önce yukarı kırıp 61.000 doların üzerine çıktı, ardından kazancın bir kısmını geri verip 60.000 dolar civarına döndü"
+        "item": "MSTR hissesinde MSCI sonrası satış baskısı sürdü mü",
+        "outcome": "Hayır: MSCI endeks çıkışı sonrası zorunlu satışlar tamamlandı, MSTR hissesi toparlanıp bitcoin kısa süreli 61.000 dolara yükseldi."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Kuantum şifreleme endişesi BTC'yi önce düşürdü sonra tepki aldırdı",
-        "summary": "Anthropic'in şifreleme araştırmasına dair hafta sonu söylentileri Bitcoin'i 60.000 doların altına çekti; şirketin bulgunun yakın vadede gerçek bir risk oluşturmadığını açıklaması üzerine fiyat 61.000 dolara kadar tepki verdi.",
+        "title": "Bitcoin ETF'lerinde çıkış serisi 10. güne uzadı",
+        "summary": "ABD'de işlem gören spot Bitcoin ETF'leri 1 Aralık'ta 314,4 milyon dolarlık net çıkışla üst üste 10. işlem gününde de para kaybetti; 17 Kasım'dan bu yana toplam çıkış 4,18 milyar dolara ulaştı.",
         "source": {
-          "url": "https://fortune.com/2026/12/01/bitcoin-respite-rally-60000-quantum-threats/",
-          "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats",
-          "publisher": "Fortune"
+          "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+          "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades",
+          "publisher": "CoinDesk"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "Fed faiz artırımı olasılığı yüzde 95'e yükseldi",
+        "summary": "Piyasalar, 9 Aralık'taki Fed toplantısında 25 baz puanlık faiz artırımı olasılığını yüzde 95'in üzerine taşıdı; bu beklenti risk varlıklarında baskıyı artırıyor.",
+        "source": {
+          "url": "https://www.coingabbar.com/en/polymarket-fed-rate-hike-odds-december-crypto-market-news",
+          "title": "Polymarket Fed Rate Hike Odds Soar to 95.5%: Will Crypto Take a Hit?",
+          "publisher": "CoinGabbar"
         }
       },
       {
         "importance": "onemli",
-        "title": "Strategy hissesi MSCI endeksinden çıktıktan sonra yükseldi",
-        "summary": "MSCI'nin endeks dışına aldığı Strategy (MSTR) hissesi, pasif fonların satış baskısı beklentisine karşın endeks dışındaki ilk seansında yüzde 8-9 değer kazandı.",
+        "title": "MicroStrategy'nin MSCI çıkışı sonrası satış baskısı sona erdi",
+        "summary": "MSCI'ın 30 Kasım'da yürürlüğe giren endeks dışı bırakma kararı sonrası pasif fonların zorunlu satışları tamamlandı; MSTR hissesi toparlanırken bitcoin kısa süreli 61.000 dolara yükseldi, ancak bu rally kalıcı olmadı.",
         "source": {
-          "url": "https://unusualwhales.com/news/strategy-mstr-stock-jumps-first-session-after-msci-index-exit-2026-12-01",
-          "title": "Strategy stock jumps 8.6% in first session after MSCI index exit",
-          "publisher": "Unusual Whales"
+          "url": "https://www.kucoin.com/blog/msci-removes-strategy-mstr-index-sell-off-risk",
+          "title": "MSCI to Remove Strategy (MSTR) From Global Indexes: $2.8 Billion Sell-Off Risk Explained",
+          "publisher": "KuCoin"
         }
       },
       {
         "importance": "onemli",
-        "title": "Bitcoin ETF'leri Kasım'da rekor çıkış yaşadı",
-        "summary": "ABD'deki spot Bitcoin ETF'leri Kasım ayında 6,2 milyar dolarlık net çıkışla rekor kırdı; bu tutarın yaklaşık 5,24 milyar dolarını BlackRock'ın IBIT fonu oluşturdu.",
+        "title": "Anthropic'in kuantum araştırması bitcoin güvenliği tartışmasını alevlendirdi",
+        "summary": "Anthropic'in kafes kriptografisi üzerine yayınladığı araştırma kısa süreli güvenlik korkusu yarattı; Coinbase ve kriptograflar bitcoin ile ethereum için acil bir risk olmadığını açıkladı, ancak NSA uzun vadeli kuantum geçişinin hızlandırılması çağrısında bulundu.",
         "source": {
-          "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows/",
-          "title": "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
-          "publisher": "Bitcoin.com News"
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+          "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research",
+          "publisher": "The Block"
         }
       },
       {
         "importance": "bilgi",
-        "title": "Ripple 2026'nın son XRP kilit açımını yaptı",
-        "summary": "Ripple, 2026 yılının son aylık emanet çözümünde 1 milyar XRP'yi serbest bıraktı; şirketin bunun önemli bir kısmını yeniden kilitlemesi bekleniyor.",
+        "title": "Kazakistan kripto satışlarına üç yıllık vergi muafiyeti öneriyor",
+        "summary": "Kazakistan, lisanslı yerli platformlar üzerinden yapılan kripto satışlarında 2026-2028 arası gelir vergisi muafiyeti öneren bir taslak yasa hazırladı; karşılığında hizmet sağlayıcılara işlem bildirim zorunluluğu getiriliyor.",
         "source": {
-          "url": "https://crypto.news/ripple-unlocks-final-1-billion-xrp-of-2026-as-price-eyes-recovery-above-1/",
-          "title": "Ripple unlocks final 1 billion XRP of 2026 as price eyes recovery above $1",
-          "publisher": "Crypto.news"
+          "url": "https://www.tokenpost.com/news/regulation/67386",
+          "title": "Kazakhstan Drafts Crypto Tax Exemption for Sales Through 2028",
+          "publisher": "TokenPost"
         }
       }
     ],
     "today": [
       {
-        "timeTr": "16:15",
-        "title": "ABD ADP özel sektör istihdam verisi"
+        "timeTr": "11:00",
+        "title": "ECB Başkanı Lagarde'ın konuşması"
       },
       {
-        "timeTr": null,
-        "title": "Günlük Bitcoin ETF giriş/çıkış verilerinin takibi"
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları"
+      },
+      {
+        "timeTr": "18:00",
+        "title": "ABD ISM hizmet sektörü PMI"
       }
     ],
     "turkey": {
@@ -137,36 +155,42 @@
       "items": []
     },
     "risks": [
-      "Fed'in 9 Aralık faiz kararına kadar risk iştahının zayıf kalması",
-      "Bitcoin ETF'lerindeki çıkış serisinin sürmesi halinde fiyat üzerindeki baskının artması"
+      "Fed'in 9 Aralık'taki faiz kararı ve ardından gelecek açıklamalar risk iştahını belirleyecek.",
+      "Bitcoin ETF'lerindeki çıkış serisinin sürmesi kurumsal talebin zayıfladığına işaret ediyor.",
+      "Hürmüz Boğazı'ndaki jeopolitik gerginlik ve yükselen petrol fiyatları risk iştahını baskılıyor."
     ]
   },
   "followUps": [
-    "ABD ADP istihdam verisi beklentiyi aştı mı",
-    "Bitcoin ETF'lerindeki çıkış serisi sona erdi mi",
-    "BTC 60.000 dolar seviyesinin üzerinde kapanış yapabildi mi",
-    "MSTR hissesinde MSCI sonrası satış baskısı sürdü mü"
+    "ABD haftalık işsizlik başvuruları beklentiyi (188 bin) aştı mı",
+    "Bitcoin ETF çıkış serisi 11. güne uzadı mı yoksa sona erdi mi",
+    "BTC yeniden 60.000 doların üzerine çıkabildi mi",
+    "Fed faiz artırımı olasılığı yüzde 95 seviyesinde kaldı mı yoksa değişti mi"
   ],
   "sources": [
     {
-      "url": "https://fortune.com/2026/12/01/bitcoin-respite-rally-60000-quantum-threats/",
-      "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats",
-      "publisher": "Fortune"
+      "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades",
+      "publisher": "CoinDesk"
     },
     {
-      "url": "https://unusualwhales.com/news/strategy-mstr-stock-jumps-first-session-after-msci-index-exit-2026-12-01",
-      "title": "Strategy stock jumps 8.6% in first session after MSCI index exit",
-      "publisher": "Unusual Whales"
+      "url": "https://www.coingabbar.com/en/polymarket-fed-rate-hike-odds-december-crypto-market-news",
+      "title": "Polymarket Fed Rate Hike Odds Soar to 95.5%: Will Crypto Take a Hit?",
+      "publisher": "CoinGabbar"
     },
     {
-      "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows/",
-      "title": "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
-      "publisher": "Bitcoin.com News"
+      "url": "https://www.kucoin.com/blog/msci-removes-strategy-mstr-index-sell-off-risk",
+      "title": "MSCI to Remove Strategy (MSTR) From Global Indexes: $2.8 Billion Sell-Off Risk Explained",
+      "publisher": "KuCoin"
     },
     {
-      "url": "https://crypto.news/ripple-unlocks-final-1-billion-xrp-of-2026-as-price-eyes-recovery-above-1/",
-      "title": "Ripple unlocks final 1 billion XRP of 2026 as price eyes recovery above $1",
-      "publisher": "Crypto.news"
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research",
+      "publisher": "The Block"
+    },
+    {
+      "url": "https://www.tokenpost.com/news/regulation/67386",
+      "title": "Kazakhstan Drafts Crypto Tax Exemption for Sales Through 2028",
+      "publisher": "TokenPost"
     }
   ],
   "assets": {
