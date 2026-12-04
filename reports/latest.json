@@ -1,94 +1,110 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-03",
+  "id": "2026-12-04",
   "language": "tr",
-  "title": "3 Aralık 2026, Perşembe",
-  "publishedAt": "2026-12-03T07:54:07+03:00",
-  "updatedAt": "2026-12-03T07:54:07+03:00",
+  "title": "4 Aralık 2026, Cuma",
+  "publishedAt": "2026-12-04T07:54:49+03:00",
+  "updatedAt": "2026-12-04T07:54:49+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-03T07:48:00+03:00",
+    "asOf": "2026-12-04T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 58783,
-        "change24h": -2.253481170633901
+        "priceUsd": 51835,
+        "change24h": -11.708761370081774
       },
       "ETH": {
-        "priceUsd": 1650.63,
-        "change24h": -1.4094794841634926
+        "priceUsd": 1578.66,
+        "change24h": -4.221902576901091
       },
       "SOL": {
-        "priceUsd": 70.82,
-        "change24h": -2.6885518292467854
+        "priceUsd": 67.66,
+        "change24h": -4.242006030634539
       },
       "BNB": {
-        "priceUsd": 558.61,
-        "change24h": -1.6686092358612334
+        "priceUsd": 507.65,
+        "change24h": -8.995129679216836
       },
       "XRP": {
-        "priceUsd": 0.923821,
-        "change24h": -2.7060784914827023
+        "priceUsd": 0.845905,
+        "change24h": -8.353651776943028
       }
     },
-    "btcDominance": 57.51243238686433,
-    "ethDominance": 9.811106701657692,
-    "totalMarketCapUsd": 2056309632213.6494,
-    "volume24hUsd": 60628671142.666855,
+    "btcDominance": 55.22791638550883,
+    "ethDominance": 10.23748574254024,
+    "totalMarketCapUsd": 1887296631851.0635,
+    "volume24hUsd": 228945697444.49292,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 13,
+      "value": 6,
       "label": "Aşırı Korku",
-      "previousValue": 12,
-      "weekAgoValue": 11
+      "previousValue": 13,
+      "weekAgoValue": 12
     }
   },
   "brief": {
-    "mood": "Temkinli",
-    "why": "Fiyatlar, Bitcoin spot ETF'lerindeki net çıkış serisinin 10. işlem gününe uzaması ve Fed'in 9 Aralık'taki toplantısında faiz artırımı beklentisinin yüzde 95'e yükselmesiyle geriledi; MSCI endeks çıkışı sonrası kısa süreli toparlanma kalıcı olmadı.",
+    "mood": "Riskli",
+    "why": "ABD Ulusal Güvenlik Ajansı ve büyük teknoloji şirketlerinin yapay zekadaki gelişmelerin kripto varlıkları koruyan şifrelemeyi kırabileceğine dair uyarısı, Ekim ayındaki 6,3 milyar dolarlık Binance saldırısının yeniden hatırlanmasıyla birleşti ve piyasada sert bir güvenlik kaynaklı satış dalgası tetikledi.",
     "criticalEvents": [
       {
-        "timeTr": "11:00",
-        "title": "ECB Başkanı Lagarde'ın konuşması"
-      },
-      {
         "timeTr": "16:30",
-        "title": "ABD haftalık işsizlik başvuruları"
+        "title": "ABD tarım dışı istihdam verisi"
       },
       {
-        "timeTr": "18:00",
-        "title": "ABD ISM hizmet sektörü PMI"
+        "timeTr": null,
+        "title": "Kuantum güvenlik kaygılarıyla toparlanma çabası"
       }
     ],
-    "mainRisk": "9 Aralık'taki Fed toplantısında yüzde 95 olasılıkla beklenen faiz artırımı risk iştahını baskılıyor."
+    "mainRisk": "Kuantum şifreleme kaygılarının sürmesi, zaten zayıflamış piyasada yeni tasfiye dalgalarını tetikleyebilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "ABD ADP istihdam verisi beklentiyi aştı mı",
-        "outcome": "Hayır, ıska çıktı: özel sektör istihdamı Kasım'da 76 bin kişi arttı, 80 bin kişilik beklentinin altında kaldı."
+        "item": "ABD haftalık işsizlik başvuruları beklentiyi (188 bin) aştı mı",
+        "outcome": "Hayır, tam tersi oldu; başvurular 181 bine geriledi ve 1969'dan beri en düşük seviyeye indi, tahminlerin belirgin altında kaldı."
       },
       {
-        "item": "Bitcoin ETF'lerindeki çıkış serisi sona erdi mi",
-        "outcome": "Hayır, sürdü: seri 1 Aralık'taki 314,4 milyon dolarlık net çıkışla 10. işlem gününe uzadı."
+        "item": "Bitcoin ETF çıkış serisi 11. güne uzadı mı yoksa sona erdi mi",
+        "outcome": "Seri 2 Aralık'ta 190 milyon dolarlık net girişle sona erdi, 11. güne uzamadı."
       },
       {
-        "item": "BTC 60.000 dolar seviyesinin üzerinde kapanış yapabildi mi",
-        "outcome": "Hayır: BTC yeniden 60.000 doların altına sarktı, şu anda 58.783 dolar seviyesinde."
+        "item": "BTC yeniden 60.000 doların üzerine çıkabildi mi",
+        "outcome": "Hayır, tam tersine kuantum güvenlik kaygılarıyla BTC 52.000 dolar bandına geriledi ve iki yılın en düşük seviyesini gördü."
       },
       {
-        "item": "MSTR hissesinde MSCI sonrası satış baskısı sürdü mü",
-        "outcome": "Hayır: MSCI endeks çıkışı sonrası zorunlu satışlar tamamlandı, MSTR hissesi toparlanıp bitcoin kısa süreli 61.000 dolara yükseldi."
+        "item": "Fed faiz artırımı olasılığı yüzde 95 seviyesinde kaldı mı yoksa değişti mi",
+        "outcome": "Olasılık yüksek kalmaya devam etti; piyasalar 9 Aralık FOMC toplantısında çeyrek puanlık artırımı neredeyse kesin görüyor."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Bitcoin ETF'lerinde çıkış serisi 10. güne uzadı",
-        "summary": "ABD'de işlem gören spot Bitcoin ETF'leri 1 Aralık'ta 314,4 milyon dolarlık net çıkışla üst üste 10. işlem gününde de para kaybetti; 17 Kasım'dan bu yana toplam çıkış 4,18 milyar dolara ulaştı.",
+        "title": "Kuantum şifreleme uyarısı piyasaları sarstı",
+        "summary": "ABD Ulusal Güvenlik Ajansı ile OpenAI, Google, Apple ve Microsoft gibi şirketler, yapay zekadaki gelişmelerin kripto varlıkları koruyan şifrelemeyi kırabileceği konusunda ortak uyarıda bulundu; bu uyarı Bitcoin'in tek günde yüzde 12'nin üzerinde değer kaybetmesine yol açtı.",
+        "source": {
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/03/bitcoin-hits-34-month-low-after-ai-encryption-call/",
+          "title": "Bitcoin hits 34-month low after AI encryption call",
+          "publisher": "The National News"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Binance saldırısı kuantum kaygılarını büyüttü",
+        "summary": "Project Eleven, Ekim ayındaki 6,4 milyar dolarlık Binance saldırısının kuantum saldırı maliyetlerinin düştüğünü gösterdiğini belirtti; bu değerlendirme piyasadaki güvenlik tedirginliğini artırdı.",
+        "source": {
+          "url": "https://quantumzeitgeist.com/project-eleven-quantum-attacks-6-4bn/",
+          "title": "Binance Hit By $6.4bn Hack, Project Eleven Warns Quantum Attacks Are Cheaper",
+          "publisher": "Quantum Zeitgeist"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "ETF çıkış serisi bitti ama toparlanma tutmadı",
+        "summary": "ABD'deki spot Bitcoin ETF'leri 2 Aralık'ta on günlük 4,18 milyar dolarlık çıkış serisini 190 milyon dolarlık net girişle sona erdirdi, ancak hemen ardından gelen kuantum kaygıları fiyat toparlanmasını baltaladı.",
         "source": {
           "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
           "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades",
@@ -96,58 +112,24 @@
         }
       },
       {
-        "importance": "kritik",
-        "title": "Fed faiz artırımı olasılığı yüzde 95'e yükseldi",
-        "summary": "Piyasalar, 9 Aralık'taki Fed toplantısında 25 baz puanlık faiz artırımı olasılığını yüzde 95'in üzerine taşıdı; bu beklenti risk varlıklarında baskıyı artırıyor.",
-        "source": {
-          "url": "https://www.coingabbar.com/en/polymarket-fed-rate-hike-odds-december-crypto-market-news",
-          "title": "Polymarket Fed Rate Hike Odds Soar to 95.5%: Will Crypto Take a Hit?",
-          "publisher": "CoinGabbar"
-        }
-      },
-      {
-        "importance": "onemli",
-        "title": "MicroStrategy'nin MSCI çıkışı sonrası satış baskısı sona erdi",
-        "summary": "MSCI'ın 30 Kasım'da yürürlüğe giren endeks dışı bırakma kararı sonrası pasif fonların zorunlu satışları tamamlandı; MSTR hissesi toparlanırken bitcoin kısa süreli 61.000 dolara yükseldi, ancak bu rally kalıcı olmadı.",
-        "source": {
-          "url": "https://www.kucoin.com/blog/msci-removes-strategy-mstr-index-sell-off-risk",
-          "title": "MSCI to Remove Strategy (MSTR) From Global Indexes: $2.8 Billion Sell-Off Risk Explained",
-          "publisher": "KuCoin"
-        }
-      },
-      {
-        "importance": "onemli",
-        "title": "Anthropic'in kuantum araştırması bitcoin güvenliği tartışmasını alevlendirdi",
-        "summary": "Anthropic'in kafes kriptografisi üzerine yayınladığı araştırma kısa süreli güvenlik korkusu yarattı; Coinbase ve kriptograflar bitcoin ile ethereum için acil bir risk olmadığını açıkladı, ancak NSA uzun vadeli kuantum geçişinin hızlandırılması çağrısında bulundu.",
-        "source": {
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
-          "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research",
-          "publisher": "The Block"
-        }
-      },
-      {
         "importance": "bilgi",
-        "title": "Kazakistan kripto satışlarına üç yıllık vergi muafiyeti öneriyor",
-        "summary": "Kazakistan, lisanslı yerli platformlar üzerinden yapılan kripto satışlarında 2026-2028 arası gelir vergisi muafiyeti öneren bir taslak yasa hazırladı; karşılığında hizmet sağlayıcılara işlem bildirim zorunluluğu getiriliyor.",
+        "title": "Borsalar kuantuma karşı önlem sıklaştırdı",
+        "summary": "Coinbase, kuantum sonrası güvenliğe hazırlık için acil bir güvenlik seferberliği başlattı; Solana ise varlık koruma adımları için Mart 2027'ye kadar bir yol haritası açıkladı.",
         "source": {
-          "url": "https://www.tokenpost.com/news/regulation/67386",
-          "title": "Kazakhstan Drafts Crypto Tax Exemption for Sales Through 2028",
-          "publisher": "TokenPost"
+          "url": "https://www.kucoin.com/news/flash/december-3-2026-key-crypto-developments-include-coinbase-security-sprint-and-solana-post-quantum-roadmap",
+          "title": "December 3, 2026: Key Crypto Developments Include Coinbase Security Sprint and Solana Post-Quantum Roadmap",
+          "publisher": "KuCoin"
         }
       }
     ],
     "today": [
       {
-        "timeTr": "11:00",
-        "title": "ECB Başkanı Lagarde'ın konuşması"
-      },
-      {
         "timeTr": "16:30",
-        "title": "ABD haftalık işsizlik başvuruları"
+        "title": "ABD Kasım ayı tarım dışı istihdam raporu"
       },
       {
-        "timeTr": "18:00",
-        "title": "ABD ISM hizmet sektörü PMI"
+        "timeTr": null,
+        "title": "Günlük Bitcoin ETF giriş/çıkış verileri"
       }
     ],
     "turkey": {
@@ -155,42 +137,36 @@
       "items": []
     },
     "risks": [
-      "Fed'in 9 Aralık'taki faiz kararı ve ardından gelecek açıklamalar risk iştahını belirleyecek.",
-      "Bitcoin ETF'lerindeki çıkış serisinin sürmesi kurumsal talebin zayıfladığına işaret ediyor.",
-      "Hürmüz Boğazı'ndaki jeopolitik gerginlik ve yükselen petrol fiyatları risk iştahını baskılıyor."
+      "Kuantum şifreleme kaygılarının sürmesi borsalarda yeni güvenlik tedirginliği yaratabilir.",
+      "9 Aralık FOMC toplantısında beklenen faiz artırımı risk iştahını daha da azaltabilir."
     ]
   },
   "followUps": [
-    "ABD haftalık işsizlik başvuruları beklentiyi (188 bin) aştı mı",
-    "Bitcoin ETF çıkış serisi 11. güne uzadı mı yoksa sona erdi mi",
-    "BTC yeniden 60.000 doların üzerine çıkabildi mi",
-    "Fed faiz artırımı olasılığı yüzde 95 seviyesinde kaldı mı yoksa değişti mi"
+    "ABD tarım dışı istihdam verisi 92 bin beklentisini karşıladı mı",
+    "Bitcoin kuantum kaygılarıyla yeniden iki yıllık dibi test etti mi yoksa toparlandı mı",
+    "Bitcoin ETF akışları pozitif seride kalabildi mi yoksa yeniden çıkışa döndü mü",
+    "Coinbase ve Solana'nın post-kuantum güvenlik adımlarında yeni açıklama geldi mi"
   ],
   "sources": [
+    {
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/03/bitcoin-hits-34-month-low-after-ai-encryption-call/",
+      "title": "Bitcoin hits 34-month low after AI encryption call",
+      "publisher": "The National News"
+    },
+    {
+      "url": "https://quantumzeitgeist.com/project-eleven-quantum-attacks-6-4bn/",
+      "title": "Binance Hit By $6.4bn Hack, Project Eleven Warns Quantum Attacks Are Cheaper",
+      "publisher": "Quantum Zeitgeist"
+    },
     {
       "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
       "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades",
       "publisher": "CoinDesk"
     },
     {
-      "url": "https://www.coingabbar.com/en/polymarket-fed-rate-hike-odds-december-crypto-market-news",
-      "title": "Polymarket Fed Rate Hike Odds Soar to 95.5%: Will Crypto Take a Hit?",
-      "publisher": "CoinGabbar"
-    },
-    {
-      "url": "https://www.kucoin.com/blog/msci-removes-strategy-mstr-index-sell-off-risk",
-      "title": "MSCI to Remove Strategy (MSTR) From Global Indexes: $2.8 Billion Sell-Off Risk Explained",
+      "url": "https://www.kucoin.com/news/flash/december-3-2026-key-crypto-developments-include-coinbase-security-sprint-and-solana-post-quantum-roadmap",
+      "title": "December 3, 2026: Key Crypto Developments Include Coinbase Security Sprint and Solana Post-Quantum Roadmap",
       "publisher": "KuCoin"
-    },
-    {
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
-      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research",
-      "publisher": "The Block"
-    },
-    {
-      "url": "https://www.tokenpost.com/news/regulation/67386",
-      "title": "Kazakhstan Drafts Crypto Tax Exemption for Sales Through 2028",
-      "publisher": "TokenPost"
     }
   ],
   "assets": {
