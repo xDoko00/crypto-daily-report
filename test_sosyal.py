@@ -111,7 +111,7 @@ class SabahPostuTestleri(unittest.TestCase):
         p = s.sabah_postu(RAPOR_A, gecmis=[])
         self.assertEqual((p["format"], p["plan"], p["tur"]), ("A", "A", "A-korku"))
         t = s.x_metni(RAPOR_A, p)
-        self.assertTrue(t.startswith("Günaydın. Bugünün sayısı: 6"))
+        self.assertIn("6", t.split("\n")[0])                 # açılış kalıbı döner, sayı hep ilk satırda
         self.assertIn("100 üzerinden 6", t)
         self.assertLessEqual(s.kelime_sayisi(t), 80)
         self.assertLessEqual(len(t), 280)
@@ -167,7 +167,7 @@ class SabahPostuTestleri(unittest.TestCase):
         self.assertEqual(p["tur"], "B-haber")
         t = s.x_metni(r, p)
         self.assertNotIn("\u2014", t)
-        self.assertIn("Ne demek?", t)
+        self.assertTrue(any(k.split("{")[0] in t for k in s.ANLAM_KOPRULERI))
         # aynı haber son 3 günde varsa araç gelir
         p2 = s.sabah_postu(r, gecmis=[{"tarih": "2026-12-05", "tur": "B-haber", "konu": p["konu"]}])
         self.assertEqual(p2["tur"], "B-arac")
@@ -187,6 +187,78 @@ class SabahPostuTestleri(unittest.TestCase):
         self.assertEqual(len(basliklar), 7)
         self.assertIn("format A", basliklar[0])
         self.assertIn("format B", basliklar[1])
+
+
+class CesitlilikTestleri(unittest.TestCase):
+    """X copypasta/spam filtresi: her gün farklı açılış, cümle yapısı ve düşük benzerlik."""
+
+    def _yedi_gun(self, rapor=None):
+        satirlar = s.ornek_metinler(rapor or RAPOR_A, "2026-12-05", 14)
+        return satirlar
+
+    def test_benzerlik_rakamlari_maskeler(self):
+        self.assertEqual(s.benzerlik("Günaydın. Bugünün sayısı: 6.", "Günaydın. Bugünün sayısı: 13."), 1.0)
+        self.assertLess(s.benzerlik("Bugünün sayısı 6", "Hiç Claude kullandın mı?"), 0.2)
+
+    def test_14_gun_acilis_ve_benzerlik(self):
+        gecmis = []
+        for i in range(14):
+            g = f"2026-12-{5 + i:02d}"
+            alt = f"2026-12-{max(5 + i - 7, 1):02d}"
+            p = s.sabah_postu(dict(RAPOR_A, id=g), gecmis=[k for k in gecmis if k["tarih"] >= alt])
+            t = s.x_metni(dict(RAPOR_A, id=g), p)
+            self.assertLessEqual(len(t), 280)
+            self.assertLessEqual(s.kelime_sayisi(t), 80)
+            self.assertNotRegex(t, "[\u2013\u2014]")
+            self.assertNotRegex(t, r"https?://|dogukanlive")
+            self.assertEqual(s.supheli_kelimeler(t), [])
+            onceki7 = [k["metin"] for k in gecmis if k["tarih"] >= alt]
+            self.assertLess(s.en_yuksek_benzerlik(p["govde"], onceki7), s.BENZERLIK_ESIK, (g, p["govde"]))
+            ilk = t.split("\n")[0]
+            self.assertNotIn(ilk, [k["metin"].split("\n")[0] for k in gecmis[-7:]])
+            gecmis.append({"tarih": g, "tur": p["tur"], "konu": p["konu"], "kalip": p["kalip"], "metin": p["govde"]})
+        # 7 günlük pencerede açılış kalıbı tekrar etmez
+        for i in range(7, 14):
+            pencere = [k["kalip"].split("/")[0] for k in gecmis[i - 6:i + 1]]
+            self.assertEqual(len(pencere), len(set(pencere)), pencere)
+
+    def test_dunun_metni_tekrar_gelmez(self):
+        p1 = s.sabah_postu(dict(RAPOR_A, id="2026-12-07"), gecmis=[])
+        p2 = s.sabah_postu(dict(RAPOR_A, id="2026-12-07"),
+                           gecmis=[{"tarih": "2026-12-05", "tur": "A-hacim", "konu": "x",
+                                    "kalip": p1["kalip"], "metin": p1["govde"]}])
+        self.assertNotEqual(p1["kalip"].split("/")[0], p2["kalip"].split("/")[0])
+        self.assertLess(s.benzerlik(p1["govde"], p2["govde"]), s.BENZERLIK_ESIK)
+
+    def test_gunun_kancasi_once(self):
+        r = dict(RAPOR, id="2026-12-06", sabahPostu={
+            "title": "Bir banka yapay zeka ajanlarına kripto cüzdanı açtı",
+            "meaning": "Yapay zeka senin yerine küçük ödemeler yapabilecek",
+            "question": "Sen buna izin verir miydin?",
+            "hook": "Artık bazı ödemeleri insan değil yazılım yapıyor",
+            "source": {"url": "https://example.com/a", "title": "x"}})
+        p = s.sabah_postu(r, gecmis=[])
+        self.assertTrue(p["govde"].startswith("Artık bazı ödemeleri insan değil yazılım yapıyor."))
+        self.assertTrue(p["kalip"].startswith("kanca/"))
+        self.assertIn("Bir banka yapay zeka ajanlarına kripto cüzdanı açtı.", p["govde"])
+        r2 = dict(r, sabahPostu=dict(r["sabahPostu"], hook="Günaydın, bugün şunu konuşalım"))
+        self.assertFalse(s.sabah_postu(r2, gecmis=[])["kalip"].startswith("kanca"))
+
+    def test_kaliplarda_tire_ve_yasakli_soz_yok(self):
+        hepsi = [k for g in s.ACILIS_KALIPLARI.values() for _, k in g] + s.ANLAM_KOPRULERI + s.UYARI_SOYLEYISLERI
+        for k in hepsi:
+            self.assertNotRegex(k, "[\u2012-\u2015]")
+            self.assertNotRegex(s.tr_kucuk(k), r"hedef|tahmin|al sat|kazan|garanti")
+        for g in s.ACILIS_KALIPLARI.values():
+            self.assertEqual(len(g), 8)
+
+    def test_x_ilk_yanit_link_ve_doner(self):
+        yanitlar = {s.x_yanit_metni(f"2026-12-{g:02d}") for g in range(5, 10)}
+        self.assertEqual(len(yanitlar), 5)
+        for y in yanitlar:
+            self.assertIn("https://dogukanlive.com/bugun/", y)
+        self.assertEqual(s.x_yanit_metni("2026-12-05T05:30:00.000Z"), s.x_yanit_metni("2026-12-05"))
+        self.assertEqual(s.x_yanit_metni("bozuk"), s.X_YANIT)
 
 
 class SaatTestleri(unittest.TestCase):
@@ -226,8 +298,8 @@ class MetinTestleri(unittest.TestCase):
 
     def test_x_metni(self):
         t = s.x_metni(RAPOR)                                  # 8 Eki 2026 Perşembe -> B (araç)
-        self.assertTrue(t.startswith("Günaydın. Bugünün yapay zeka aracı: "))
-        self.assertTrue(t.endswith("Yatırım tavsiyesi değildir."))
+        self.assertTrue(any(a["ad"] in t.split("\n")[0] for a in s.AI_ARACLARI))
+        self.assertTrue(t.endswith(tuple(s.UYARI_SOYLEYISLERI)))
         self.assertLessEqual(len(t), 280)
         self.assertLessEqual(s.kelime_sayisi(t), 80)
         self.assertIn("?", t)
@@ -248,7 +320,7 @@ class MetinTestleri(unittest.TestCase):
         self.assertEqual([k for k in ta.split() if k.startswith("#")], ["#günaydın", "#gündem", "#ekonomi", "#haber"])
         for e in etiketler:
             self.assertNotRegex(s.tr_kucuk(e), r"kripto|crypto|bitcoin|btc|coin")
-        self.assertIn("Yatırım tavsiyesi değildir.", t)
+        self.assertIn("yatırım tavsiyesi", s.tr_kucuk(t))
 
     def test_tiktok_etiket_filtresi(self):
         girdi = ["#günaydın", "#Kripto", "#KRİPTOPARA", "#bitcoin", "#BTC", "#altcoin", "#Crypto", "#haber"]

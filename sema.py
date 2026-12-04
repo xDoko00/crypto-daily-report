@@ -121,6 +121,8 @@ _SABAH_POSTU = {
         "title": {"type": "string", "minLength": 10, "maxLength": 90},
         "meaning": {"type": "string", "minLength": 10, "maxLength": 120},
         "question": {"type": "string", "minLength": 5, "maxLength": 70},
+        # İsteğe bağlı günün kancası: postun ilk cümlesi (sosyal.py önce bunu dener).
+        "hook": {"type": "string", "minLength": 10, "maxLength": 80},
         "source": _KAYNAK,
     },
 }
