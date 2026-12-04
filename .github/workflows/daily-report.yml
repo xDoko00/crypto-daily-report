@@ -229,6 +229,8 @@ jobs:
           # (Buffer dueAt 05:30 UTC) zamanlanır; adım geç kalırsa şimdi + 10 dk.
           # TikTok'a 20 sn fragman gider (TIKTOK_KISA=kapali: eski tam video).
           SOSYAL_SAAT_TR:          "08:30"
+          # Format C kripto hava durumu (Doğukan 4 Ara onayı): Çar + Cmt
+          SABAH_HAVA:              "acik"
           VIDEO_RAPOR:             ${{ runner.temp }}/video-rapor.json
           VIDEO_KOPYA:             ${{ runner.temp }}/gunaydin.mp4
         run: |
