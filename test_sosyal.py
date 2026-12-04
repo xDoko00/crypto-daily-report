@@ -246,9 +246,11 @@ class CesitlilikTestleri(unittest.TestCase):
 
     def test_kaliplarda_tire_ve_yasakli_soz_yok(self):
         hepsi = [k for g in s.ACILIS_KALIPLARI.values() for _, k in g] + s.ANLAM_KOPRULERI + s.UYARI_SOYLEYISLERI
+        hepsi += [k for _, k in s.ACILIS_KALIPLARI.get("C", [])] + s.HAVA_UYARILARI + s.HAVA_SORULARI
         for k in hepsi:
             self.assertNotRegex(k, "[\u2012-\u2015]")
-            self.assertNotRegex(s.tr_kucuk(k), r"hedef|tahmin|al sat|kazan|garanti")
+            k = s.tr_kucuk(k).replace("tahmin yok", "").replace("tahmin değil", "")   # yalnız olumsuz
+            self.assertNotRegex(k, r"hedef|tahmin|al sat|kazan|garanti")
         for g in s.ACILIS_KALIPLARI.values():
             self.assertEqual(len(g), 8)
 
@@ -259,6 +261,59 @@ class CesitlilikTestleri(unittest.TestCase):
             self.assertIn("https://dogukanlive.com/bugun/", y)
         self.assertEqual(s.x_yanit_metni("2026-12-05T05:30:00.000Z"), s.x_yanit_metni("2026-12-05"))
         self.assertEqual(s.x_yanit_metni("bozuk"), s.X_YANIT)
+
+
+class HavaDurumuTestleri(unittest.TestCase):
+    """Format C: kripto hava durumu. Varsayılan kapalı; açıkken Çar + Cmt."""
+    ACIK = {"SABAH_HAVA": "acik"}
+
+    def test_varsayilan_kapali(self):
+        self.assertEqual(s.hava_gunleri({}), set())
+        p = s.sabah_postu(dict(RAPOR_A, id="2026-12-09"), gecmis=[], ortam={})
+        self.assertEqual(p["plan"], "A")
+
+    def test_acik_gunler_ve_ayar(self):
+        self.assertEqual(s.hava_gunleri(self.ACIK), {2, 5})
+        self.assertEqual(s.hava_gunleri({"SABAH_HAVA": "acik", "SABAH_HAVA_GUNLERI": "4"}), {4})
+        self.assertEqual(s.hava_gunleri({"SABAH_HAVA": "acik", "SABAH_HAVA_GUNLERI": "x"}), {2, 5})
+
+    def test_hava_metni_kurallar(self):
+        taban = json.loads(json.dumps(RAPOR_A))
+        taban["market"]["coins"] = {"BTC": {"change24h": -11.7}, "ETH": {"change24h": -4.2},
+                                    "SOL": {"change24h": -4.2}, "BNB": {"change24h": -9}, "XRP": {"change24h": -8.4}}
+        for g in ("2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16"):
+            r = dict(taban, id=g)
+            p = s.sabah_postu(r, gecmis=[], ortam=self.ACIK)
+            self.assertEqual((p["plan"], p["format"], p["tur"]), ("C", "C", "C-hava"))
+            t = s.x_metni(r, p)
+            self.assertLessEqual(len(t), 280)
+            self.assertLessEqual(s.kelime_sayisi(t), 80)
+            self.assertNotRegex(t, "[\u2012-\u2015]")
+            self.assertEqual(s.supheli_kelimeler(t), [])
+            self.assertIn("yatırım tavsiyesi", s.tr_kucuk(t))
+            self.assertNotRegex(s.tr_kucuk(t), r"https?://|\bal\b|\bsat\b|hedef|bekleniyor|olacak")
+            self.assertIn("fırtına uyarısı", t)                  # BTC -11,7
+            self.assertIn("%11,7 düşüş", t)
+
+    def test_hava_esikleri(self):
+        self.assertEqual(s._hava_durumu(-11.7), "fırtına uyarısı")
+        self.assertEqual(s._hava_durumu(-4), "sağanak yağış")
+        self.assertEqual(s._hava_durumu(0.2), "parçalı bulutlar")
+        self.assertEqual(s._hava_durumu(8), "kavurucu sıcak")
+        self.assertEqual(s._hareket(0.3), "neredeyse yatay")
+
+    def test_altcoin_sis(self):
+        r = json.loads(json.dumps(RAPOR_A))
+        r["market"]["coins"] = {"BTC": {"change24h": -2}, "ETH": {"change24h": 0.2},
+                                "SOL": {"change24h": 3}, "XRP": {"change24h": -3}}
+        h = s.format_c(r)
+        self.assertIn("sis var", " ".join(h["bilgiler"]))
+
+    def test_veri_yoksa_a_ya_duser(self):
+        r = json.loads(json.dumps(RAPOR_A))
+        r["market"]["coins"] = {}
+        p = s.sabah_postu(dict(r, id="2026-12-09"), gecmis=[], ortam=self.ACIK)
+        self.assertEqual((p["plan"], p["format"]), ("C", "A"))
 
 
 class SaatTestleri(unittest.TestCase):

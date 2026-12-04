@@ -595,7 +595,8 @@ def cesitlendir(ham, gun, gecmis7=()):
         yid, yapi = YAPILAR[(s + j) % len(YAPILAR)]
         bilgi = bilgiler[(s + j) % len(bilgiler)]
         soru = sorular[(s + j) % len(sorular)]
-        uyari = UYARI_SOYLEYISLERI[(s + j) % len(UYARI_SOYLEYISLERI)]
+        uyarilar = ham.get("uyarilar") or UYARI_SOYLEYISLERI
+        uyari = uyarilar[(s + j) % len(uyarilar)]
         if kid == "kanca":
             # Kanca açılışta, başlık arkasında; sığmazsa anlam cümlesi düşer.
             acilis, baslik = sablon, _nokta(ham["degerler"]["baslik"])
@@ -606,7 +607,11 @@ def cesitlendir(ham, gun, gecmis7=()):
                 continue
         else:
             acilis = _nokta(sablon.format(**ham["degerler"]))
+            if "{btc_durum}" in sablon and ham.get("bilgi_btc_sonra"):
+                bilgi = ham["bilgi_btc_sonra"]
             govde = yapi.format(acilis=acilis, bilgi=bilgi, soru=soru)
+            if not _metin_gecerli(govde, uyari) and ham.get("bilgi_yedek"):
+                govde = yapi.format(acilis=acilis, bilgi=ham["bilgi_yedek"], soru=soru)
         if not _metin_gecerli(govde, uyari):
             continue
         benz = en_yuksek_benzerlik(govde, onceki)
@@ -614,7 +619,7 @@ def cesitlendir(ham, gun, gecmis7=()):
     if not adaylar:
         return None
     _, govde, kid, yid, uyari, benz = min(adaylar, key=lambda a: a[0])
-    p = {k: v for k, v in ham.items() if k not in ("bilgiler", "sorular", "degerler", "kanca", "grup")}
+    p = {k: v for k, v in ham.items() if k not in ("bilgiler", "sorular", "degerler", "kanca", "grup", "uyarilar", "bilgi_yedek", "bilgi_btc_sonra")}
     return dict(p, govde=govde, kalip=f"{kid}/{yid}", uyari=uyari, benzerlik=round(benz, 2))
 
 
@@ -622,7 +627,7 @@ def _gecerli(p):
     return bool(p) and _metin_gecerli(p["govde"], p.get("uyari"))
 
 
-def sabah_postu(rapor, gecmis=None, kayit=None):
+def sabah_postu(rapor, gecmis=None, kayit=None, ortam=None):
     """Günün postu: dict(format, plan, tur, konu, govde, kalip, uyari, benzerlik).
     `gecmis` verilmezse son 7 günün kaydı (konu/tür tekrarı için son 3 gün, metin
     benzerliği ve açılış kalıbı için son 7 gün). A günü API verisi yoksa B aracına düşer."""
@@ -632,7 +637,10 @@ def sabah_postu(rapor, gecmis=None, kayit=None):
     gecmis3 = [r for r in gecmis if (r.get("tarih") or alt3) >= alt3]
     plan = gun_formati(g)
     hamlar = []
-    if plan == "A":
+    if g.weekday() in hava_gunleri(ortam):
+        plan = "C"
+        hamlar = [format_c(rapor, gecmis3), format_a(rapor, gecmis3)]
+    elif plan == "A":
         hamlar = [format_a(rapor, gecmis3)]
     elif g.weekday() == 6:
         hamlar = [format_b_haber(rapor, gecmis3)]
@@ -653,8 +661,123 @@ def x_metni(rapor, post=None):
 
 def tiktok_metni(rapor, post=None):
     post = post or sabah_postu(rapor)
-    etiket = TIKTOK_ETIKETLER if post["format"] == "A" else TIKTOK_ETIKETLER_B
+    etiket = TIKTOK_ETIKETLER if post["format"] in ("A", "C") else TIKTOK_ETIKETLER_B
     return f"{post['govde']}\n\n{post.get('uyari') or KISA_UYARI}\n\n" + " ".join(guvenli_etiketler(etiket))
+
+
+# --------------------------------------------------------------------------- #
+# Format C "Kripto hava durumu" (ödünç format: TV hava durumu sunumu).
+# Yalnız son 24 saatin GERÇEK verisi hava diliyle anlatılır: yağış = düşüş,
+# güneş = yükseliş, sis = yönler karışık, hissedilen sıcaklık = korku endeksi.
+# Tahmin yok ("haftalık tahmin" değil "dünün raporu"), al-sat yok; metin sondaki
+# uyarı bandına kadar formattan çıkmaz. Varsayılan KAPALI (A/B testi bozulmasın):
+#   SABAH_HAVA=acik               formatı açar
+#   SABAH_HAVA_GUNLERI=2,5        hangi günler (weekday, 0=Pzt; vars. Çar + Cmt, A günlerinin yerine)
+# --------------------------------------------------------------------------- #
+
+VARSAYILAN_HAVA_GUNLERI = (2, 5)
+
+ACILIS_KALIPLARI["C"] = [
+    ("C1", "Günaydın, kripto hava durumu."),
+    ("C2", "Bugün Bitcoin cephesinde {btc_durum}."),
+    ("C3", "Kripto hava durumu. Haftalık tahmin yok, dünün raporu var."),
+    ("C4", "Dünün kripto hava raporu geldi."),
+    ("C5", "Günaydın. Piyasada hava nasıldı, son 24 saat."),
+    ("C6", "Kripto haritasına bakalım, son 24 saat."),
+    ("C7", "Bu sabahki hava bülteni Bitcoin'den: {btc_durum}."),
+    ("C8", "Günaydın. Kripto meteorolojisinden dünün raporu."),
+]
+
+HAVA_SORULARI = ["Senin ekranda hava nasıl?",
+                 "Sen böyle havada piyasaya bakar mısın?",
+                 "Dünün havasını sen nasıl geçirdin?"]
+
+HAVA_UYARILARI = ["Uyarı bandı: tahmin değil, dünün raporu. Yatırım tavsiyesi değil.",
+                  "Alt bant: son 24 saatin kaydı, yatırım tavsiyesi değil.",
+                  "Uyarı: yalnız geçmiş 24 saat. Yatırım tavsiyesi değil."]
+
+
+def hava_gunleri(ortam=None):
+    """SABAH_HAVA=acik ise format C günleri (weekday kümesi), kapalıysa boş küme."""
+    ortam = os.environ if ortam is None else ortam
+    if tr_kucuk((ortam.get("SABAH_HAVA") or "").strip()) not in ("acik", "açık", "1", "true", "on"):
+        return set()
+    ham = (ortam.get("SABAH_HAVA_GUNLERI") or "").strip()
+    try:
+        gunler = {int(x) for x in ham.split(",") if x.strip()} if ham else set(VARSAYILAN_HAVA_GUNLERI)
+    except ValueError:
+        gunler = set(VARSAYILAN_HAVA_GUNLERI)
+    return {g for g in gunler if 0 <= g <= 6}
+
+
+def _hava_durumu(degisim):
+    """24 saatlik % değişim -> hava. Yalnız olmuş hareketi anlatır."""
+    if degisim <= -7:
+        return "fırtına uyarısı"
+    if degisim <= -3:
+        return "sağanak yağış"
+    if degisim <= -1:
+        return "hafif yağmur"
+    if degisim < 1:
+        return "parçalı bulutlar"
+    if degisim < 3:
+        return "güneşli aralıklar"
+    if degisim < 7:
+        return "bol güneş"
+    return "kavurucu sıcak"
+
+
+def _hareket(degisim):
+    if abs(degisim) < 1:
+        return "neredeyse yatay"
+    return f"%{_sayi_tr(abs(degisim))} {'düşüş' if degisim < 0 else 'yükseliş'}"
+
+
+def _hissedilen(v):
+    return "buz gibi" if v <= 25 else "serin" if v <= 45 else "ılık" if v <= 55 else "sıcak" if v <= 75 else "bunaltıcı"
+
+
+def format_c(rapor, gecmis=()):
+    """Kripto hava durumu. BTC + ETH değişimi yoksa None (A'ya düşer)."""
+    m = rapor.get("market") or {}
+    coins = m.get("coins") or {}
+
+    def ch(k):
+        v = (coins.get(k) or {}).get("change24h")
+        return v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+
+    btc, eth = ch("BTC"), ch("ETH")
+    if btc is None or eth is None:
+        return None
+    alt = [v for k, v in ((k, ch(k)) for k in coins if k not in ("BTC", "ETH")) if v is not None]
+    if alt and max(alt) > 0.5 and min(alt) < -0.5:
+        alt_d = "sis var, yönler karışık"
+    elif alt:
+        alt_d = _hava_durumu(sum(alt) / len(alt))
+    else:
+        alt_d = ""
+    fg = (m.get("fearGreed") or {}).get("value")
+    his = ""
+    if isinstance(fg, (int, float)) and not isinstance(fg, bool):
+        his = f"{int(round(fg))}, {_hissedilen(fg)}"
+    bd, ed = _hava_durumu(btc), _hava_durumu(eth)
+    bh, eh = _hareket(btc), _hareket(eth)
+    v0 = [f"Bitcoin: {bd}, {bh}.", f"Ethereum: {ed}, {eh}."]
+    v1 = [f"Bitcoin'de {bd} var, {bh}.", f"ETH'de {ed}, {eh}."]
+    v2 = [f"Bitcoin'de {bd}: {bh}. Ethereum'da {ed}: {eh}."]
+    kisa = " ".join(v2)                       # sığmazsa yalnız BTC + ETH
+    if alt_d:
+        v0.append(f"Altcoinler: {alt_d}.")
+        v2.append(f"Altcoinlerde {alt_d}.")
+    if his:
+        v1.append(f"Hissedilen: {his} (korku endeksi).")
+        v2.append(f"Korku endeksi {his}.")
+    bilgiler = ["\n".join(v0), "\n".join(v1), " ".join(v2)]
+    # Açılış BTC havasını zaten söylediyse (C2/C7) gövde onu tekrar etmez.
+    btc_sonra = " ".join([f"Son 24 saatte {bh}.", f"Ethereum'da {ed}: {eh}."] + v2[1:])
+    return {"format": "C", "tur": f"C-hava", "konu": f"hava: BTC {bd}, ETH {ed}", "grup": "C",
+            "degerler": {"btc_durum": bd}, "bilgiler": bilgiler, "sorular": HAVA_SORULARI,
+            "uyarilar": HAVA_UYARILARI, "bilgi_yedek": kisa, "bilgi_btc_sonra": btc_sonra}
 
 
 def son_acilislar(gun, gun_sayisi=BENZERLIK_GUN, yol=None):
@@ -1580,7 +1703,7 @@ def paylas(rapor, video, ortam=None, buffer=None, release=None, bildir=None, sim
                 bildir("⚠️ Sosyal medya: hiçbir platforma gönderilmedi.\n" + _maddeler(sorunlar))
             return sonuc
 
-        post = sabah_postu(rapor, kayit=kayit_yolu(durum_yolu))
+        post = sabah_postu(rapor, kayit=kayit_yolu(durum_yolu), ortam=ortam)
         log(f"[sosyal] sabah postu: format {post['format']} (plan {post['plan']}, {post['tur']}) "
             f"konu: {post['konu']} · kalıp {post.get('kalip')} · 7 gün benzerlik {post.get('benzerlik')}")
         metinler = {"instagram": "", "x": x_metni(rapor, post), "tiktok": tiktok_metni(rapor, post)}
@@ -1765,7 +1888,7 @@ def manychat(rapor, ortam=None, http=None, bildir=None):
         return None
 
 
-def ornek_metinler(rapor, baslangic=None, gun_sayisi=7, raporlar=None):
+def ornek_metinler(rapor, baslangic=None, gun_sayisi=7, raporlar=None, ortam=None):
     """Kuru deneme: ardışık günlerin X/TikTok metni (son-7-gün kuralları bellekte, Buffer'a gitmez).
     `raporlar` {tarih: rapor} verilirse o günün gerçek rapor verisi kullanılır."""
     bas = date.fromisoformat(baslangic or rapor["id"])
@@ -1774,7 +1897,7 @@ def ornek_metinler(rapor, baslangic=None, gun_sayisi=7, raporlar=None):
         g = (bas + timedelta(days=i)).isoformat()
         r = dict((raporlar or {}).get(g) or rapor, id=g)
         alt = (bas + timedelta(days=i - BENZERLIK_GUN)).isoformat()
-        post = sabah_postu(r, gecmis=[k for k in gecmis if k["tarih"] >= alt])
+        post = sabah_postu(r, gecmis=[k for k in gecmis if k["tarih"] >= alt], ortam=ortam)
         x = x_metni(r, post)
         satirlar += [f"===== {g} {_TR_GUNLER[date.fromisoformat(g).weekday()]} · format {post['format']} "
                      f"(plan {post['plan']}, {post['tur']}) · kalıp {post['kalip']} · 7 gün benzerlik "
@@ -1799,11 +1922,13 @@ def main(argv=None):
     o.add_argument("--rapor", required=True)
     o.add_argument("--baslangic", default=None, help="YYYY-MM-DD (vars. rapor günü)")
     o.add_argument("--gun", type=int, default=7)
+    o.add_argument("--hava", action="store_true", help="format C (kripto hava durumu) açık say")
     a = ap.parse_args(argv)
     if a.komut == "ornek":
         with open(a.rapor, encoding="utf-8") as f:
             rapor = json.load(f)
-        print("\n".join(ornek_metinler(rapor, a.baslangic, a.gun)))
+        ortam = dict(os.environ, SABAH_HAVA="acik") if a.hava else None
+        print("\n".join(ornek_metinler(rapor, a.baslangic, a.gun, ortam=ortam)))
         return 0
     try:
         with open(a.rapor, encoding="utf-8") as f:
