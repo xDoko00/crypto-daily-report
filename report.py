@@ -135,7 +135,8 @@ Yanıtın SADECE geçerli bir JSON nesnesi olsun. Açıklama cümlesi, başlık,
     "turkey": {"hasNews": false, "items": []},
     "risks": ["Kısa risk maddesi"]
   },
-  "followUps": ["Yarın sonucuna bakılacak ölçülebilir madde"]
+  "followUps": ["Yarın sonucuna bakılacak ölçülebilir madde"],
+  "sabahPostu": {"title": "Tek haber, kısa", "meaning": "Bu haberin sıradan biri için anlamı", "question": "Takipçiye kısa soru", "hook": "Postun ilk cümlesi, bugüne özel kanca", "source": {"url": "https://...", "title": "Haberin başlığı", "publisher": "Reuters"}}
 }
 
 ALAN KURALLARI:
@@ -149,6 +150,7 @@ ALAN KURALLARI:
 - "turkey": SPK, MKK, TCMB, BDDK veya mevzuatta YENİ gelişme varsa "hasNews": true ve maddeleri kaynaklarıyla yaz. Yoksa "hasNews": false ve "items": []. Asla uydurma.
 - "risks": en fazla 2-3 kısa madde.
 - "followUps": bugün öne çıkan, YARIN sonucuna bakılacak 2-4 madde. Her biri kısa ve sonucu ölçülebilir olsun (ör. "ABD TÜFE verisi beklentiyi aştı mı").
+- "sabahPostu": sabah X/TikTok postu için yapay zeka ile kriptonun kesiştiği TEK haber (yoksa son 24 saatin en önemli yapay zeka haberi). Kaynak zorunlu, gerçekten okuduğun https sayfa. "title" en fazla 90 karakter, düz cümle, ne olduğunu söyler. "meaning" en fazla 120 karakter: bu haberin sıradan biri için anlamı, sade A2 Türkçe, tahmin yok. "question" en fazla 70 karakter, takipçiye samimi kısa soru, soru işaretiyle biter (ör. "Sen bunu kullanır mıydın?"). Fiyat, al/sat, kazanç sözü YOK. "hook" (isteğe bağlı) en fazla 80 karakter: postun İLK cümlesi, yalnız bugünün haberine özel kanca. "Günaydın" ile BAŞLAMA, "Bugünün haberi" gibi kalıp kullanma. Her gün farklı bir yoldan gir: şaşırtan bir gerçek, kaynakta yazan somut bir rakam, kısa bir soru, bir karşılaştırma ya da "dün X oldu" gibi düz bir olay cümlesi. Rakam yalnız kaynakta yazıyorsa. Tahmin, fiyat, al/sat, abartı ("şok", "inanılmaz") YOK. Emin değilsen "hook" alanını hiç yazma. Uygun haber yoksa veya kaynağını doğrulayamadıysan "sabahPostu": null yaz. Aşağıda "SON SABAH POSTU KONULARI" verildiyse onlarla aynı haberi SEÇME. "SON 7 GÜNÜN AÇILIŞLARI" verildiyse "hook" bunlara kelime ve cümle yapısı olarak BENZEMESİN (X aynı/benzer metni spam sayar).
 
 İÇERİK KURALLARI:
 - Al/sat/tut önerisi, fiyat hedefi, garanti veya kesin tahmin verme.
@@ -486,6 +488,26 @@ def json_ayikla(cikti):
     return json.loads(metin[bas:son + 1])
 
 
+def son_sabah_konulari(gun_sayisi=3):
+    """state/sabah-postlari.csv'den son günlerin sabah postu konuları (hata = boş liste)."""
+    try:
+        import sosyal
+        return [k for k in sosyal.son_konular(datetime.now(IST).date(), gun_sayisi) if k][:6]
+    except Exception as e:                          # noqa: BLE001
+        print(f"[uyarı] son sabah postu konuları okunamadı: {e}", file=sys.stderr)
+        return []
+
+
+def son_sabah_acilislari(gun_sayisi=7):
+    """state/sabah-postlari.csv'den son 7 günün sabah postu açılış cümleleri (hata = boş liste)."""
+    try:
+        import sosyal
+        return [a for a in sosyal.son_acilislar(datetime.now(IST).date(), gun_sayisi) if a][:7]
+    except Exception as e:                          # noqa: BLE001
+        print(f"[uyarı] son sabah postu açılışları okunamadı: {e}", file=sys.stderr)
+        return []
+
+
 def llm_ciktisi_uret(market_data, dun_takip):
     """Modelden şemaya uyan JSON alır; uymazsa hatayı söyleyip düzeltmesini ister.
 
@@ -504,6 +526,12 @@ def llm_ciktisi_uret(market_data, dun_takip):
                                 "sonuçlarını araştır): ") + "; ".join(dun_takip)
     else:
         temel += chr(10) * 2 + 'DÜNKÜ TAKİP MADDELERİ: yok (sections.yesterday boş dizi olsun).'
+    son_konular = son_sabah_konulari()
+    if son_konular:
+        temel += chr(10) * 2 + "SON SABAH POSTU KONULARI (sabahPostu bunlarla aynı haber olmasın): " + "; ".join(son_konular)
+    son_acilis = son_sabah_acilislari()
+    if son_acilis:
+        temel += chr(10) * 2 + "SON 7 GÜNÜN AÇILIŞLARI (hook bunlara benzemesin): " + " | ".join(son_acilis)
 
     print("[bilgi] Claude Code raporu üretiyor (web araması yapılıyor)...", file=sys.stderr)
     veri = _llm_dogrulanmis(temel)
@@ -1384,8 +1412,9 @@ def main():
             print("[bilgi] Kanal filtresi engellediği için video/sosyal atlandı.", file=sys.stderr)
         elif video_dosyasi:
             try:
+                # sabahPostu kanonik rapora girmez; yalnız sosyal adımına giden kopyada.
                 with open(video_dosyasi, "w", encoding="utf-8") as f:
-                    json.dump(rapor, f, ensure_ascii=False)
+                    json.dump(dict(rapor, sabahPostu=llm_ciktisi.get("sabahPostu")), f, ensure_ascii=False)
                 print("[bilgi] Video ayrı adımda üretilecek.", file=sys.stderr)
             except Exception as v_hata:           # noqa: BLE001
                 print(f"[uyarı] Video için rapor yazılamadı: {v_hata}", file=sys.stderr)

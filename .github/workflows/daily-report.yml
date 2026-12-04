@@ -225,6 +225,12 @@ jobs:
           COINGECKO_DEMO_API_KEY:  ${{ secrets.COINGECKO_DEMO_API_KEY }}
           SOSYAL_YAYIN:            "acik"
           SOSYAL_GECIKME_DK:       "30"
+          # Sabah postu A/B testi (5-18 Ara): X + TikTok + IG hikâye SABİT 08:30 TSİ'ye
+          # (Buffer dueAt 05:30 UTC) zamanlanır; adım geç kalırsa şimdi + 10 dk.
+          # TikTok'a 20 sn fragman gider (TIKTOK_KISA=kapali: eski tam video).
+          SOSYAL_SAAT_TR:          "08:30"
+          # Format C kripto hava durumu (Doğukan 4 Ara onayı): Çar + Cmt
+          SABAH_HAVA:              "acik"
           VIDEO_RAPOR:             ${{ runner.temp }}/video-rapor.json
           VIDEO_KOPYA:             ${{ runner.temp }}/gunaydin.mp4
         run: |
@@ -247,6 +253,7 @@ jobs:
         run: |
           [ -f state/video-son-kullanim.json ] && git add state/video-son-kullanim.json || true
           [ -f state/sosyal-son.json ] && git add state/sosyal-son.json || true
+          [ -f state/sabah-postlari.csv ] && git add state/sabah-postlari.csv || true
           if git diff --cached --quiet; then
             echo "degisiklik yok"
           else

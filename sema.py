@@ -110,6 +110,23 @@ _KISA_ZAMANLI_MADDE = {
     },
 }
 
+# Sabah sosyal postu (X/TikTok, format B "1 haber 1 anlam") için isteğe bağlı alan.
+# Kanonik rapora GİRMEZ (web şeması değişmez); yalnız sosyal.py'ye giden rapor
+# kopyasına eklenir. Geçersizse rapor durmaz: dogrula_llm_ciktisi alanı atar.
+_SABAH_POSTU = {
+    "type": ["object", "null"],
+    "required": ["title", "meaning", "question", "source"],
+    "additionalProperties": False,
+    "properties": {
+        "title": {"type": "string", "minLength": 10, "maxLength": 90},
+        "meaning": {"type": "string", "minLength": 10, "maxLength": 120},
+        "question": {"type": "string", "minLength": 5, "maxLength": 70},
+        # İsteğe bağlı günün kancası: postun ilk cümlesi (sosyal.py önce bunu dener).
+        "hook": {"type": "string", "minLength": 10, "maxLength": 80},
+        "source": _KAYNAK,
+    },
+}
+
 # LLM'in üretmesi beklenen bölüm. Kanonik raporun yalnızca bu kısmı modelden gelir.
 LLM_SEMASI = {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -171,6 +188,7 @@ LLM_SEMASI = {
             "type": "array", "minItems": 1, "maxItems": 5,
             "items": {"type": "string", "minLength": 5, "maxLength": 200},
         },
+        "sabahPostu": _SABAH_POSTU,
     },
 }
 
@@ -388,8 +406,24 @@ def dogrula(rapor):
     return True
 
 
+def sabah_postu_ayikla(veri):
+    """İsteğe bağlı `sabahPostu` alanı şemaya uymuyorsa ATAR (rapor durmasın).
+    -> atılma sebebi ya da None."""
+    if not isinstance(veri, dict) or "sabahPostu" not in veri:
+        return None
+    try:
+        _dogrula_sema(veri["sabahPostu"], _SABAH_POSTU, "llm.sabahPostu")
+        return None
+    except RaporSemaHatasi as e:
+        veri.pop("sabahPostu", None)
+        import sys
+        print(f"[uyarı] sabahPostu alanı atıldı (rapor etkilenmez): {e}", file=sys.stderr)
+        return str(e)
+
+
 def dogrula_llm_ciktisi(veri):
     """Modelden gelen ham JSON'u, kanonik rapora gömmeden önce doğrular."""
+    sabah_postu_ayikla(veri)
     _dogrula_sema(veri, LLM_SEMASI, "llm")
     return True
 

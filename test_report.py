@@ -174,6 +174,43 @@ class SemaDogrulama(unittest.TestCase):
             sema.dogrula(rapor)
 
 
+class SabahPostuAlani(unittest.TestCase):
+    """report.py istemindeki isteğe bağlı sabahPostu (sosyal format B '1 haber 1 anlam')."""
+    SP = {"title": "OpenAI ajanlar için ödeme altyapısı açtı", "meaning": "Yapay zeka küçük ödemeleri senin yerine yapabilecek",
+          "question": "Sen buna izin verir miydin?", "source": {"url": "https://example.com/haber", "title": "Haber"}}
+
+    def test_gecerli_alan_kalir(self):
+        v = copy.deepcopy(LLM_CIKTISI)
+        v["sabahPostu"] = dict(self.SP)
+        sema.dogrula_llm_ciktisi(v)
+        self.assertEqual(v["sabahPostu"]["title"], self.SP["title"])
+
+    def test_null_gecerli(self):
+        v = copy.deepcopy(LLM_CIKTISI)
+        v["sabahPostu"] = None
+        sema.dogrula_llm_ciktisi(v)
+        self.assertIn("sabahPostu", v)
+
+    def test_gecersiz_alan_atilir_rapor_durmaz(self):
+        v = copy.deepcopy(LLM_CIKTISI)
+        v["sabahPostu"] = dict(self.SP, source={"url": "http://guvensiz", "title": "x"})
+        with mock.patch("sys.stderr"):
+            sema.dogrula_llm_ciktisi(v)
+        self.assertNotIn("sabahPostu", v)
+
+    def test_kanonik_rapora_girmez(self):
+        v = copy.deepcopy(LLM_CIKTISI)
+        v["sabahPostu"] = dict(self.SP)
+        r = sema.rapor_kur(MARKET, v, "2026-08-19", "19 Ağustos 2026", "2026-08-19T08:00:00+03:00")
+        self.assertNotIn("sabahPostu", r)
+        sema.dogrula(r)
+
+    def test_istemde_alan_ve_tekrar_kurali(self):
+        self.assertIn('"sabahPostu"', report.PROMPT_SABLON if hasattr(report, "PROMPT_SABLON") else open(
+            report.__file__, encoding="utf-8").read())
+        self.assertIn("SON SABAH POSTU KONULARI", open(report.__file__, encoding="utf-8").read())
+
+
 class KaynakVeUrl(unittest.TestCase):
     def test_utm_temizlenir(self):
         self.assertEqual(

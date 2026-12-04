@@ -95,6 +95,251 @@ def sahte_ig(girdi, cikti, calisma):
     return cikti
 
 
+RAPOR_A = dict(RAPOR, id="2026-12-05", market={
+    "coins": {"BTC": {"priceUsd": 51835, "change24h": -2.1}},
+    "btcDominance": 55.2279, "totalMarketCapUsd": 1.887e12, "volume24hUsd": 2.289e11,
+    "fearGreed": {"value": 6, "label": "Aşırı Korku", "previousValue": 13, "weekAgoValue": 12}})
+
+
+class SabahPostuTestleri(unittest.TestCase):
+    def test_gun_formatlari(self):
+        # 5-11 Ara 2026: Cmt A, Paz B, Pzt A, Sal B, Çar A, Per B, Cuma A
+        self.assertEqual([s.gun_formati(f"2026-12-{g:02d}") for g in range(5, 12)],
+                         ["A", "B", "A", "B", "A", "B", "A"])
+
+    def test_format_a_api_sayisi_ve_kurallar(self):
+        p = s.sabah_postu(RAPOR_A, gecmis=[])
+        self.assertEqual((p["format"], p["plan"], p["tur"]), ("A", "A", "A-korku"))
+        t = s.x_metni(RAPOR_A, p)
+        self.assertIn("6", t.split("\n")[0])                 # açılış kalıbı döner, sayı hep ilk satırda
+        self.assertIn("100 üzerinden 6", t)
+        self.assertLessEqual(s.kelime_sayisi(t), 80)
+        self.assertLessEqual(len(t), 280)
+        self.assertNotRegex(t, "[\u2013\u2014]")
+        self.assertEqual(s.supheli_kelimeler(t), [])
+        self.assertNotRegex(s.tr_kucuk(t), r"hedef|tahmin|destek|direnç|\$")
+
+    def test_format_a_son_3_gunde_ayni_sayi_turu_tekrarlanmaz(self):
+        p = s.sabah_postu(RAPOR_A, gecmis=[{"tarih": "2026-12-04", "tur": "A-korku", "konu": "korku: 13"}])
+        self.assertNotEqual(p["tur"], "A-korku")
+        self.assertEqual(p["format"], "A")
+
+    def test_buyuk_hareket_once(self):
+        r = json.loads(json.dumps(RAPOR_A))
+        r["market"]["coins"]["BTC"]["change24h"] = -11.7
+        r["market"]["fearGreed"]["value"] = 45
+        p = s.sabah_postu(r, gecmis=[])
+        self.assertEqual(p["tur"], "A-degisim")
+        self.assertIn("%11,7 düştü", p["govde"])
+
+    def test_a_gunu_veri_yoksa_b_aracina_duser(self):
+        p = s.sabah_postu(dict(RAPOR, id="2026-12-05"), gecmis=[])
+        self.assertEqual((p["plan"], p["format"], p["tur"]), ("A", "B", "B-arac"))
+
+    def test_b_araci_yalniz_onayli_liste(self):
+        izinli = {"Claude", "Higgsfield", "ElevenLabs", "Remotion", "Gemini"}
+        self.assertEqual({a["ad"] for a in s.AI_ARACLARI}, izinli)
+        gorulen = []
+        for g in ("2026-12-06", "2026-12-08", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-17"):
+            p = s.sabah_postu(dict(RAPOR, id=g), gecmis=[])
+            self.assertEqual(p["format"], "B")
+            gorulen.append(p["konu"])
+            t = s.x_metni(dict(RAPOR, id=g), p)
+            self.assertLessEqual(len(t), 280)
+            self.assertLessEqual(s.kelime_sayisi(t), 80)
+            self.assertNotRegex(t, "[\u2013\u2014]")
+            self.assertEqual(s.supheli_kelimeler(t), [])
+        self.assertEqual(len(set(gorulen[:5])), 5)            # ilk 5 B günü 5 farklı araç
+
+    def test_b_ayni_arac_son_3_gunde_tekrarlanmaz(self):
+        p1 = s.sabah_postu(dict(RAPOR, id="2026-12-08"), gecmis=[])
+        p2 = s.sabah_postu(dict(RAPOR, id="2026-12-08"),
+                           gecmis=[{"tarih": "2026-12-06", "tur": "B-arac", "konu": p1["konu"]}])
+        self.assertNotEqual(p1["konu"], p2["konu"])
+
+    def test_pazar_haber_1_anlam(self):
+        r = dict(RAPOR, id="2026-12-06", sabahPostu={
+            "title": "OpenAI yapay zeka ajanları için ödeme sistemi açtı \u2014 kripto da var",
+            "meaning": "Yapay zeka senin yerine küçük ödemeler yapabilecek",
+            "question": "Sen yapay zekaya cüzdanını emanet eder miydin?",
+            "source": {"url": "https://example.com/a", "title": "x"}})
+        p = s.sabah_postu(r, gecmis=[])
+        self.assertEqual(p["tur"], "B-haber")
+        t = s.x_metni(r, p)
+        self.assertNotIn("\u2014", t)
+        self.assertTrue(any(k.split("{")[0] in t for k in s.ANLAM_KOPRULERI))
+        # aynı haber son 3 günde varsa araç gelir
+        p2 = s.sabah_postu(r, gecmis=[{"tarih": "2026-12-05", "tur": "B-haber", "konu": p["konu"]}])
+        self.assertEqual(p2["tur"], "B-arac")
+
+    def test_kayit_csv_ve_son_konular(self):
+        d = tempfile.mkdtemp()
+        yol = os.path.join(d, "sabah-postlari.csv")
+        for g, k in (("2026-12-01", "eski"), ("2026-12-03", "a"), ("2026-12-04", "b")):
+            s.kayit_yaz({"tarih": g, "format": "A", "tur": "A-korku", "konu": k}, yol)
+        s.kayit_yaz({"tarih": "2026-12-04", "format": "B", "tur": "B-arac", "konu": "c"}, yol)   # aynı gün üzerine yazar
+        self.assertEqual(s.son_konular("2026-12-05", 3, yol), ["a", "c"])
+        self.assertEqual(len(s.kayit_oku(yol)), 3)
+
+    def test_ornek_7_gun(self):
+        satirlar = s.ornek_metinler(RAPOR_A, "2026-12-05", 7)
+        basliklar = [x for x in satirlar if x.startswith("=====")]
+        self.assertEqual(len(basliklar), 7)
+        self.assertIn("format A", basliklar[0])
+        self.assertIn("format B", basliklar[1])
+
+
+class CesitlilikTestleri(unittest.TestCase):
+    """X copypasta/spam filtresi: her gün farklı açılış, cümle yapısı ve düşük benzerlik."""
+
+    def _yedi_gun(self, rapor=None):
+        satirlar = s.ornek_metinler(rapor or RAPOR_A, "2026-12-05", 14)
+        return satirlar
+
+    def test_benzerlik_rakamlari_maskeler(self):
+        self.assertEqual(s.benzerlik("Günaydın. Bugünün sayısı: 6.", "Günaydın. Bugünün sayısı: 13."), 1.0)
+        self.assertLess(s.benzerlik("Bugünün sayısı 6", "Hiç Claude kullandın mı?"), 0.2)
+
+    def test_14_gun_acilis_ve_benzerlik(self):
+        gecmis = []
+        for i in range(14):
+            g = f"2026-12-{5 + i:02d}"
+            alt = f"2026-12-{max(5 + i - 7, 1):02d}"
+            p = s.sabah_postu(dict(RAPOR_A, id=g), gecmis=[k for k in gecmis if k["tarih"] >= alt])
+            t = s.x_metni(dict(RAPOR_A, id=g), p)
+            self.assertLessEqual(len(t), 280)
+            self.assertLessEqual(s.kelime_sayisi(t), 80)
+            self.assertNotRegex(t, "[\u2013\u2014]")
+            self.assertNotRegex(t, r"https?://|dogukanlive")
+            self.assertEqual(s.supheli_kelimeler(t), [])
+            onceki7 = [k["metin"] for k in gecmis if k["tarih"] >= alt]
+            self.assertLess(s.en_yuksek_benzerlik(p["govde"], onceki7), s.BENZERLIK_ESIK, (g, p["govde"]))
+            ilk = t.split("\n")[0]
+            self.assertNotIn(ilk, [k["metin"].split("\n")[0] for k in gecmis[-7:]])
+            gecmis.append({"tarih": g, "tur": p["tur"], "konu": p["konu"], "kalip": p["kalip"], "metin": p["govde"]})
+        # 7 günlük pencerede açılış kalıbı tekrar etmez
+        for i in range(7, 14):
+            pencere = [k["kalip"].split("/")[0] for k in gecmis[i - 6:i + 1]]
+            self.assertEqual(len(pencere), len(set(pencere)), pencere)
+
+    def test_dunun_metni_tekrar_gelmez(self):
+        p1 = s.sabah_postu(dict(RAPOR_A, id="2026-12-07"), gecmis=[])
+        p2 = s.sabah_postu(dict(RAPOR_A, id="2026-12-07"),
+                           gecmis=[{"tarih": "2026-12-05", "tur": "A-hacim", "konu": "x",
+                                    "kalip": p1["kalip"], "metin": p1["govde"]}])
+        self.assertNotEqual(p1["kalip"].split("/")[0], p2["kalip"].split("/")[0])
+        self.assertLess(s.benzerlik(p1["govde"], p2["govde"]), s.BENZERLIK_ESIK)
+
+    def test_gunun_kancasi_once(self):
+        r = dict(RAPOR, id="2026-12-06", sabahPostu={
+            "title": "Bir banka yapay zeka ajanlarına kripto cüzdanı açtı",
+            "meaning": "Yapay zeka senin yerine küçük ödemeler yapabilecek",
+            "question": "Sen buna izin verir miydin?",
+            "hook": "Artık bazı ödemeleri insan değil yazılım yapıyor",
+            "source": {"url": "https://example.com/a", "title": "x"}})
+        p = s.sabah_postu(r, gecmis=[])
+        self.assertTrue(p["govde"].startswith("Artık bazı ödemeleri insan değil yazılım yapıyor."))
+        self.assertTrue(p["kalip"].startswith("kanca/"))
+        self.assertIn("Bir banka yapay zeka ajanlarına kripto cüzdanı açtı.", p["govde"])
+        r2 = dict(r, sabahPostu=dict(r["sabahPostu"], hook="Günaydın, bugün şunu konuşalım"))
+        self.assertFalse(s.sabah_postu(r2, gecmis=[])["kalip"].startswith("kanca"))
+
+    def test_kaliplarda_tire_ve_yasakli_soz_yok(self):
+        hepsi = [k for g in s.ACILIS_KALIPLARI.values() for _, k in g] + s.ANLAM_KOPRULERI + s.UYARI_SOYLEYISLERI
+        hepsi += [k for _, k in s.ACILIS_KALIPLARI.get("C", [])] + s.HAVA_UYARILARI + s.HAVA_SORULARI
+        for k in hepsi:
+            self.assertNotRegex(k, "[\u2012-\u2015]")
+            k = s.tr_kucuk(k).replace("tahmin yok", "").replace("tahmin değil", "")   # yalnız olumsuz
+            self.assertNotRegex(k, r"hedef|tahmin|al sat|kazan|garanti")
+        for g in s.ACILIS_KALIPLARI.values():
+            self.assertEqual(len(g), 8)
+
+    def test_x_ilk_yanit_link_ve_doner(self):
+        yanitlar = {s.x_yanit_metni(f"2026-12-{g:02d}") for g in range(5, 10)}
+        self.assertEqual(len(yanitlar), 5)
+        for y in yanitlar:
+            self.assertIn("https://dogukanlive.com/bugun/", y)
+        self.assertEqual(s.x_yanit_metni("2026-12-05T05:30:00.000Z"), s.x_yanit_metni("2026-12-05"))
+        self.assertEqual(s.x_yanit_metni("bozuk"), s.X_YANIT)
+
+
+class HavaDurumuTestleri(unittest.TestCase):
+    """Format C: kripto hava durumu. Varsayılan kapalı; açıkken Çar + Cmt."""
+    ACIK = {"SABAH_HAVA": "acik"}
+
+    def test_varsayilan_kapali(self):
+        self.assertEqual(s.hava_gunleri({}), set())
+        p = s.sabah_postu(dict(RAPOR_A, id="2026-12-09"), gecmis=[], ortam={})
+        self.assertEqual(p["plan"], "A")
+
+    def test_acik_gunler_ve_ayar(self):
+        self.assertEqual(s.hava_gunleri(self.ACIK), {2, 5})
+        self.assertEqual(s.hava_gunleri({"SABAH_HAVA": "acik", "SABAH_HAVA_GUNLERI": "4"}), {4})
+        self.assertEqual(s.hava_gunleri({"SABAH_HAVA": "acik", "SABAH_HAVA_GUNLERI": "x"}), {2, 5})
+
+    def test_hava_metni_kurallar(self):
+        taban = json.loads(json.dumps(RAPOR_A))
+        taban["market"]["coins"] = {"BTC": {"change24h": -11.7}, "ETH": {"change24h": -4.2},
+                                    "SOL": {"change24h": -4.2}, "BNB": {"change24h": -9}, "XRP": {"change24h": -8.4}}
+        for g in ("2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16"):
+            r = dict(taban, id=g)
+            p = s.sabah_postu(r, gecmis=[], ortam=self.ACIK)
+            self.assertEqual((p["plan"], p["format"], p["tur"]), ("C", "C", "C-hava"))
+            t = s.x_metni(r, p)
+            self.assertLessEqual(len(t), 280)
+            self.assertLessEqual(s.kelime_sayisi(t), 80)
+            self.assertNotRegex(t, "[\u2012-\u2015]")
+            self.assertEqual(s.supheli_kelimeler(t), [])
+            self.assertIn("yatırım tavsiyesi", s.tr_kucuk(t))
+            self.assertNotRegex(s.tr_kucuk(t), r"https?://|\bal\b|\bsat\b|hedef|bekleniyor|olacak")
+            self.assertIn("fırtına uyarısı", t)                  # BTC -11,7
+            self.assertIn("%11,7 düşüş", t)
+
+    def test_hava_esikleri(self):
+        self.assertEqual(s._hava_durumu(-11.7), "fırtına uyarısı")
+        self.assertEqual(s._hava_durumu(-4), "sağanak yağış")
+        self.assertEqual(s._hava_durumu(0.2), "parçalı bulutlar")
+        self.assertEqual(s._hava_durumu(8), "kavurucu sıcak")
+        self.assertEqual(s._hareket(0.3), "neredeyse yatay")
+
+    def test_altcoin_sis(self):
+        r = json.loads(json.dumps(RAPOR_A))
+        r["market"]["coins"] = {"BTC": {"change24h": -2}, "ETH": {"change24h": 0.2},
+                                "SOL": {"change24h": 3}, "XRP": {"change24h": -3}}
+        h = s.format_c(r)
+        self.assertIn("sis var", " ".join(h["bilgiler"]))
+
+    def test_veri_yoksa_a_ya_duser(self):
+        r = json.loads(json.dumps(RAPOR_A))
+        r["market"]["coins"] = {}
+        p = s.sabah_postu(dict(r, id="2026-12-09"), gecmis=[], ortam=self.ACIK)
+        self.assertEqual((p["plan"], p["format"]), ("C", "A"))
+
+
+class SaatTestleri(unittest.TestCase):
+    def test_sabit_saat_0830(self):
+        simdi = datetime(2026, 12, 5, 5, 10, tzinfo=timezone.utc)          # 08:10 TSİ
+        iso, yerel = s.hedef_due(simdi, {"SOSYAL_SAAT_TR": "08:30"})
+        self.assertEqual(iso, "2026-12-05T05:30:00.000Z")
+        self.assertEqual(yerel.strftime("%H:%M"), "08:30")
+
+    def test_saat_gecmisse_pay_eklenir(self):
+        simdi = datetime(2026, 12, 5, 5, 25, tzinfo=timezone.utc)          # 08:25 TSİ
+        iso, _ = s.hedef_due(simdi, {"SOSYAL_SAAT_TR": "08:30"})
+        self.assertEqual(iso, "2026-12-05T05:35:00.000Z")
+
+    def test_saat_bossa_eski_gecikme(self):
+        simdi = datetime(2026, 12, 5, 5, 0, tzinfo=timezone.utc)
+        self.assertEqual(s.hedef_due(simdi, {})[0], "2026-12-05T05:30:00.000Z")
+
+    def test_workflow_saati(self):
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".github", "workflows",
+                               "daily-report.yml"), encoding="utf-8") as f:
+            yml = f.read()
+        self.assertIn('SOSYAL_SAAT_TR:          "08:30"', yml)
+        self.assertIn("state/sabah-postlari.csv", yml)
+
+
 class MetinTestleri(unittest.TestCase):
     def test_basliklar_uc_tane_ve_tekrarsiz(self):
         r = json.loads(json.dumps(RAPOR))
@@ -107,41 +352,36 @@ class MetinTestleri(unittest.TestCase):
         self.assertIn("PCE enflasyon verisi", s.basliklar(r))
 
     def test_x_metni(self):
-        t = s.x_metni(RAPOR)
-        self.assertTrue(t.startswith("Günaydın Kripto · 8 Ekim"))
-        self.assertTrue(t.endswith("Yatırım tavsiyesi değildir."))
+        t = s.x_metni(RAPOR)                                  # 8 Eki 2026 Perşembe -> B (araç)
+        self.assertTrue(any(a["ad"] in t.split("\n")[0] for a in s.AI_ARACLARI))
+        self.assertTrue(t.endswith(tuple(s.UYARI_SOYLEYISLERI)))
         self.assertLessEqual(len(t), 280)
-        self.assertEqual(t.count("• "), 3)
+        self.assertLessEqual(s.kelime_sayisi(t), 80)
+        self.assertIn("?", t)
 
     def test_x_ana_metinde_url_yok(self):
-        t = s.x_metni(RAPOR)
-        self.assertNotIn("dogukanlive", t)
-        self.assertNotRegex(t, r"https?://|www\.|\.com")
+        for r in (RAPOR, RAPOR_A):
+            t = s.x_metni(r)
+            self.assertNotIn("dogukanlive", t)
+            self.assertNotRegex(t, r"https?://|www\.|\.com|utm_")
         self.assertEqual(s.X_YANIT, "Detaylı rapor ve grafikler: https://dogukanlive.com/bugun/")
-
-    def test_x_uzun_basliklar_sinira_sigar(self):
-        r = {"id": "2026-10-08", "sections": {"agenda": [{"title": ("Çok uzun başlık kelime " * 10)} for _ in range(3)]}}
-        r["sections"]["agenda"] = [{"title": f"{i} " + "uzun başlık kelime " * 10} for i in range(3)]
-        t = s.x_metni(r)
-        self.assertLessEqual(len(t), 280)
-        self.assertIn("Yatırım tavsiyesi değildir.", t)
-        self.assertGreaterEqual(t.count("• "), 2)
 
     def test_tiktok_metni(self):
         t = s.tiktok_metni(RAPOR)
         self.assertLessEqual(len(t), 2200)
         etiketler = [k for k in t.split() if k.startswith("#")]
-        self.assertEqual(etiketler, ["#günaydın", "#gündem", "#ekonomi", "#haber"])
+        self.assertEqual(etiketler, ["#günaydın", "#yapayzeka", "#teknoloji"])
+        ta = s.tiktok_metni(RAPOR_A)
+        self.assertEqual([k for k in ta.split() if k.startswith("#")], ["#günaydın", "#gündem", "#ekonomi", "#haber"])
         for e in etiketler:
             self.assertNotRegex(s.tr_kucuk(e), r"kripto|crypto|bitcoin|btc|coin")
-        self.assertIn("Günaydın Kripto", t)              # metin aynı; yalnız etiketler nötr
-        self.assertIn("Yatırım tavsiyesi değildir.", t)
+        self.assertIn("yatırım tavsiyesi", s.tr_kucuk(t))
 
     def test_tiktok_etiket_filtresi(self):
         girdi = ["#günaydın", "#Kripto", "#KRİPTOPARA", "#bitcoin", "#BTC", "#altcoin", "#Crypto", "#haber"]
         self.assertEqual(s.guvenli_etiketler(girdi), ["#günaydın", "#haber"])
         with mock.patch.object(s, "TIKTOK_ETIKETLER", ["#gündem", "#kriptohaber", "#günaydınkripto"]):
-            t = s.tiktok_metni(RAPOR)
+            t = s.tiktok_metni(RAPOR_A)
         self.assertEqual([k for k in t.split() if k.startswith("#")], ["#gündem"])
 
     def test_manychat_metni(self):
@@ -358,6 +598,67 @@ class PaylasTestleri(unittest.TestCase):
                       "İptal için Buffer'dan sil.", self.bildirim[0])
         self.assertIn("id-tiktok", self.bildirim[0])
         self.assertEqual(s.durum_oku(self.durum)["gonderiler"]["x"], "id-x")
+
+    def test_tiktok_fragman_ig_ile_ayni_dosya_ve_csv(self):
+        b = SahteBuffer()
+        self._paylas(b)                                       # sahte_ig = fragman kabul edilir
+        urller = {p: u for p, u, _, _ in b.olusturulan}
+        self.assertTrue(urller["tiktok"].endswith("/gunaydin-2026-10-08-ig.mp4"))
+        self.assertTrue(urller["x"].endswith("/gunaydin-2026-10-08.mp4"))
+        kayit = s.kayit_oku(os.path.join(os.path.dirname(self.durum), "sabah-postlari.csv"))
+        self.assertEqual(len(kayit), 1)
+        self.assertEqual((kayit[0]["tarih"], kayit[0]["format"], kayit[0]["tiktok_video"]),
+                         ("2026-10-08", "B", "fragman"))
+        self.assertEqual(kayit[0]["x_id"], "id-x")
+        self.assertIn("format B", self.bildirim[0])
+
+    def test_tiktok_fragman_yoksa_ilk_20_sn(self):
+        b, r = SahteBuffer(), SahteRelease()
+        kesilen = []
+
+        def eski_ig(rapor, girdi, cikti, calisma, **kw):
+            kw["bilgi"]["tur"] = "eski"
+            return sahte_ig(girdi, cikti, calisma)
+
+        def kirp(girdi, cikti):
+            kesilen.append(cikti)
+            return sahte_ig(girdi, cikti, None)
+        with mock.patch.object(s, "ig_hikaye_uret", side_effect=eski_ig):
+            s.paylas(RAPOR, self.video, ortam=self.ortam, buffer=b, release=r, bildir=self.bildirim.append,
+                     simdi=datetime(2026, 10, 8, 5, 0, tzinfo=timezone.utc), durum_yolu=self.durum,
+                     erisim=lambda u: True, kirp=kirp)
+        urller = {p: u for p, u, _, _ in b.olusturulan}
+        self.assertEqual(len(kesilen), 1)
+        self.assertTrue(urller["tiktok"].endswith("/gunaydin-2026-10-08-tt.mp4"))
+        self.assertIn("gunaydin-2026-10-08-tt.mp4", r.yuklenen)
+
+    def test_tiktok_kesilemezse_tam_video(self):
+        b = SahteBuffer()
+
+        def bozuk_ig(girdi, cikti, calisma):
+            raise RuntimeError("fragman yok")
+
+        def bozuk_kirp(girdi, cikti):
+            raise RuntimeError("ffmpeg yok")
+        s.paylas(RAPOR, self.video, ortam=self.ortam, buffer=b, release=SahteRelease(),
+                 bildir=self.bildirim.append, simdi=datetime(2026, 10, 8, 5, 0, tzinfo=timezone.utc),
+                 durum_yolu=self.durum, ig_uret=bozuk_ig, erisim=lambda u: True, kirp=bozuk_kirp)
+        urller = {p: u for p, u, _, _ in b.olusturulan}
+        self.assertEqual(set(urller), {"x", "tiktok"})
+        self.assertTrue(urller["tiktok"].endswith("/gunaydin-2026-10-08.mp4"))
+        self.assertIn("Instagram hikâye GÖNDERİLEMEDİ", self.bildirim[0])
+
+    def test_sabit_saat_ortamdan(self):
+        b = SahteBuffer()
+        s.paylas(RAPOR, self.video, ortam={"BUFFER_API_KEY": "k", "SOSYAL_SAAT_TR": "08:30"}, buffer=b,
+                 release=SahteRelease(), bildir=self.bildirim.append,
+                 simdi=datetime(2026, 10, 8, 5, 12, tzinfo=timezone.utc), durum_yolu=self.durum,
+                 ig_uret=sahte_ig, erisim=lambda u: True)
+        self.assertEqual({d for *_, d in b.olusturulan}, {"2026-10-08T05:30:00.000Z"})
+
+    def test_kuru_csv_yazmaz(self):
+        self._paylas(SahteBuffer(), ortam={"SOSYAL_KURU": "1"})
+        self.assertFalse(os.path.exists(os.path.join(os.path.dirname(self.durum), "sabah-postlari.csv")))
 
     def test_ikinci_calisma_atlanir(self):
         self._paylas(SahteBuffer())
@@ -865,7 +1166,7 @@ class IgFragmanTestleri(unittest.TestCase):
             sonuc = s.paylas(RAPOR, self.video, ortam={"BUFFER_API_KEY": "k"}, buffer=b, release=SahteRelease(),
                              bildir=bildirim.append, simdi=datetime(2026, 10, 9, 5, 0, tzinfo=timezone.utc),
                              durum_yolu=os.path.join(self.d, "state", "sosyal-son.json"), erisim=lambda u: True)
-        self.assertEqual(gorulen, [["x", "tiktok"]])                    # fragman başlarken X/TikTok hazır
+        self.assertEqual(gorulen, [["x"]])                              # fragman başlarken X hazır
         self.assertEqual([p for p, *_ in b.olusturulan], ["x", "tiktok", "instagram"])
         self.assertEqual(list(sonuc), ["instagram", "x", "tiktok"])
         self.assertIn("240 sn içinde bitmedi", bildirim[0])              # admin uyarısı, eski varyant gitti
