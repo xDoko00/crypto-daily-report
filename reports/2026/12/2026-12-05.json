@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-05",
+  "language": "tr",
+  "title": "5 Aralık 2026, Cumartesi",
+  "publishedAt": "2026-12-05T07:53:36+03:00",
+  "updatedAt": "2026-12-05T07:53:36+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-05T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 44559,
+        "change24h": -14.035922668152455
+      },
+      "ETH": {
+        "priceUsd": 1405.95,
+        "change24h": -10.81053231016089
+      },
+      "SOL": {
+        "priceUsd": 57.1,
+        "change24h": -15.552237106825931
+      },
+      "BNB": {
+        "priceUsd": 433.6,
+        "change24h": -14.51800582484568
+      },
+      "XRP": {
+        "priceUsd": 0.732833,
+        "change24h": -13.344370630330369
+      }
+    },
+    "btcDominance": 53.372892198705244,
+    "ethDominance": 10.215447428250314,
+    "totalMarketCapUsd": 1676699549615.968,
+    "volume24hUsd": 219310358942.99258,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 9,
+      "label": "Aşırı Korku",
+      "previousValue": 6,
+      "weekAgoValue": 10
+    }
+  },
+  "brief": {
+    "mood": "Riskli",
+    "why": "Piyasa, yapay zekanın kriptografiyi zayıflatabileceği yönündeki resmi ABD uyarısıyla başlayan kuantum korkusunun üzerine, OpenAI'nin gizli bir kanıtı paylaştığına dair doğrulanmamış bir söylentiyle sarsıldı. İddia saatler içinde yalanlandı ama kayıplar geri dönmedi.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "OpenAI, P=BQP iddiasını yalanladı"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları"
+      }
+    ],
+    "mainRisk": "Doğrulanmamış söylentilerin tetiklediği oynaklık, 9 Aralık Fed kararı öncesinde piyasayı istikrarsızlaştırabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "ABD tarım dışı istihdam verisi 92 bin beklentisini karşıladı mı",
+        "outcome": "Karşılamadı, ıska: tarım dışı istihdam kasımda 6 bin kişi azaldı, beklenti yaklaşık 90 bin kişilik artıştı; işsizlik oranı yüzde 4,0'a geriledi."
+      },
+      {
+        "item": "Bitcoin kuantum kaygılarıyla yeniden iki yıllık dibi test etti mi yoksa toparlandı mı",
+        "outcome": "Test etti ve kırdı: BTC iki yıllık dip olan 50 bin doların altına indi, bugün 44 bin dolar bölgesinde işlem görüyor."
+      },
+      {
+        "item": "Bitcoin ETF akışları pozitif seride kalabildi mi yoksa yeniden çıkışa döndü mü",
+        "outcome": "Yeniden çıkışa döndü: çarşamba günkü 190 milyon dolarlık girişin ardından perşembe 715,6 milyon dolarlık net çıkış yaşandı, mayıs 2024'ten beri en büyük günlük çıkış."
+      },
+      {
+        "item": "Coinbase ve Solana'nın post-kuantum güvenlik adımlarında yeni açıklama geldi mi",
+        "outcome": "Geldi: Coinbase CEO'su Code Red ilan edip imzalama altyapısını hızlandırdı, Solana Vakfı mart 2027 hedefli post-kuantum yol haritası yayınladı."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "OpenAI kaynaklı P=BQP iddiası piyasayı vurdu",
+        "summary": "Martin Shkreli'nin OpenAI'nin P=BQP'yi kanıtladığı yönündeki doğrulanmamış iddiası viral oldu, Bitcoin saatler içinde hızla düştü; OpenAI araştırmacısı Dan Roberts iddiayı yalanladı.",
+        "source": {
+          "url": "https://interestingengineering.com/ai-robotics/openai-p-bqp-unverified-claim-bitcoin-quantum-security",
+          "title": "Unverified OpenAI P=BQP shocker: Normal computers could crack Bitcoin's quantum security",
+          "publisher": "Interesting Engineering"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "NSA uyarısı sonrası Coinbase ve Solana post-kuantum hamlesi",
+        "summary": "ABD'nin NSA, CISA ve Beyaz Saray'dan oluşan uyarısı yapay zekanın kriptografiyi zayıflatabileceğine işaret etti; Coinbase CEO'su Brian Armstrong Code Red ilan ederken Solana Vakfı mart 2027 hedefli yol haritası yayınladı.",
+        "source": {
+          "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+          "title": "Coinbase declares 'Code Red' to accelerate quantum security updates",
+          "publisher": "Cointelegraph"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin ETF'lerinden 715 milyon dolarlık çıkış",
+        "summary": "ABD'li spot Bitcoin ETF'leri perşembe günü 715,6 milyon dolar net çıkış kaydetti, IBIT'ten 420 milyon dolar çıktı; bu mayıs 2024'ten beri en büyük günlük çıkış.",
+        "source": {
+          "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+          "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin geliştiricilerinden post-kuantum imza teklifi",
+        "summary": "Dokuz çekirdek Bitcoin geliştiricisi, eliptik eğri kriptografisinin yerini alacak kuantum dirençli imza önerisini ocak 2027 sonuna kadar taslaklayacaklarını açıkladı.",
+        "source": {
+          "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+          "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
+          "publisher": "CryptoSlate"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları verisi"
+      },
+      {
+        "timeTr": null,
+        "title": "OpenAI'nin P=BQP açıklamasına resmi yanıt takibi"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin ETF günlük akış verileri"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin geliştiricilerinin post-kuantum teklifine tepkiler"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Doğrulanmamış söylentiler oynaklığı yeniden tetikleyebilir",
+      "ETF çıkışları sürerse fiyat üzerindeki baskı artabilir"
+    ]
+  },
+  "followUps": [
+    "OpenAI'nin P=BQP iddiasına dair resmi, kanıta dayalı bir açıklama gelecek mi",
+    "Bitcoin ETF'lerinde çıkış serisi sürecek mi yoksa girişe mi dönecek",
+    "Bitcoin 44 bin dolar bölgesinde tutunabilecek mi yoksa yeni dip görülecek mi",
+    "Bitcoin geliştiricilerinin post-kuantum teklifine topluluktan tepki nasıl olacak"
+  ],
+  "sources": [
+    {
+      "url": "https://interestingengineering.com/ai-robotics/openai-p-bqp-unverified-claim-bitcoin-quantum-security",
+      "title": "Unverified OpenAI P=BQP shocker: Normal computers could crack Bitcoin's quantum security",
+      "publisher": "Interesting Engineering"
+    },
+    {
+      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+      "title": "Coinbase declares 'Code Red' to accelerate quantum security updates",
+      "publisher": "Cointelegraph"
+    },
+    {
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+      "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+      "publisher": "The Block"
+    },
+    {
+      "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+      "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
+      "publisher": "CryptoSlate"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}

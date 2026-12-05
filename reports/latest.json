@@ -1,135 +1,143 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-04",
+  "id": "2026-12-05",
   "language": "tr",
-  "title": "4 Aralık 2026, Cuma",
-  "publishedAt": "2026-12-04T07:54:49+03:00",
-  "updatedAt": "2026-12-04T07:54:49+03:00",
+  "title": "5 Aralık 2026, Cumartesi",
+  "publishedAt": "2026-12-05T07:53:36+03:00",
+  "updatedAt": "2026-12-05T07:53:36+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-04T07:48:00+03:00",
+    "asOf": "2026-12-05T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 51835,
-        "change24h": -11.708761370081774
+        "priceUsd": 44559,
+        "change24h": -14.035922668152455
       },
       "ETH": {
-        "priceUsd": 1578.66,
-        "change24h": -4.221902576901091
+        "priceUsd": 1405.95,
+        "change24h": -10.81053231016089
       },
       "SOL": {
-        "priceUsd": 67.66,
-        "change24h": -4.242006030634539
+        "priceUsd": 57.1,
+        "change24h": -15.552237106825931
       },
       "BNB": {
-        "priceUsd": 507.65,
-        "change24h": -8.995129679216836
+        "priceUsd": 433.6,
+        "change24h": -14.51800582484568
       },
       "XRP": {
-        "priceUsd": 0.845905,
-        "change24h": -8.353651776943028
+        "priceUsd": 0.732833,
+        "change24h": -13.344370630330369
       }
     },
-    "btcDominance": 55.22791638550883,
-    "ethDominance": 10.23748574254024,
-    "totalMarketCapUsd": 1887296631851.0635,
-    "volume24hUsd": 228945697444.49292,
+    "btcDominance": 53.372892198705244,
+    "ethDominance": 10.215447428250314,
+    "totalMarketCapUsd": 1676699549615.968,
+    "volume24hUsd": 219310358942.99258,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 6,
+      "value": 9,
       "label": "Aşırı Korku",
-      "previousValue": 13,
-      "weekAgoValue": 12
+      "previousValue": 6,
+      "weekAgoValue": 10
     }
   },
   "brief": {
     "mood": "Riskli",
-    "why": "ABD Ulusal Güvenlik Ajansı ve büyük teknoloji şirketlerinin yapay zekadaki gelişmelerin kripto varlıkları koruyan şifrelemeyi kırabileceğine dair uyarısı, Ekim ayındaki 6,3 milyar dolarlık Binance saldırısının yeniden hatırlanmasıyla birleşti ve piyasada sert bir güvenlik kaynaklı satış dalgası tetikledi.",
+    "why": "Piyasa, yapay zekanın kriptografiyi zayıflatabileceği yönündeki resmi ABD uyarısıyla başlayan kuantum korkusunun üzerine, OpenAI'nin gizli bir kanıtı paylaştığına dair doğrulanmamış bir söylentiyle sarsıldı. İddia saatler içinde yalanlandı ama kayıplar geri dönmedi.",
     "criticalEvents": [
       {
-        "timeTr": "16:30",
-        "title": "ABD tarım dışı istihdam verisi"
+        "timeTr": null,
+        "title": "OpenAI, P=BQP iddiasını yalanladı"
       },
       {
-        "timeTr": null,
-        "title": "Kuantum güvenlik kaygılarıyla toparlanma çabası"
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları"
       }
     ],
-    "mainRisk": "Kuantum şifreleme kaygılarının sürmesi, zaten zayıflamış piyasada yeni tasfiye dalgalarını tetikleyebilir."
+    "mainRisk": "Doğrulanmamış söylentilerin tetiklediği oynaklık, 9 Aralık Fed kararı öncesinde piyasayı istikrarsızlaştırabilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "ABD haftalık işsizlik başvuruları beklentiyi (188 bin) aştı mı",
-        "outcome": "Hayır, tam tersi oldu; başvurular 181 bine geriledi ve 1969'dan beri en düşük seviyeye indi, tahminlerin belirgin altında kaldı."
+        "item": "ABD tarım dışı istihdam verisi 92 bin beklentisini karşıladı mı",
+        "outcome": "Karşılamadı, ıska: tarım dışı istihdam kasımda 6 bin kişi azaldı, beklenti yaklaşık 90 bin kişilik artıştı; işsizlik oranı yüzde 4,0'a geriledi."
       },
       {
-        "item": "Bitcoin ETF çıkış serisi 11. güne uzadı mı yoksa sona erdi mi",
-        "outcome": "Seri 2 Aralık'ta 190 milyon dolarlık net girişle sona erdi, 11. güne uzamadı."
+        "item": "Bitcoin kuantum kaygılarıyla yeniden iki yıllık dibi test etti mi yoksa toparlandı mı",
+        "outcome": "Test etti ve kırdı: BTC iki yıllık dip olan 50 bin doların altına indi, bugün 44 bin dolar bölgesinde işlem görüyor."
       },
       {
-        "item": "BTC yeniden 60.000 doların üzerine çıkabildi mi",
-        "outcome": "Hayır, tam tersine kuantum güvenlik kaygılarıyla BTC 52.000 dolar bandına geriledi ve iki yılın en düşük seviyesini gördü."
+        "item": "Bitcoin ETF akışları pozitif seride kalabildi mi yoksa yeniden çıkışa döndü mü",
+        "outcome": "Yeniden çıkışa döndü: çarşamba günkü 190 milyon dolarlık girişin ardından perşembe 715,6 milyon dolarlık net çıkış yaşandı, mayıs 2024'ten beri en büyük günlük çıkış."
       },
       {
-        "item": "Fed faiz artırımı olasılığı yüzde 95 seviyesinde kaldı mı yoksa değişti mi",
-        "outcome": "Olasılık yüksek kalmaya devam etti; piyasalar 9 Aralık FOMC toplantısında çeyrek puanlık artırımı neredeyse kesin görüyor."
+        "item": "Coinbase ve Solana'nın post-kuantum güvenlik adımlarında yeni açıklama geldi mi",
+        "outcome": "Geldi: Coinbase CEO'su Code Red ilan edip imzalama altyapısını hızlandırdı, Solana Vakfı mart 2027 hedefli post-kuantum yol haritası yayınladı."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Kuantum şifreleme uyarısı piyasaları sarstı",
-        "summary": "ABD Ulusal Güvenlik Ajansı ile OpenAI, Google, Apple ve Microsoft gibi şirketler, yapay zekadaki gelişmelerin kripto varlıkları koruyan şifrelemeyi kırabileceği konusunda ortak uyarıda bulundu; bu uyarı Bitcoin'in tek günde yüzde 12'nin üzerinde değer kaybetmesine yol açtı.",
+        "title": "OpenAI kaynaklı P=BQP iddiası piyasayı vurdu",
+        "summary": "Martin Shkreli'nin OpenAI'nin P=BQP'yi kanıtladığı yönündeki doğrulanmamış iddiası viral oldu, Bitcoin saatler içinde hızla düştü; OpenAI araştırmacısı Dan Roberts iddiayı yalanladı.",
         "source": {
-          "url": "https://www.thenationalnews.com/future/technology/2026/12/03/bitcoin-hits-34-month-low-after-ai-encryption-call/",
-          "title": "Bitcoin hits 34-month low after AI encryption call",
-          "publisher": "The National News"
+          "url": "https://interestingengineering.com/ai-robotics/openai-p-bqp-unverified-claim-bitcoin-quantum-security",
+          "title": "Unverified OpenAI P=BQP shocker: Normal computers could crack Bitcoin's quantum security",
+          "publisher": "Interesting Engineering"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "NSA uyarısı sonrası Coinbase ve Solana post-kuantum hamlesi",
+        "summary": "ABD'nin NSA, CISA ve Beyaz Saray'dan oluşan uyarısı yapay zekanın kriptografiyi zayıflatabileceğine işaret etti; Coinbase CEO'su Brian Armstrong Code Red ilan ederken Solana Vakfı mart 2027 hedefli yol haritası yayınladı.",
+        "source": {
+          "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+          "title": "Coinbase declares 'Code Red' to accelerate quantum security updates",
+          "publisher": "Cointelegraph"
         }
       },
       {
         "importance": "onemli",
-        "title": "Binance saldırısı kuantum kaygılarını büyüttü",
-        "summary": "Project Eleven, Ekim ayındaki 6,4 milyar dolarlık Binance saldırısının kuantum saldırı maliyetlerinin düştüğünü gösterdiğini belirtti; bu değerlendirme piyasadaki güvenlik tedirginliğini artırdı.",
+        "title": "Bitcoin ETF'lerinden 715 milyon dolarlık çıkış",
+        "summary": "ABD'li spot Bitcoin ETF'leri perşembe günü 715,6 milyon dolar net çıkış kaydetti, IBIT'ten 420 milyon dolar çıktı; bu mayıs 2024'ten beri en büyük günlük çıkış.",
         "source": {
-          "url": "https://quantumzeitgeist.com/project-eleven-quantum-attacks-6-4bn/",
-          "title": "Binance Hit By $6.4bn Hack, Project Eleven Warns Quantum Attacks Are Cheaper",
-          "publisher": "Quantum Zeitgeist"
+          "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+          "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+          "publisher": "The Block"
         }
       },
       {
         "importance": "onemli",
-        "title": "ETF çıkış serisi bitti ama toparlanma tutmadı",
-        "summary": "ABD'deki spot Bitcoin ETF'leri 2 Aralık'ta on günlük 4,18 milyar dolarlık çıkış serisini 190 milyon dolarlık net girişle sona erdirdi, ancak hemen ardından gelen kuantum kaygıları fiyat toparlanmasını baltaladı.",
+        "title": "Bitcoin geliştiricilerinden post-kuantum imza teklifi",
+        "summary": "Dokuz çekirdek Bitcoin geliştiricisi, eliptik eğri kriptografisinin yerini alacak kuantum dirençli imza önerisini ocak 2027 sonuna kadar taslaklayacaklarını açıkladı.",
         "source": {
-          "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-          "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades",
-          "publisher": "CoinDesk"
-        }
-      },
-      {
-        "importance": "bilgi",
-        "title": "Borsalar kuantuma karşı önlem sıklaştırdı",
-        "summary": "Coinbase, kuantum sonrası güvenliğe hazırlık için acil bir güvenlik seferberliği başlattı; Solana ise varlık koruma adımları için Mart 2027'ye kadar bir yol haritası açıkladı.",
-        "source": {
-          "url": "https://www.kucoin.com/news/flash/december-3-2026-key-crypto-developments-include-coinbase-security-sprint-and-solana-post-quantum-roadmap",
-          "title": "December 3, 2026: Key Crypto Developments Include Coinbase Security Sprint and Solana Post-Quantum Roadmap",
-          "publisher": "KuCoin"
+          "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+          "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
+          "publisher": "CryptoSlate"
         }
       }
     ],
     "today": [
       {
         "timeTr": "16:30",
-        "title": "ABD Kasım ayı tarım dışı istihdam raporu"
+        "title": "ABD haftalık işsizlik başvuruları verisi"
       },
       {
         "timeTr": null,
-        "title": "Günlük Bitcoin ETF giriş/çıkış verileri"
+        "title": "OpenAI'nin P=BQP açıklamasına resmi yanıt takibi"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin ETF günlük akış verileri"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin geliştiricilerinin post-kuantum teklifine tepkiler"
       }
     ],
     "turkey": {
@@ -137,36 +145,36 @@
       "items": []
     },
     "risks": [
-      "Kuantum şifreleme kaygılarının sürmesi borsalarda yeni güvenlik tedirginliği yaratabilir.",
-      "9 Aralık FOMC toplantısında beklenen faiz artırımı risk iştahını daha da azaltabilir."
+      "Doğrulanmamış söylentiler oynaklığı yeniden tetikleyebilir",
+      "ETF çıkışları sürerse fiyat üzerindeki baskı artabilir"
     ]
   },
   "followUps": [
-    "ABD tarım dışı istihdam verisi 92 bin beklentisini karşıladı mı",
-    "Bitcoin kuantum kaygılarıyla yeniden iki yıllık dibi test etti mi yoksa toparlandı mı",
-    "Bitcoin ETF akışları pozitif seride kalabildi mi yoksa yeniden çıkışa döndü mü",
-    "Coinbase ve Solana'nın post-kuantum güvenlik adımlarında yeni açıklama geldi mi"
+    "OpenAI'nin P=BQP iddiasına dair resmi, kanıta dayalı bir açıklama gelecek mi",
+    "Bitcoin ETF'lerinde çıkış serisi sürecek mi yoksa girişe mi dönecek",
+    "Bitcoin 44 bin dolar bölgesinde tutunabilecek mi yoksa yeni dip görülecek mi",
+    "Bitcoin geliştiricilerinin post-kuantum teklifine topluluktan tepki nasıl olacak"
   ],
   "sources": [
     {
-      "url": "https://www.thenationalnews.com/future/technology/2026/12/03/bitcoin-hits-34-month-low-after-ai-encryption-call/",
-      "title": "Bitcoin hits 34-month low after AI encryption call",
-      "publisher": "The National News"
+      "url": "https://interestingengineering.com/ai-robotics/openai-p-bqp-unverified-claim-bitcoin-quantum-security",
+      "title": "Unverified OpenAI P=BQP shocker: Normal computers could crack Bitcoin's quantum security",
+      "publisher": "Interesting Engineering"
     },
     {
-      "url": "https://quantumzeitgeist.com/project-eleven-quantum-attacks-6-4bn/",
-      "title": "Binance Hit By $6.4bn Hack, Project Eleven Warns Quantum Attacks Are Cheaper",
-      "publisher": "Quantum Zeitgeist"
+      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+      "title": "Coinbase declares 'Code Red' to accelerate quantum security updates",
+      "publisher": "Cointelegraph"
     },
     {
-      "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-      "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades",
-      "publisher": "CoinDesk"
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+      "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+      "publisher": "The Block"
     },
     {
-      "url": "https://www.kucoin.com/news/flash/december-3-2026-key-crypto-developments-include-coinbase-security-sprint-and-solana-post-quantum-roadmap",
-      "title": "December 3, 2026: Key Crypto Developments Include Coinbase Security Sprint and Solana Post-Quantum Roadmap",
-      "publisher": "KuCoin"
+      "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+      "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
+      "publisher": "CryptoSlate"
     }
   ],
   "assets": {
