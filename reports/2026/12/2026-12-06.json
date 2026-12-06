@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-06",
+  "language": "tr",
+  "title": "6 Aralık 2026, Pazar",
+  "publishedAt": "2026-12-06T07:51:04+03:00",
+  "updatedAt": "2026-12-06T07:51:04+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-06T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 44070,
+        "change24h": -0.9237052124167768
+      },
+      "ETH": {
+        "priceUsd": 1390.96,
+        "change24h": -0.8634753467587173
+      },
+      "SOL": {
+        "priceUsd": 58.75,
+        "change24h": 3.126585894956054
+      },
+      "BNB": {
+        "priceUsd": 438.71,
+        "change24h": 1.231246006635579
+      },
+      "XRP": {
+        "priceUsd": 0.740847,
+        "change24h": 1.1501987565430674
+      }
+    },
+    "btcDominance": 53.05486775915417,
+    "ethDominance": 10.171927949062402,
+    "totalMarketCapUsd": 1671246993342.8506,
+    "volume24hUsd": 165037974417.41824,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 8,
+      "label": "Aşırı Korku",
+      "previousValue": 9,
+      "weekAgoValue": 11
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Geçen haftanın yapay zeka kaynaklı şifreleme korkusu sonrası piyasa toparlanma çabasında; ancak Bitcoin ETF çıkışlarının sürmesi ve bugünkü büyük HYPE kilit açılışı toparlanmayı sınırlıyor.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "HYPE kilit açılışı (~600M $)"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin ETF günlük akış verisi"
+      }
+    ],
+    "mainRisk": "Bugünkü 600 milyon dolarlık HYPE kilit açılışı, hafta sonu düşük likiditeyle birleşince ani sert hareket riski taşıyor."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "OpenAI'nin P=BQP iddiasına dair resmi, kanıta dayalı bir açıklama gelecek mi",
+        "outcome": "Geldi: OpenAI'nin araştırma başkanı Mark Chen iddiayı doğrudan yalanladı, kanıtlanmış bir P=BQP ispatı olmadığını söyledi."
+      },
+      {
+        "item": "Bitcoin ETF'lerinde çıkış serisi sürecek mi yoksa girişe mi dönecek",
+        "outcome": "Sürdü: beş günlük çıkış 1,8 milyar dolara ulaştı, IBIT tek başına 1,54 milyar dolar kaybetti; sadece Grayscale ve ARK'ta sınırlı giriş görüldü."
+      },
+      {
+        "item": "Bitcoin 44 bin dolar bölgesinde tutunabilecek mi yoksa yeni dip görülecek mi",
+        "outcome": "Kısmen tutundu: 41.400 dolara kadar sarkıp 44.600 dolara toparlandı, bugün de 44 bin dolar civarında denge kurdu."
+      },
+      {
+        "item": "Bitcoin geliştiricilerinin post-kuantum teklifine topluluktan tepki nasıl olacak",
+        "outcome": "Destek buldu: dokuz çekirdek geliştirici Ocak 2027 sonuna kadar öneri taslağı sözü verdi, değişikliklerin tamamen gönüllü olacağı netleşti."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "OpenAI ve Anthropic şifreleme zayıflığı açıkladı",
+        "summary": "OpenAI ve Anthropic, yapay zeka modelleriyle yaptıkları testlerde internet güvenliğini sağlayan bazı şifreleme sistemlerinde zayıflık bulduklarını açıkladı ve kuantum sonrası kriptografiye geçişi 2027'nin ilk yarısına çekti.",
+        "source": {
+          "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585",
+          "title": "Crypto prices plunge on concerns that AI could undermine digital security",
+          "publisher": "NBC News"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "Bitcoin ETF çıkışları beş günde 1,8 milyar dolara ulaştı",
+        "summary": "Bitcoin spot ETF'lerinde çıkışlar sürdü, beş günlük toplam 1,8 milyar dolara ulaştı; IBIT tek başına haftayı 1,54 milyar dolar kayıpla kapattı.",
+        "source": {
+          "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+          "title": "Bitcoin ETFs lose $1.8B as BlackRock's rebound lasts one day",
+          "publisher": "crypto.news"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin Core geliştiricileri kuantum imzaya öncelik verdi",
+        "summary": "Dokuz Bitcoin Core geliştiricisi kuantum dirençli imzaları en öncelikli konu ilan etti, Ocak 2027 sonuna kadar somut öneri taslağı hazırlayacaklarını duyurdu.",
+        "source": {
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+          "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+          "publisher": "CoinDesk"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Binance 10 milyon dolarlık kuantum programı başlattı",
+        "summary": "Binance, kripto sektörünün yapay zeka kaynaklı şifreleme tehditlerine hazırlanması için en az 10 milyon dolarlık Post-Quantum Destek Programı başlattı.",
+        "source": {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats",
+          "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+          "publisher": "The Star"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Hyperliquid'de 600 milyon dolarlık HYPE kilidi açılıyor",
+        "summary": "Hyperliquid'de bugün çekirdek katkıcılara ayrılan yaklaşık 600 milyon dolarlık HYPE kilidi açılıyor, piyasanın zayıf likiditesini test edecek.",
+        "source": {
+          "url": "https://coinpaper.com/39739/hyperliquid-price-prediction-hype-falls-4-as-600-million-token-unlock-looms",
+          "title": "Hyperliquid Price Prediction: HYPE Falls 4% as $600 Million Token Unlock Looms",
+          "publisher": "CoinPaper"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": null,
+        "title": "HYPE kilidinin piyasaya gerçek etkisi"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin ETF günlük akış verileri"
+      },
+      {
+        "timeTr": null,
+        "title": "Binance'in post-kuantum programına sektör tepkisi"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin Core geliştiricilerinden yeni teknik açıklama olasılığı"
+      },
+      {
+        "timeTr": null,
+        "title": "44.000 dolar seviyesinin yeniden test edilmesi"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "HYPE kilit açılışı ve hafta sonu düşük likidite ani sert hareket riski taşıyor",
+      "Kuantum güvenlik korkusu yeniden alevlenirse satış baskısı geri gelebilir"
+    ]
+  },
+  "followUps": [
+    "HYPE kilidinin piyasaya gerçek arz etkisi ne oldu",
+    "Bitcoin ETF'lerinde çıkış serisi altıncı güne taşındı mı",
+    "Bitcoin 44.000 dolar bölgesini gün kapanışında koruyabildi mi",
+    "Binance'in post-kuantum programına başka borsalardan katılım geldi mi"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585",
+      "title": "Crypto prices plunge on concerns that AI could undermine digital security",
+      "publisher": "NBC News"
+    },
+    {
+      "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+      "title": "Bitcoin ETFs lose $1.8B as BlackRock's rebound lasts one day",
+      "publisher": "crypto.news"
+    },
+    {
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "publisher": "CoinDesk"
+    },
+    {
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats",
+      "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+      "publisher": "The Star"
+    },
+    {
+      "url": "https://coinpaper.com/39739/hyperliquid-price-prediction-hype-falls-4-as-600-million-token-unlock-looms",
+      "title": "Hyperliquid Price Prediction: HYPE Falls 4% as $600 Million Token Unlock Looms",
+      "publisher": "CoinPaper"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
