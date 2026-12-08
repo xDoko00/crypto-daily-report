@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08",
+  "language": "tr",
+  "title": "8 Aralık 2026, Salı",
+  "publishedAt": "2026-12-08T07:54:49+03:00",
+  "updatedAt": "2026-12-08T07:54:49+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-08T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 47140,
+        "change24h": -0.7079612038182259
+      },
+      "ETH": {
+        "priceUsd": 1441.53,
+        "change24h": -2.504847086488269
+      },
+      "SOL": {
+        "priceUsd": 59.55,
+        "change24h": -3.284441867016253
+      },
+      "BNB": {
+        "priceUsd": 448.47,
+        "change24h": -2.7899085825922487
+      },
+      "XRP": {
+        "priceUsd": 0.789376,
+        "change24h": 1.0067091553164893
+      }
+    },
+    "btcDominance": 54.232864604886736,
+    "ethDominance": 10.077103653899913,
+    "totalMarketCapUsd": 1747572000691.092,
+    "volume24hUsd": 98220390709.88376,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 7,
+      "label": "Aşırı Korku",
+      "previousValue": 6,
+      "weekAgoValue": 12
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Bitcoin ve diğer büyük coinler, pazartesi günkü sert toparlanmanın bir kısmını geri verdi; OpenAI ile Anthropic'in RSA-2048'i kırmadıklarını doğrulamasıyla rahatlayan piyasa, kayıtlara geçen haftalık ETF çıkışları ve yarınki Fed kararı öncesi yeniden temkinli pozisyona döndü.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "FOMC toplantısı başlıyor"
+      },
+      {
+        "timeTr": "21:00",
+        "title": "ABD 10 yıllık tahvil ihalesi"
+      }
+    ],
+    "mainRisk": "Fed'in yarın açıklayacağı faiz kararı ve retoriği risk iştahını aniden değiştirebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin ETF'lerinde çıkış serisi bugünkü kapanışta altıncı güne ulaştı mı",
+        "outcome": "Hayır, günlük seri değil haftalık seri söz konusu: çıkışlar 2 Aralık'taki girişle kesilmişti, asıl rekor altı haftalık toplam 7,8 milyar dolarlık çıkışta görüldü."
+      },
+      {
+        "item": "Bitcoin 47.000 dolar üzerini koruyabildi mi yoksa tepki yükselişi geri çekildi mi",
+        "outcome": "İkisi birden: pazartesi 48.000 doların üzerine çıkan fiyat bugün geri çekildi ama 47.000 dolar üzerinde tutunuyor."
+      },
+      {
+        "item": "HYPE'ın gerçekleşen unlock miktarı yine duyurulan rakamın çok altında mı kaldı",
+        "outcome": "Evet, 6 Aralık'ta duyurulan 9,9 milyon HYPE'lık kilit açılışının yerine ekip yalnızca altmış bin HYPE serbest bıraktı."
+      },
+      {
+        "item": "Fed toplantısı öncesi piyasanın faiz artırım beklentisi değişti mi",
+        "outcome": "Hemen hemen değişmedi, çeyrek puanlık artış olasılığı hâlâ yüzde doksanın üzerinde fiyatlanıyor."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Yapay zekâ kaynaklı şifreleme paniği netlik kazandı",
+        "summary": "OpenAI ve Anthropic, kripto piyasalarını günlerce sarsan RSA-2048'i kırdıkları iddiasının doğru olmadığını açıkladı; saldırı için galaksi boyutunda bir kuantum bilgisayar gerektiği belirtildi.",
+        "source": {
+          "url": "https://cryptonews.net/news/security/33846561/",
+          "title": "OpenAI and Anthropic research did not break RSA-2048 encryption",
+          "publisher": "Cryptonews"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "Bitcoin ETF'lerinde haftalık çıkış rekoru",
+        "summary": "ABD'li spot bitcoin ETF'leri 4 Aralık'ta kapanan haftada 1,8 milyar dolar çıkışla art arda altıncı haftayı da eksi tamamladı, altı haftalık toplam çıkış 7,8 milyar dolara ulaştı.",
+        "source": {
+          "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+          "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Ethereum, BN254 eğrisini güvensiz ilan etti",
+        "summary": "Ethereum Vakfı, Tornado Cash ve benzeri gizlilik sistemlerinin kullandığı BN254 eğrisinin artık güvensiz sayılması gerektiğini açıkladı ve kullanıcıları fonlarını çekmeye çağırdı.",
+        "source": {
+          "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+          "title": "A security warning about the BN254 curve",
+          "publisher": "Ethereum Foundation Blog"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Fed kararına bir gün kala beklentiler sabit",
+        "summary": "CME FedWatch verilerine göre piyasa, yarın açıklanacak Fed kararında yüzde doksan üçün üzerinde bir olasılıkla çeyrek puanlık faiz artışı fiyatlıyor.",
+        "source": {
+          "url": "https://wisevoter.com/world/2026/12/08/fed-rate-decision-december-2026",
+          "title": "Fed Set to Decide Rates on Dec. 9",
+          "publisher": "Wisevoter"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "14:00",
+        "title": "NFIB küçük işletme güven endeksi"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD dış ticaret açığı verisi"
+      },
+      {
+        "timeTr": "21:00",
+        "title": "ABD 10 yıllık tahvil ihalesi"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Fed'in yarın çeyrek puandan fazla artış yapması veya şahin söylem kullanması",
+      "Ethereum'un BN254 uyarısı sonrası gizlilik protokollerinde çekim baskısı"
+    ]
+  },
+  "followUps": [
+    "Fed 9 Aralık'ta beklenen çeyrek puanlık artışı onayladı mı yoksa sürpriz yaptı mı",
+    "Bitcoin ETF'lerinde bugünkü net akış yön değiştirdi mi yoksa çıkışlar sürdü mü",
+    "Bitcoin, Fed kararı öncesinde 47.000 dolar seviyesini korudu mu",
+    "Tornado Cash ve benzeri gizlilik protokollerindeki çekimler sorunsuz tamamlandı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://cryptonews.net/news/security/33846561/",
+      "title": "OpenAI and Anthropic research did not break RSA-2048 encryption",
+      "publisher": "Cryptonews"
+    },
+    {
+      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "publisher": "The Block"
+    },
+    {
+      "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+      "title": "A security warning about the BN254 curve",
+      "publisher": "Ethereum Foundation Blog"
+    },
+    {
+      "url": "https://wisevoter.com/world/2026/12/08/fed-rate-decision-december-2026",
+      "title": "Fed Set to Decide Rates on Dec. 9",
+      "publisher": "Wisevoter"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
