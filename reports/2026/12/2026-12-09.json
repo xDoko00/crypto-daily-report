@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-09",
+  "language": "tr",
+  "title": "9 Aralık 2026, Çarşamba",
+  "publishedAt": "2026-12-09T07:51:37+03:00",
+  "updatedAt": "2026-12-09T07:51:37+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-09T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 47442,
+        "change24h": 0.6220341989128146
+      },
+      "ETH": {
+        "priceUsd": 1419.54,
+        "change24h": -1.554912053777447
+      },
+      "SOL": {
+        "priceUsd": 59.53,
+        "change24h": -0.0021801875502777757
+      },
+      "BNB": {
+        "priceUsd": 444.46,
+        "change24h": -0.9174535733793853
+      },
+      "XRP": {
+        "priceUsd": 0.788033,
+        "change24h": -0.2079340244852484
+      }
+    },
+    "btcDominance": 54.466601797141045,
+    "ethDominance": 9.912314872762561,
+    "totalMarketCapUsd": 1751836214911.7314,
+    "volume24hUsd": 67251282245.82048,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 5,
+      "label": "Aşırı Korku",
+      "previousValue": 7,
+      "weekAgoValue": 12
+    }
+  },
+  "brief": {
+    "mood": "Kararsız",
+    "why": "Piyasa dar bir bantta sıkıştı; yatırımcılar bu akşam açıklanacak Fed faiz kararını beklerken geçen haftanın yapay zeka kaynaklı şifreleme korkusunun etkisi Korku ve Açgözlülük endeksinde hâlâ sürüyor.",
+    "criticalEvents": [
+      {
+        "timeTr": "22:00",
+        "title": "Fed faiz kararı"
+      },
+      {
+        "timeTr": "22:30",
+        "title": "Fed Başkanı Warsh basın toplantısı"
+      }
+    ],
+    "mainRisk": "Fed'in bu akşam açıklayacağı faiz kararı ve Başkan Warsh'ın 2027 sinyalleri ani oynaklık yaratabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Fed'in 9 Aralık'ta beklenen çeyrek puanlık faiz artışını onaylayıp onaylamayacağı",
+        "outcome": "Henüz belli değil; karar bu akşam TSİ 22.00'de açıklanacak"
+      },
+      {
+        "item": "Bitcoin ETF'lerinde net akışın yön değiştirip değiştirmediği",
+        "outcome": "Yön değişti: 8 Aralık'ta ABD spot Bitcoin ETF'leri 214 milyon dolar net giriş kaydetti, önceki haftanın çıkış serisi kesildi"
+      },
+      {
+        "item": "Bitcoin'in Fed kararı öncesinde 47.000 dolar seviyesini koruyup korumadığı",
+        "outcome": "Korudu; BTC 46.000-48.000 dolar bandında, 47.000 dolar civarında seyretti"
+      },
+      {
+        "item": "Tornado Cash ve benzeri gizlilik protokollerindeki çekimlerin sorunsuz tamamlanıp tamamlanmadığı",
+        "outcome": "Sorunsuz sürdü; Ethereum Vakfı'nın BN254 uyarısı sonrası protokolden 48 milyon doların üzerinde çekim yapıldı, teknik bir arıza bildirilmedi"
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Fed, 2026'nın son faiz kararını bugün açıklayacak",
+        "summary": "Federal Rezerv, çeyrek puanlık artış beklentisiyle yılın son faiz kararını bugün duyuracak; piyasalar Başkan Warsh'ın 2027 patikası sinyallerini izleyecek.",
+        "source": {
+          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+          "title": "Fed interest rate hike December 2026: What borrowers should know",
+          "publisher": "CNBC"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "SEC kripto saklama kurallarında değişiklik önerdi",
+        "summary": "ABD Sermaye Piyasası Kurulu, aracı kurumların tokenleştirilmiş varlıkları ve Bitcoin, Ether gibi menkul kıymet olmayan kripto varlıkları saklamasını kolaylaştıracak bir kural değişikliği önerdi.",
+        "source": {
+          "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+          "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+          "publisher": "CoinDesk"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin ETF'lerinde net giriş haftalık çıkış serisini durdurdu",
+        "summary": "ABD'deki spot Bitcoin ETF'leri 8 Aralık'ta 214 milyon dolar net giriş kaydederek önceki haftanın 1 milyar doları aşan çıkış serisini durdurdu.",
+        "source": {
+          "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-214m-net-inflow-ethereum-etfs-record-33-6m-net-outflow-on-dec-8",
+          "title": "US Bitcoin spot ETFs see $214M net inflow, Ethereum ETFs record $33.6M net outflow on Dec 8",
+          "publisher": "KuCoin News"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Tornado Cash'ten güvenlik uyarısı sonrası büyük çıkış",
+        "summary": "Ethereum Vakfı araştırmacılarının BN254 eğrisini güvensiz ilan etmesinin ardından Tornado Cash'ten 48 milyon doların üzerinde çekim yapıldı; bu, 2022 yasağından sonraki en büyük çıkış dalgası.",
+        "source": {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+          "publisher": "The Block"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "22:00",
+        "title": "Fed faiz kararı açıklanacak"
+      },
+      {
+        "timeTr": "22:30",
+        "title": "Fed Başkanı Warsh basın toplantısı"
+      },
+      {
+        "timeTr": null,
+        "title": "SEC'in kripto saklama teklifine yorum süreci başlıyor"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Fed kararı sonrası oynaklık artabilir",
+      "Tornado Cash'teki güvenlik açığı daha geniş bir saldırıya dönüşebilir"
+    ]
+  },
+  "followUps": [
+    "Fed çeyrek puanlık artışı onayladı mı, Warsh 2027 patikasında kaç artış sinyali verdi",
+    "Bitcoin ETF'lerindeki net giriş ikinci güne taşındı mı yoksa tekrar çıkışa döndü mü",
+    "SEC'in saklama teklifine piyasadan ilk tepkiler ne oldu",
+    "Tornado Cash çekimleri Fed kararı sonrası hızlandı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "title": "Fed interest rate hike December 2026: What borrowers should know",
+      "publisher": "CNBC"
+    },
+    {
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "publisher": "CoinDesk"
+    },
+    {
+      "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-214m-net-inflow-ethereum-etfs-record-33-6m-net-outflow-on-dec-8",
+      "title": "US Bitcoin spot ETFs see $214M net inflow, Ethereum ETFs record $33.6M net outflow on Dec 8",
+      "publisher": "KuCoin News"
+    },
+    {
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "publisher": "The Block"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}

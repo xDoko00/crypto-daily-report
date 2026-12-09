@@ -1,139 +1,139 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-08",
+  "id": "2026-12-09",
   "language": "tr",
-  "title": "8 Aralık 2026, Salı",
-  "publishedAt": "2026-12-08T07:54:49+03:00",
-  "updatedAt": "2026-12-08T07:54:49+03:00",
+  "title": "9 Aralık 2026, Çarşamba",
+  "publishedAt": "2026-12-09T07:51:37+03:00",
+  "updatedAt": "2026-12-09T07:51:37+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-08T07:48:00+03:00",
+    "asOf": "2026-12-09T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 47140,
-        "change24h": -0.7079612038182259
+        "priceUsd": 47442,
+        "change24h": 0.6220341989128146
       },
       "ETH": {
-        "priceUsd": 1441.53,
-        "change24h": -2.504847086488269
+        "priceUsd": 1419.54,
+        "change24h": -1.554912053777447
       },
       "SOL": {
-        "priceUsd": 59.55,
-        "change24h": -3.284441867016253
+        "priceUsd": 59.53,
+        "change24h": -0.0021801875502777757
       },
       "BNB": {
-        "priceUsd": 448.47,
-        "change24h": -2.7899085825922487
+        "priceUsd": 444.46,
+        "change24h": -0.9174535733793853
       },
       "XRP": {
-        "priceUsd": 0.789376,
-        "change24h": 1.0067091553164893
+        "priceUsd": 0.788033,
+        "change24h": -0.2079340244852484
       }
     },
-    "btcDominance": 54.232864604886736,
-    "ethDominance": 10.077103653899913,
-    "totalMarketCapUsd": 1747572000691.092,
-    "volume24hUsd": 98220390709.88376,
+    "btcDominance": 54.466601797141045,
+    "ethDominance": 9.912314872762561,
+    "totalMarketCapUsd": 1751836214911.7314,
+    "volume24hUsd": 67251282245.82048,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 7,
+      "value": 5,
       "label": "Aşırı Korku",
-      "previousValue": 6,
+      "previousValue": 7,
       "weekAgoValue": 12
     }
   },
   "brief": {
-    "mood": "Temkinli",
-    "why": "Bitcoin ve diğer büyük coinler, pazartesi günkü sert toparlanmanın bir kısmını geri verdi; OpenAI ile Anthropic'in RSA-2048'i kırmadıklarını doğrulamasıyla rahatlayan piyasa, kayıtlara geçen haftalık ETF çıkışları ve yarınki Fed kararı öncesi yeniden temkinli pozisyona döndü.",
+    "mood": "Kararsız",
+    "why": "Piyasa dar bir bantta sıkıştı; yatırımcılar bu akşam açıklanacak Fed faiz kararını beklerken geçen haftanın yapay zeka kaynaklı şifreleme korkusunun etkisi Korku ve Açgözlülük endeksinde hâlâ sürüyor.",
     "criticalEvents": [
       {
-        "timeTr": null,
-        "title": "FOMC toplantısı başlıyor"
+        "timeTr": "22:00",
+        "title": "Fed faiz kararı"
       },
       {
-        "timeTr": "21:00",
-        "title": "ABD 10 yıllık tahvil ihalesi"
+        "timeTr": "22:30",
+        "title": "Fed Başkanı Warsh basın toplantısı"
       }
     ],
-    "mainRisk": "Fed'in yarın açıklayacağı faiz kararı ve retoriği risk iştahını aniden değiştirebilir."
+    "mainRisk": "Fed'in bu akşam açıklayacağı faiz kararı ve Başkan Warsh'ın 2027 sinyalleri ani oynaklık yaratabilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Bitcoin ETF'lerinde çıkış serisi bugünkü kapanışta altıncı güne ulaştı mı",
-        "outcome": "Hayır, günlük seri değil haftalık seri söz konusu: çıkışlar 2 Aralık'taki girişle kesilmişti, asıl rekor altı haftalık toplam 7,8 milyar dolarlık çıkışta görüldü."
+        "item": "Fed'in 9 Aralık'ta beklenen çeyrek puanlık faiz artışını onaylayıp onaylamayacağı",
+        "outcome": "Henüz belli değil; karar bu akşam TSİ 22.00'de açıklanacak"
       },
       {
-        "item": "Bitcoin 47.000 dolar üzerini koruyabildi mi yoksa tepki yükselişi geri çekildi mi",
-        "outcome": "İkisi birden: pazartesi 48.000 doların üzerine çıkan fiyat bugün geri çekildi ama 47.000 dolar üzerinde tutunuyor."
+        "item": "Bitcoin ETF'lerinde net akışın yön değiştirip değiştirmediği",
+        "outcome": "Yön değişti: 8 Aralık'ta ABD spot Bitcoin ETF'leri 214 milyon dolar net giriş kaydetti, önceki haftanın çıkış serisi kesildi"
       },
       {
-        "item": "HYPE'ın gerçekleşen unlock miktarı yine duyurulan rakamın çok altında mı kaldı",
-        "outcome": "Evet, 6 Aralık'ta duyurulan 9,9 milyon HYPE'lık kilit açılışının yerine ekip yalnızca altmış bin HYPE serbest bıraktı."
+        "item": "Bitcoin'in Fed kararı öncesinde 47.000 dolar seviyesini koruyup korumadığı",
+        "outcome": "Korudu; BTC 46.000-48.000 dolar bandında, 47.000 dolar civarında seyretti"
       },
       {
-        "item": "Fed toplantısı öncesi piyasanın faiz artırım beklentisi değişti mi",
-        "outcome": "Hemen hemen değişmedi, çeyrek puanlık artış olasılığı hâlâ yüzde doksanın üzerinde fiyatlanıyor."
+        "item": "Tornado Cash ve benzeri gizlilik protokollerindeki çekimlerin sorunsuz tamamlanıp tamamlanmadığı",
+        "outcome": "Sorunsuz sürdü; Ethereum Vakfı'nın BN254 uyarısı sonrası protokolden 48 milyon doların üzerinde çekim yapıldı, teknik bir arıza bildirilmedi"
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Yapay zekâ kaynaklı şifreleme paniği netlik kazandı",
-        "summary": "OpenAI ve Anthropic, kripto piyasalarını günlerce sarsan RSA-2048'i kırdıkları iddiasının doğru olmadığını açıkladı; saldırı için galaksi boyutunda bir kuantum bilgisayar gerektiği belirtildi.",
+        "title": "Fed, 2026'nın son faiz kararını bugün açıklayacak",
+        "summary": "Federal Rezerv, çeyrek puanlık artış beklentisiyle yılın son faiz kararını bugün duyuracak; piyasalar Başkan Warsh'ın 2027 patikası sinyallerini izleyecek.",
         "source": {
-          "url": "https://cryptonews.net/news/security/33846561/",
-          "title": "OpenAI and Anthropic research did not break RSA-2048 encryption",
-          "publisher": "Cryptonews"
+          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+          "title": "Fed interest rate hike December 2026: What borrowers should know",
+          "publisher": "CNBC"
         }
       },
       {
-        "importance": "kritik",
-        "title": "Bitcoin ETF'lerinde haftalık çıkış rekoru",
-        "summary": "ABD'li spot bitcoin ETF'leri 4 Aralık'ta kapanan haftada 1,8 milyar dolar çıkışla art arda altıncı haftayı da eksi tamamladı, altı haftalık toplam çıkış 7,8 milyar dolara ulaştı.",
+        "importance": "onemli",
+        "title": "SEC kripto saklama kurallarında değişiklik önerdi",
+        "summary": "ABD Sermaye Piyasası Kurulu, aracı kurumların tokenleştirilmiş varlıkları ve Bitcoin, Ether gibi menkul kıymet olmayan kripto varlıkları saklamasını kolaylaştıracak bir kural değişikliği önerdi.",
         "source": {
-          "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-          "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+          "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+          "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+          "publisher": "CoinDesk"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin ETF'lerinde net giriş haftalık çıkış serisini durdurdu",
+        "summary": "ABD'deki spot Bitcoin ETF'leri 8 Aralık'ta 214 milyon dolar net giriş kaydederek önceki haftanın 1 milyar doları aşan çıkış serisini durdurdu.",
+        "source": {
+          "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-214m-net-inflow-ethereum-etfs-record-33-6m-net-outflow-on-dec-8",
+          "title": "US Bitcoin spot ETFs see $214M net inflow, Ethereum ETFs record $33.6M net outflow on Dec 8",
+          "publisher": "KuCoin News"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Tornado Cash'ten güvenlik uyarısı sonrası büyük çıkış",
+        "summary": "Ethereum Vakfı araştırmacılarının BN254 eğrisini güvensiz ilan etmesinin ardından Tornado Cash'ten 48 milyon doların üzerinde çekim yapıldı; bu, 2022 yasağından sonraki en büyük çıkış dalgası.",
+        "source": {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
           "publisher": "The Block"
-        }
-      },
-      {
-        "importance": "onemli",
-        "title": "Ethereum, BN254 eğrisini güvensiz ilan etti",
-        "summary": "Ethereum Vakfı, Tornado Cash ve benzeri gizlilik sistemlerinin kullandığı BN254 eğrisinin artık güvensiz sayılması gerektiğini açıkladı ve kullanıcıları fonlarını çekmeye çağırdı.",
-        "source": {
-          "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
-          "title": "A security warning about the BN254 curve",
-          "publisher": "Ethereum Foundation Blog"
-        }
-      },
-      {
-        "importance": "onemli",
-        "title": "Fed kararına bir gün kala beklentiler sabit",
-        "summary": "CME FedWatch verilerine göre piyasa, yarın açıklanacak Fed kararında yüzde doksan üçün üzerinde bir olasılıkla çeyrek puanlık faiz artışı fiyatlıyor.",
-        "source": {
-          "url": "https://wisevoter.com/world/2026/12/08/fed-rate-decision-december-2026",
-          "title": "Fed Set to Decide Rates on Dec. 9",
-          "publisher": "Wisevoter"
         }
       }
     ],
     "today": [
       {
-        "timeTr": "14:00",
-        "title": "NFIB küçük işletme güven endeksi"
+        "timeTr": "22:00",
+        "title": "Fed faiz kararı açıklanacak"
       },
       {
-        "timeTr": "16:30",
-        "title": "ABD dış ticaret açığı verisi"
+        "timeTr": "22:30",
+        "title": "Fed Başkanı Warsh basın toplantısı"
       },
       {
-        "timeTr": "21:00",
-        "title": "ABD 10 yıllık tahvil ihalesi"
+        "timeTr": null,
+        "title": "SEC'in kripto saklama teklifine yorum süreci başlıyor"
       }
     ],
     "turkey": {
@@ -141,36 +141,36 @@
       "items": []
     },
     "risks": [
-      "Fed'in yarın çeyrek puandan fazla artış yapması veya şahin söylem kullanması",
-      "Ethereum'un BN254 uyarısı sonrası gizlilik protokollerinde çekim baskısı"
+      "Fed kararı sonrası oynaklık artabilir",
+      "Tornado Cash'teki güvenlik açığı daha geniş bir saldırıya dönüşebilir"
     ]
   },
   "followUps": [
-    "Fed 9 Aralık'ta beklenen çeyrek puanlık artışı onayladı mı yoksa sürpriz yaptı mı",
-    "Bitcoin ETF'lerinde bugünkü net akış yön değiştirdi mi yoksa çıkışlar sürdü mü",
-    "Bitcoin, Fed kararı öncesinde 47.000 dolar seviyesini korudu mu",
-    "Tornado Cash ve benzeri gizlilik protokollerindeki çekimler sorunsuz tamamlandı mı"
+    "Fed çeyrek puanlık artışı onayladı mı, Warsh 2027 patikasında kaç artış sinyali verdi",
+    "Bitcoin ETF'lerindeki net giriş ikinci güne taşındı mı yoksa tekrar çıkışa döndü mü",
+    "SEC'in saklama teklifine piyasadan ilk tepkiler ne oldu",
+    "Tornado Cash çekimleri Fed kararı sonrası hızlandı mı"
   ],
   "sources": [
     {
-      "url": "https://cryptonews.net/news/security/33846561/",
-      "title": "OpenAI and Anthropic research did not break RSA-2048 encryption",
-      "publisher": "Cryptonews"
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "title": "Fed interest rate hike December 2026: What borrowers should know",
+      "publisher": "CNBC"
     },
     {
-      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "publisher": "CoinDesk"
+    },
+    {
+      "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-214m-net-inflow-ethereum-etfs-record-33-6m-net-outflow-on-dec-8",
+      "title": "US Bitcoin spot ETFs see $214M net inflow, Ethereum ETFs record $33.6M net outflow on Dec 8",
+      "publisher": "KuCoin News"
+    },
+    {
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
       "publisher": "The Block"
-    },
-    {
-      "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
-      "title": "A security warning about the BN254 curve",
-      "publisher": "Ethereum Foundation Blog"
-    },
-    {
-      "url": "https://wisevoter.com/world/2026/12/08/fed-rate-decision-december-2026",
-      "title": "Fed Set to Decide Rates on Dec. 9",
-      "publisher": "Wisevoter"
     }
   ],
   "assets": {
