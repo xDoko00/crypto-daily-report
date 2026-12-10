@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-10",
+  "language": "tr",
+  "title": "10 Aralık 2026, Perşembe",
+  "publishedAt": "2026-12-10T07:53:20+03:00",
+  "updatedAt": "2026-12-10T07:53:20+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-10T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 48939,
+        "change24h": 3.1722744961655303
+      },
+      "ETH": {
+        "priceUsd": 1483.84,
+        "change24h": 4.515608245506066
+      },
+      "SOL": {
+        "priceUsd": 61.11,
+        "change24h": 2.666091630747376
+      },
+      "BNB": {
+        "priceUsd": 451.21,
+        "change24h": 1.4832028589989903
+      },
+      "XRP": {
+        "priceUsd": 0.815822,
+        "change24h": 3.520729407621658
+      }
+    },
+    "btcDominance": 54.758751423578225,
+    "ethDominance": 10.086329172512256,
+    "totalMarketCapUsd": 1799135659716.36,
+    "volume24hUsd": 0.0,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 5,
+      "label": "Aşırı Korku",
+      "previousValue": 5,
+      "weekAgoValue": 13
+    }
+  },
+  "brief": {
+    "mood": "Kararsız",
+    "why": "Piyasa, Fed'in çeyrek puanlık faiz artışına ve 2027'de ek artış sinyaline rağmen yükseldi; Google'ın kuantum bilgisayar araştırmasının Bitcoin için yakın vadede risk oluşturmadığını göstermesi ve ETF'lere art arda ikinci gün net giriş gelmesi, aşırı satılmış pozisyonlarda güçlü bir tepki alımını tetikledi.",
+    "criticalEvents": [
+      {
+        "timeTr": "16:30",
+        "title": "ABD TÜFE verisi"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD işsizlik başvuruları"
+      }
+    ],
+    "mainRisk": "Fed'in 2027 için işaret ettiği ek faiz artırımları ve güçlenen dolar, risk varlıklarındaki toparlanmayı sınırlayabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Fed'in çeyrek puanlık faiz artışı ve Warsh'ın 2027 patikası",
+        "outcome": "Fed oybirliğiyle faizi 25 baz puan artırıp yüzde 4,00-4,25 aralığına çekti; 2027 sonu için en az iki artış daha sinyali verildi, isabet kaydedildi."
+      },
+      {
+        "item": "Bitcoin ETF'lerinde ikinci gün net giriş beklentisi",
+        "outcome": "Doğrulandı: ETF'lere bir günde 418 milyon dolar girdi, iki günlük toplam 632 milyon dolara çıktı."
+      },
+      {
+        "item": "SEC'in saklama teklifine piyasa tepkisi",
+        "outcome": "Tepki sakin kaldı; Bitcoin teklif açıklandığında 47.000 dolar civarında dengede kaldı, yorum süreci 60 gün açık tutuldu."
+      },
+      {
+        "item": "Tornado Cash çekimlerinin Fed kararı sonrası hızlanması",
+        "outcome": "Çıkışlar sürdü ama hızlanma Fed kararından değil Ethereum Vakfı'nın şifreleme uyarısından kaynaklandı; toplam çıkış 54 milyon doları aştı."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Fed çeyrek puanlık faiz artışı yaptı, 2027'de yeni artış sinyali verdi",
+        "summary": "Fed oybirliğiyle faizi yüzde 4,00-4,25 aralığına çıkardı; Başkan Warsh enflasyon mücadelesini öncelikli tuttuğunu, komitenin 2027 sonu için faizi yüzde 4,6'ya taşıyacak ek artışlar öngördüğünü söyledi.",
+        "source": {
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+          "title": "Fed rate decision and Warsh's press conference: key takeaways",
+          "publisher": "CNBC"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin faiz artışına rağmen 50.000 doların üzerine çıktı",
+        "summary": "Google araştırmacılarının kuantum bilgisayarların Bitcoin'i yakın vadede kıramayacağını göstermesi ve düzenleyici kolaylıklar, aşırı satılmış piyasada güçlü bir alım dalgası yarattı.",
+        "source": {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/",
+          "title": "Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
+          "publisher": "The Motley Fool"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin ETF'lerine art arda ikinci gün net giriş",
+        "summary": "Spot Bitcoin ETF'leri 9 Aralık'ta 418 milyon dolarlık günlük net giriş aldı; bu, altı haftalık çıkış döneminin ardından iki günde 632 milyon dolarlık bir toparlanmaya işaret etti.",
+        "source": {
+          "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+          "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "SEC, kripto saklama hizmeti için yeni kurallar önerdi",
+        "summary": "SEC, aracı kurumların müşteriler adına kripto varlıkları saklamasına izin verecek düzenleme taslağını 8 Aralık'ta açıkladı; teklif 60 gün kamuoyu görüşüne açık.",
+        "source": {
+          "url": "https://coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+          "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+          "publisher": "CoinDesk"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "16:30",
+        "title": "ABD TÜFE verisi açıklanacak"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları açıklanacak"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin ETF akışının üçüncü güne taşınıp taşınmayacağı izlenecek"
+      },
+      {
+        "timeTr": null,
+        "title": "Tornado Cash çıkışlarının sürüp sürmediği takip edilecek"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Fed'in 2027 için işaret ettiği ek faiz artırımları risk varlıklarına baskı yapabilir.",
+      "Korku ve Açgözlülük endeksi hâlâ aşırı korku bölgesinde, güçlü tepki alımı kırılgan olabilir."
+    ]
+  },
+  "followUps": [
+    "ABD TÜFE verisi piyasa beklentisini aştı mı yoksa altında mı kaldı",
+    "Bitcoin ETF'lerine net giriş üçüncü güne taşındı mı",
+    "Tornado Cash çekimleri yavaşladı mı yoksa büyümeyi sürdürdü mü",
+    "Bitcoin 50.000 dolar seviyesinin üzerinde tutunabildi mi"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "title": "Fed rate decision and Warsh's press conference: key takeaways",
+      "publisher": "CNBC"
+    },
+    {
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/",
+      "title": "Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
+      "publisher": "The Motley Fool"
+    },
+    {
+      "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+      "publisher": "The Block"
+    },
+    {
+      "url": "https://coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "publisher": "CoinDesk"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
