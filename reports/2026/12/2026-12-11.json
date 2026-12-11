@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-11",
+  "language": "tr",
+  "title": "11 Aralık 2026, Cuma",
+  "publishedAt": "2026-12-11T07:48:54+03:00",
+  "updatedAt": "2026-12-11T07:48:54+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-11T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 46800,
+        "change24h": -4.370314623934353
+      },
+      "ETH": {
+        "priceUsd": 1454.73,
+        "change24h": -1.9533236062216173
+      },
+      "SOL": {
+        "priceUsd": 57.96,
+        "change24h": -5.094587102033735
+      },
+      "BNB": {
+        "priceUsd": 442.73,
+        "change24h": -1.8963164149319576
+      },
+      "XRP": {
+        "priceUsd": 0.783825,
+        "change24h": -3.901301132474095
+      }
+    },
+    "btcDominance": 54.089012965279714,
+    "ethDominance": 10.21463305210473,
+    "totalMarketCapUsd": 1743808534832.196,
+    "volume24hUsd": 68044122472.55491,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 5,
+      "label": "Aşırı Korku",
+      "previousValue": 5,
+      "weekAgoValue": 6
+    }
+  },
+  "brief": {
+    "mood": "Riskli",
+    "why": "Düşüşün ana sebebi kriptografi güvenliği endişesi. Piyasa zaten aşırı korku bölgesindeyken NSA ve Cloudflare uyarıları satışı hızlandırdı, belirgin bir toparlanma tetikleyicisi de yok.",
+    "criticalEvents": [],
+    "mainRisk": "Kriptografi endişesi sürerse aşırı korku ortamında kaldıraçlı pozisyonların kapanması düşüşü derinleştirebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin 50.000 dolar seviyesinin üzerinde tutunabildi mi",
+        "outcome": "Tutunamadı. Bitcoin 46.800 dolara indi ve 50.000 doların altında kaldı."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Kriptografi endişesi Bitcoin'i iki yıllık dibe itti",
+        "summary": "NSA, kurumlara kuantum sonrası şifrelemeye geçmelerini söyledi. Cloudflare CEO'su da RSA ve eliptik eğri şifrelemesinin etkilenmiş sayılması gerektiğini yazdı. Ortak bir açıklama ise acil ve yaygın bir tehdit olmadığını belirtti.",
+        "source": {
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+          "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+          "publisher": "CoinDesk"
+        }
+      }
+    ],
+    "today": [],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Kriptografi endişesinin sürmesi",
+      "Aşırı korku ortamında zayıf likidite"
+    ]
+  },
+  "followUps": [
+    "Bitcoin 45.000 doların üzerinde kapanış yaptı mı",
+    "Fear & Greed endeksi 10'un üzerine çıktı mı",
+    "Bitcoin ETF'lerine net giriş sürdü mü"
+  ],
+  "sources": [
+    {
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "publisher": "CoinDesk"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
