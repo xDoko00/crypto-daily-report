@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-12",
+  "language": "tr",
+  "title": "12 Aralık 2026, Cumartesi",
+  "publishedAt": "2026-12-12T07:48:28+03:00",
+  "updatedAt": "2026-12-12T07:48:28+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-12T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 47654,
+        "change24h": 1.8987684682343433
+      },
+      "ETH": {
+        "priceUsd": 1462.08,
+        "change24h": 0.576365056177428
+      },
+      "SOL": {
+        "priceUsd": 58.04,
+        "change24h": 0.18259181305069208
+      },
+      "BNB": {
+        "priceUsd": 449.09,
+        "change24h": 1.4655856384960846
+      },
+      "XRP": {
+        "priceUsd": 0.781373,
+        "change24h": -0.23287542265965533
+      }
+    },
+    "btcDominance": 54.315441042942666,
+    "ethDominance": 10.13151807866217,
+    "totalMarketCapUsd": 1757185462484.0461,
+    "volume24hUsd": 61715997441.80786,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 7,
+      "label": "Aşırı Korku",
+      "previousValue": 5,
+      "weekAgoValue": 9
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Belirgin tek sebep yok. Hafta sonu 41.300 dolar civarına inen Bitcoin toparlandı, ancak korku endeksi hâlâ aşırı korku bölgesinde. Spot Bitcoin ETF'lerine giriş dönmüş olsa da kasımdaki rekor çıkışın gölgesi sürüyor.",
+    "criticalEvents": [],
+    "mainRisk": "Kasımdaki rekor ETF çıkışlarının yeniden başlaması ve piyasadaki aşırı korkunun sürmesi."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin 45.000 doların üzerinde kapanış yaptı mı",
+        "outcome": "Evet, Bitcoin bugün 47.654 dolar civarında, 45.000 dolar üzerinde kalıyor."
+      },
+      {
+        "item": "Fear & Greed endeksi 10'un üzerine çıktı mı",
+        "outcome": "Hayır, endeks bugün 7 ile aşırı korku bölgesinde, dün 5 idi."
+      },
+      {
+        "item": "Bitcoin ETF'lerine net giriş sürdü mü",
+        "outcome": "Net sonuç doğrulanamadı. 8 Aralık'ta 418 milyon dolar net giriş olmuştu."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "onemli",
+        "title": "Spot Bitcoin ETF'lerine 418 milyon dolar giriş",
+        "summary": "ABD spot Bitcoin ETF'leri 8 Aralık'ta 418,13 milyon dolar net giriş aldı, bu 21 Ekim'den beri en büyük günlük giriş. Kasım ayında ise yaklaşık 6,2 milyar dolarla rekor çıkış yaşanmıştı.",
+        "source": {
+          "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+          "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+          "publisher": "The Block"
+        }
+      }
+    ],
+    "today": [],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "ETF girişlerinin kalıcı olmaması",
+      "Aşırı korku havasının sürmesi"
+    ]
+  },
+  "followUps": [
+    "Bitcoin 45.000 doların üzerinde kapanış yaptı mı",
+    "Fear & Greed endeksi 10'un üzerine çıktı mı",
+    "Spot Bitcoin ETF'lerine net giriş sürdü mü"
+  ],
+  "sources": [
+    {
+      "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+      "publisher": "The Block"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
