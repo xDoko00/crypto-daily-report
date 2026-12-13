@@ -1,77 +1,102 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-12",
+  "id": "2026-12-13",
   "language": "tr",
-  "title": "12 Aralık 2026, Cumartesi",
-  "publishedAt": "2026-12-12T07:48:28+03:00",
-  "updatedAt": "2026-12-12T07:48:28+03:00",
+  "title": "13 Aralık 2026, Pazar",
+  "publishedAt": "2026-12-13T07:48:43+03:00",
+  "updatedAt": "2026-12-13T07:48:43+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-12T07:48:00+03:00",
+    "asOf": "2026-12-13T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 47654,
-        "change24h": 1.8987684682343433
+        "priceUsd": 47990,
+        "change24h": 0.8093610657960439
       },
       "ETH": {
-        "priceUsd": 1462.08,
-        "change24h": 0.576365056177428
+        "priceUsd": 1473.75,
+        "change24h": 0.8431481315410614
       },
       "SOL": {
-        "priceUsd": 58.04,
-        "change24h": 0.18259181305069208
+        "priceUsd": 57.82,
+        "change24h": -0.33119272465984256
       },
       "BNB": {
-        "priceUsd": 449.09,
-        "change24h": 1.4655856384960846
+        "priceUsd": 453.68,
+        "change24h": 1.083962309897254
       },
       "XRP": {
-        "priceUsd": 0.781373,
-        "change24h": -0.23287542265965533
+        "priceUsd": 0.785042,
+        "change24h": 0.4222415514234761
       }
     },
-    "btcDominance": 54.315441042942666,
-    "ethDominance": 10.13151807866217,
-    "totalMarketCapUsd": 1757185462484.0461,
-    "volume24hUsd": 61715997441.80786,
+    "btcDominance": 54.414831255267295,
+    "ethDominance": 10.1480604230775,
+    "totalMarketCapUsd": 1771056537660.4702,
+    "volume24hUsd": 36121274561.173256,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
       "value": 7,
       "label": "Aşırı Korku",
-      "previousValue": 5,
-      "weekAgoValue": 9
+      "previousValue": 7,
+      "weekAgoValue": 8
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Belirgin tek sebep yok. Hafta sonu 41.300 dolar civarına inen Bitcoin toparlandı, ancak korku endeksi hâlâ aşırı korku bölgesinde. Spot Bitcoin ETF'lerine giriş dönmüş olsa da kasımdaki rekor çıkışın gölgesi sürüyor.",
-    "criticalEvents": [],
-    "mainRisk": "Kasımdaki rekor ETF çıkışlarının yeniden başlaması ve piyasadaki aşırı korkunun sürmesi."
+    "why": "Belirgin tek sebep yok: Bitcoin geçen hafta 42.000 doların altına inip yaklaşık 41.300 dolara kadar düştükten sonra toparlanıyor. Spot ETF'lere art arda üç gün net giriş oldu, ama aşırı korku sürüyor.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "Haftalık kapanış"
+      }
+    ],
+    "mainRisk": "Rekor kasım çıkışlarının ardından ETF girişleri kalıcı olmazsa toparlanma kırılgan kalır."
   },
   "sections": {
     "yesterday": [
       {
         "item": "Bitcoin 45.000 doların üzerinde kapanış yaptı mı",
-        "outcome": "Evet, Bitcoin bugün 47.654 dolar civarında, 45.000 dolar üzerinde kalıyor."
+        "outcome": "Evet, Bitcoin 48.000 dolar çevresinde ve 45.000 doların üzerinde kalıyor."
       },
       {
         "item": "Fear & Greed endeksi 10'un üzerine çıktı mı",
-        "outcome": "Hayır, endeks bugün 7 ile aşırı korku bölgesinde, dün 5 idi."
+        "outcome": "Hayır, endeks 7'de kaldı. Aşırı korku bölgesi sürüyor."
       },
       {
-        "item": "Bitcoin ETF'lerine net giriş sürdü mü",
-        "outcome": "Net sonuç doğrulanamadı. 8 Aralık'ta 418 milyon dolar net giriş olmuştu."
+        "item": "Spot Bitcoin ETF'lerine net giriş sürdü mü",
+        "outcome": "9 Aralık'a kadar sürdü: art arda üç gün giriş oldu. Sonraki günlerin verisi doğrulanamadı."
       }
     ],
     "agenda": [
       {
-        "importance": "onemli",
+        "importance": "kritik",
         "title": "Spot Bitcoin ETF'lerine 418 milyon dolar giriş",
-        "summary": "ABD spot Bitcoin ETF'leri 8 Aralık'ta 418,13 milyon dolar net giriş aldı, bu 21 Ekim'den beri en büyük günlük giriş. Kasım ayında ise yaklaşık 6,2 milyar dolarla rekor çıkış yaşanmıştı.",
+        "summary": "8 Aralık'ta ETF'lere yaklaşık 418 milyon dolar net giriş oldu. Bu, 21 Ekim'den bu yana en büyük günlük giriş. Girişlerin başını Fidelity FBTC çekti.",
+        "source": {
+          "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+          "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Kasım ayında rekor ETF çıkışı",
+        "summary": "Kasımda Bitcoin ETF'lerinden yaklaşık 6,2 milyar dolar çıktı. Çıkışlar aralık başında da sürdü, 3 ve 4 Aralık'ta toplam 1,25 milyar doları aştı.",
+        "source": {
+          "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+          "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Yapay zeka ve kuantum kaygıları fiyatı baskılıyor",
+        "summary": "Yapay zekadaki ilerlemeler ve mevcut şifrelemenin güvenliğine dair kaygılar fiyatlara baskı yapıyor. NSA, 2 Aralık'ta kuantum sonrası şifrelemeye daha hızlı geçilmesini istedi.",
         "source": {
           "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
           "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
@@ -85,12 +110,12 @@
       "items": []
     },
     "risks": [
-      "ETF girişlerinin kalıcı olmaması",
-      "Aşırı korku havasının sürmesi"
+      "Aşırı korku sürerken ETF girişlerinin devam etmemesi",
+      "Bitcoin 42.000 dolar bölgesinin yeniden test edilmesi"
     ]
   },
   "followUps": [
-    "Bitcoin 45.000 doların üzerinde kapanış yaptı mı",
+    "Bitcoin 45.000 doların üzerinde haftalık kapanış yaptı mı",
     "Fear & Greed endeksi 10'un üzerine çıktı mı",
     "Spot Bitcoin ETF'lerine net giriş sürdü mü"
   ],
