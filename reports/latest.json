@@ -1,121 +1,121 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-14",
+  "id": "2026-12-15",
   "language": "tr",
-  "title": "14 Aralık 2026, Pazartesi",
-  "publishedAt": "2026-12-14T07:48:40+03:00",
-  "updatedAt": "2026-12-14T07:48:40+03:00",
+  "title": "15 Aralık 2026, Salı",
+  "publishedAt": "2026-12-15T07:49:02+03:00",
+  "updatedAt": "2026-12-15T07:49:02+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-14T07:48:00+03:00",
+    "asOf": "2026-12-15T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 47193,
-        "change24h": -1.67122106159106
+        "priceUsd": 44678,
+        "change24h": -5.332256935597854
       },
       "ETH": {
-        "priceUsd": 1469.09,
-        "change24h": -0.31390739416615093
+        "priceUsd": 1375.43,
+        "change24h": -6.380207346804599
       },
       "SOL": {
-        "priceUsd": 57.82,
-        "change24h": 0.002469991617584028
+        "priceUsd": 55.24,
+        "change24h": -4.482898189634446
       },
       "BNB": {
-        "priceUsd": 444.3,
-        "change24h": -2.0692791866765936
+        "priceUsd": 428.09,
+        "change24h": -3.653923751558752
       },
       "XRP": {
-        "priceUsd": 0.784152,
-        "change24h": -0.10372342398136454
+        "priceUsd": 0.739218,
+        "change24h": -5.732783213435873
       }
     },
-    "btcDominance": 54.94711203598527,
-    "ethDominance": 10.395818210309027,
-    "totalMarketCapUsd": 1724068559615.4155,
-    "volume24hUsd": 43520850958.97141,
+    "btcDominance": 53.486420374817946,
+    "ethDominance": 10.004661535585468,
+    "totalMarketCapUsd": 1675617665106.8125,
+    "volume24hUsd": 63038908970.417305,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 6,
+      "value": 5,
       "label": "Aşırı Korku",
-      "previousValue": 7,
-      "weekAgoValue": 6
+      "previousValue": 6,
+      "weekAgoValue": 7
     }
   },
   "brief": {
     "mood": "Riskli",
-    "why": "Belirgin tek sebep yok, ancak yapay zeka yatırımlarının finansmanı kaygısı hisse senetlerini ve riskli varlıkları baskıladı. Fed'in faiz artırımlarını sürdüreceği beklentisi de Bitcoin'in 50 bin dolar civarındaki toparlanmasını durdurdu.",
+    "why": "Bitcoin pazartesi akşamı ABD borsası kapandıktan sonra 45.000 dolara kadar geriledi. Kaldıraçlı alım pozisyonlarının kapanması, ABD hisselerindeki düşüş, Fed'in 9 Aralık'taki faiz artışı ve kuantum bilgisayar kaygıları baskı yarattı.",
     "criticalEvents": [
       {
-        "timeTr": null,
-        "title": "ABD spot ETF günlük akış verileri"
+        "timeTr": "16:30",
+        "title": "ABD üretici fiyat endeksi (ÜFE)"
       },
       {
         "timeTr": null,
-        "title": "Fed faiz yolu beklentileri"
+        "title": "Üç büyük merkez bankasının faiz kararı"
       }
     ],
-    "mainRisk": "Teknoloji hisselerindeki satışın kripto piyasasına yayılması ve ETF girişlerinin yeniden kesilmesi."
+    "mainRisk": "Fed yetkililerinin faizlerin bahara kadar yükselmesi gerektiği yönündeki sözleri, zayıf piyasada satış baskısını artırabilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Bitcoin 45.000 doların üzerinde haftalık kapanış yaptı mı",
-        "outcome": "Evet, fiyat 47 bin dolar civarında kaldı ve eşiğin üzerinde tuttu."
+        "item": "Spot Bitcoin ETF'lerine günlük net giriş sürdü mü",
+        "outcome": "Pazartesi verisi doğrulanamadı. Son teyitli gün olan cuma 197,2 milyon dolar net çıkışla kapandı, haftalık toplam ise 570,9 milyon dolar girişle altı haftalık çıkış serisini bitirdi."
+      },
+      {
+        "item": "Bitcoin 45.000 doların üzerinde kapandı mı",
+        "outcome": "Hayır. Bitcoin akşam saatlerinde 45.000 dolara geriledi ve bugün 45.000 doların altında işlem görüyor."
       },
       {
         "item": "Fear & Greed endeksi 10'un üzerine çıktı mı",
-        "outcome": "Hayır, endeks 6 ile aşırı korku bölgesinde kaldı."
-      },
-      {
-        "item": "Spot Bitcoin ETF'lerine net giriş sürdü mü",
-        "outcome": "Son doğrulanan veriye göre giriş serisi 9 Aralık'ta üçüncü güne ulaşmıştı. Sonraki günlerin verisi teyit edilemedi."
+        "outcome": "Hayır. Endeks 5 ile aşırı korku bölgesinde kaldı."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Bitcoin'in 50 bin dolar toparlanması geri verildi",
-        "summary": "Bitcoin yüzde 5,7'ye varan düşüşle 48 bin doların altına indi. Yapay zeka yatırımlarının finansmanı kaygısı ve Fed'in faiz artırımlarını sürdürme beklentisi risk iştahını azalttı.",
+        "title": "Bitcoin akşam satışıyla 45.000 dolara indi",
+        "summary": "Bitcoin, ABD borsası kapandıktan sonra iki sert düşüşle 45.000 dolara geriledi ve aralıkta yaklaşık yüzde 24 kaybetti. Düşüşte kaldıraçlı alım pozisyonlarının kapanması öne çıktı.",
         "source": {
-          "url": "https://news.bgov.com/crypto/bitcoins-rebound-to-50-000-falters-as-fed-signals-more-hikes",
-          "title": "Bitcoin's Rebound Stalls as AI Funding Fears Hit Risk Appetite",
-          "publisher": "Bloomberg"
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
+          "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week's Gain",
+          "publisher": "Bitcoin Magazine"
         }
       },
       {
         "importance": "onemli",
-        "title": "Spot Bitcoin ETF'lerine bir ayın en büyük günlük girişi",
-        "summary": "8 Aralık'ta ETF'lere 418 milyon dolar net giriş oldu, iki günlük toplam 632 milyon dolara ulaştı. Bu, kasımdaki yaklaşık 6,2 milyar dolarlık rekor çıkışın ardından geldi.",
+        "title": "Spot Bitcoin ETF'leri altı haftalık çıkış serisini bitirdi",
+        "summary": "7-11 Aralık haftasında ETF'lere 570,9 milyon dolar net giriş oldu. Perşembe ve cuma günleri ise çıkış görüldü, cuma çıkışını Fidelity ve BlackRock fonları yönlendirdi.",
         "source": {
-          "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-          "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+          "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
           "publisher": "The Block"
         }
       },
       {
         "importance": "bilgi",
-        "title": "Gerçekleşmemiş zarar rekor seviyede",
-        "summary": "Glassnode verilerine göre Bitcoin sahiplerinin net gerçekleşmemiş zararı 177 milyar dolara çıktı. Bu, kayıtlardaki en büyük dolar tutarı. Bitcoin hafta sonu 41.300 dolar civarına kadar gerilemişti.",
+        "title": "Fed'in faiz artışı ve sert tutumu piyasada baskı yaratıyor",
+        "summary": "Fed 9 Aralık'ta faizi çeyrek puan artırdı. Bir Fed yetkilisi faizlerin bahara kadar yükselmesi gerektiğini söyledi.",
         "source": {
-          "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-          "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
-          "publisher": "The Block"
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
+          "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week's Gain",
+          "publisher": "Bitcoin Magazine"
         }
       }
     ],
     "today": [
       {
-        "timeTr": null,
-        "title": "ABD spot Bitcoin ETF net akış verileri"
+        "timeTr": "16:30",
+        "title": "ABD kasım ayı üretici fiyat endeksi (ÜFE)"
       },
       {
         "timeTr": null,
-        "title": "Teknoloji hisselerinde yapay zeka finansmanı haberleri"
+        "title": "ETF günlük net giriş-çıkış verisi"
       }
     ],
     "turkey": {
@@ -123,24 +123,25 @@
       "items": []
     },
     "risks": [
-      "Yapay zeka finansman kaygısıyla hisselerde yeni satış dalgası",
-      "Faiz artırımlarının sürmesi beklentisi"
+      "Fed'in faiz artışlarını sürdürebileceği beklentisi",
+      "CME vadeli işlemlerinde bitcoin düşüşüne oynayan pozisyonların artması"
     ]
   },
   "followUps": [
-    "Spot Bitcoin ETF'lerine günlük net giriş sürdü mü",
-    "Bitcoin 45.000 doların üzerinde kapandı mı",
-    "Fear & Greed endeksi 10'un üzerine çıktı mı"
+    "Spot Bitcoin ETF'lerine günlük net giriş oldu mu",
+    "ABD ÜFE verisi bir önceki aya göre yükseldi mi",
+    "Bitcoin 45.000 doların üzerine geri çıktı mı",
+    "Fear & Greed endeksi 5'in üzerine çıktı mı"
   ],
   "sources": [
     {
-      "url": "https://news.bgov.com/crypto/bitcoins-rebound-to-50-000-falters-as-fed-signals-more-hikes",
-      "title": "Bitcoin's Rebound Stalls as AI Funding Fears Hit Risk Appetite",
-      "publisher": "Bloomberg"
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
+      "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week's Gain",
+      "publisher": "Bitcoin Magazine"
     },
     {
-      "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+      "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
       "publisher": "The Block"
     }
   ],
