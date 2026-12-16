@@ -1,121 +1,133 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-15",
+  "id": "2026-12-16",
   "language": "tr",
-  "title": "15 Aralık 2026, Salı",
-  "publishedAt": "2026-12-15T07:49:02+03:00",
-  "updatedAt": "2026-12-15T07:49:02+03:00",
+  "title": "16 Aralık 2026, Çarşamba",
+  "publishedAt": "2026-12-16T07:48:36+03:00",
+  "updatedAt": "2026-12-16T07:48:36+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-15T07:48:00+03:00",
+    "asOf": "2026-12-16T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 44678,
-        "change24h": -5.332256935597854
+        "priceUsd": 44895,
+        "change24h": 0.42515609592762915
       },
       "ETH": {
-        "priceUsd": 1375.43,
-        "change24h": -6.380207346804599
+        "priceUsd": 1403.83,
+        "change24h": 2.0322878189372084
       },
       "SOL": {
-        "priceUsd": 55.24,
-        "change24h": -4.482898189634446
+        "priceUsd": 55.82,
+        "change24h": 0.9949717257095632
       },
       "BNB": {
-        "priceUsd": 428.09,
-        "change24h": -3.653923751558752
+        "priceUsd": 433.35,
+        "change24h": 1.1721391081470458
       },
       "XRP": {
-        "priceUsd": 0.739218,
-        "change24h": -5.732783213435873
+        "priceUsd": 0.744696,
+        "change24h": 0.6831594574007114
       }
     },
-    "btcDominance": 53.486420374817946,
-    "ethDominance": 10.004661535585468,
-    "totalMarketCapUsd": 1675617665106.8125,
-    "volume24hUsd": 63038908970.417305,
+    "btcDominance": 53.39006301137791,
+    "ethDominance": 10.14401001411275,
+    "totalMarketCapUsd": 1691670561747.8076,
+    "volume24hUsd": 79857077649.16884,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 5,
+      "value": 6,
       "label": "Aşırı Korku",
-      "previousValue": 6,
-      "weekAgoValue": 7
+      "previousValue": 5,
+      "weekAgoValue": 5
     }
   },
   "brief": {
     "mood": "Riskli",
-    "why": "Bitcoin pazartesi akşamı ABD borsası kapandıktan sonra 45.000 dolara kadar geriledi. Kaldıraçlı alım pozisyonlarının kapanması, ABD hisselerindeki düşüş, Fed'in 9 Aralık'taki faiz artışı ve kuantum bilgisayar kaygıları baskı yarattı.",
+    "why": "Belirgin tek sebep yok, ama baskı Fed'in geçen hafta faiz artırması ve 2027'de en az iki artış daha göstermesinden geliyor. ABD hisselerindeki sert düşüş de riskten kaçışı artırdı. Bitcoin dün 43.629 dolara kadar indi.",
     "criticalEvents": [
       {
         "timeTr": "16:30",
-        "title": "ABD üretici fiyat endeksi (ÜFE)"
+        "title": "ABD ÜFE verisi"
+      },
+      {
+        "timeTr": "16:15",
+        "title": "ECB faiz kararı yarın"
       },
       {
         "timeTr": null,
-        "title": "Üç büyük merkez bankasının faiz kararı"
+        "title": "Fed yetkililerinin açıklamaları"
       }
     ],
-    "mainRisk": "Fed yetkililerinin faizlerin bahara kadar yükselmesi gerektiği yönündeki sözleri, zayıf piyasada satış baskısını artırabilir."
+    "mainRisk": "Sıcak gelecek bir ABD ÜFE verisi faiz artışı beklentilerini güçlendirip riskli varlıklardaki satışı derinleştirebilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Spot Bitcoin ETF'lerine günlük net giriş sürdü mü",
-        "outcome": "Pazartesi verisi doğrulanamadı. Son teyitli gün olan cuma 197,2 milyon dolar net çıkışla kapandı, haftalık toplam ise 570,9 milyon dolar girişle altı haftalık çıkış serisini bitirdi."
+        "item": "Spot Bitcoin ETF'lerine günlük net giriş oldu mu",
+        "outcome": "Kaynaklarda 14 Aralık için 289 milyon dolarlık çıkış bildirildi. Beklenen giriş gerçekleşmedi, ıska."
       },
       {
-        "item": "Bitcoin 45.000 doların üzerinde kapandı mı",
-        "outcome": "Hayır. Bitcoin akşam saatlerinde 45.000 dolara geriledi ve bugün 45.000 doların altında işlem görüyor."
+        "item": "ABD ÜFE verisi bir önceki aya göre yükseldi mi",
+        "outcome": "Veri henüz açıklanmadı. Bugün 16:30'da (TSİ) gelecek, sonuç yarın netleşecek."
       },
       {
-        "item": "Fear & Greed endeksi 10'un üzerine çıktı mı",
-        "outcome": "Hayır. Endeks 5 ile aşırı korku bölgesinde kaldı."
+        "item": "Bitcoin 45.000 doların üzerine geri çıktı mı",
+        "outcome": "Çıkamadı. Bitcoin 44.000 dolar civarına, gün içinde 43.629 dolara kadar geriledi. Iska."
+      },
+      {
+        "item": "Fear & Greed endeksi 5'in üzerine çıktı mı",
+        "outcome": "Çıkmadı. Endeks 6 ile başlayıp bugün 5 oldu. Iska."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Bitcoin akşam satışıyla 45.000 dolara indi",
-        "summary": "Bitcoin, ABD borsası kapandıktan sonra iki sert düşüşle 45.000 dolara geriledi ve aralıkta yaklaşık yüzde 24 kaybetti. Düşüşte kaldıraçlı alım pozisyonlarının kapanması öne çıktı.",
+        "title": "Bitcoin 45.000 doların altına indi",
+        "summary": "Bitcoin 24 saatte yaklaşık yüzde 5 düşüp günün en düşüğü 43.629 dolara geriledi. Toplam kripto piyasa değeri yüzde 5,7 eridi.",
         "source": {
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
-          "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week's Gain",
-          "publisher": "Bitcoin Magazine"
+          "url": "https://cryptoticker.io/en/crypto-market-december-15-2026/",
+          "title": "Crypto market December 15, 2026: Bitcoin slips below $45,000",
+          "publisher": "Cryptoticker"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "Fed faiz artışı ve yeni artış sinyali",
+        "summary": "Fed geçen hafta politika faizini 25 baz puan artırdı. Projeksiyonlar 2027'de en az iki artış daha gösteriyor, bu da riskli varlıklar üzerinde baskı yaratıyor.",
+        "source": {
+          "url": "https://cryptoticker.io/en/crypto-market-december-15-2026/",
+          "title": "Crypto market December 15, 2026: Bitcoin slips below $45,000",
+          "publisher": "Cryptoticker"
         }
       },
       {
         "importance": "onemli",
-        "title": "Spot Bitcoin ETF'leri altı haftalık çıkış serisini bitirdi",
-        "summary": "7-11 Aralık haftasında ETF'lere 570,9 milyon dolar net giriş oldu. Perşembe ve cuma günleri ise çıkış görüldü, cuma çıkışını Fidelity ve BlackRock fonları yönlendirdi.",
+        "title": "ABD borsalarında sert düşüş",
+        "summary": "S&P 500 dün yüzde 1,15 düşüp 6.984 puana indi, Nasdaq yüzde 1,18 geriledi. VIX 24,91'e çıktı.",
         "source": {
-          "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-          "publisher": "The Block"
-        }
-      },
-      {
-        "importance": "bilgi",
-        "title": "Fed'in faiz artışı ve sert tutumu piyasada baskı yaratıyor",
-        "summary": "Fed 9 Aralık'ta faizi çeyrek puan artırdı. Bir Fed yetkilisi faizlerin bahara kadar yükselmesi gerektiğini söyledi.",
-        "source": {
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
-          "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week's Gain",
-          "publisher": "Bitcoin Magazine"
+          "url": "https://cryptoticker.io/en/crypto-market-december-15-2026/",
+          "title": "Crypto market December 15, 2026: Bitcoin slips below $45,000",
+          "publisher": "Cryptoticker"
         }
       }
     ],
     "today": [
       {
         "timeTr": "16:30",
-        "title": "ABD kasım ayı üretici fiyat endeksi (ÜFE)"
+        "title": "ABD kasım ayı ÜFE verisi"
       },
       {
         "timeTr": null,
-        "title": "ETF günlük net giriş-çıkış verisi"
+        "title": "Fed yetkililerinin faiz yorumları"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD hisse senedi piyasası açılışı"
       }
     ],
     "turkey": {
@@ -123,26 +135,21 @@
       "items": []
     },
     "risks": [
-      "Fed'in faiz artışlarını sürdürebileceği beklentisi",
-      "CME vadeli işlemlerinde bitcoin düşüşüne oynayan pozisyonların artması"
+      "ÜFE verisi beklentinin üzerinde gelirse faiz artışı korkusu artabilir",
+      "Spot Bitcoin ETF çıkışları sürerse satış baskısı devam edebilir"
     ]
   },
   "followUps": [
-    "Spot Bitcoin ETF'lerine günlük net giriş oldu mu",
-    "ABD ÜFE verisi bir önceki aya göre yükseldi mi",
-    "Bitcoin 45.000 doların üzerine geri çıktı mı",
+    "ABD ÜFE verisi beklentiyi aştı mı",
+    "Bitcoin 44.000 doların üzerinde kapattı mı",
+    "Spot Bitcoin ETF'lerine net giriş oldu mu",
     "Fear & Greed endeksi 5'in üzerine çıktı mı"
   ],
   "sources": [
     {
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
-      "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week's Gain",
-      "publisher": "Bitcoin Magazine"
-    },
-    {
-      "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-      "publisher": "The Block"
+      "url": "https://cryptoticker.io/en/crypto-market-december-15-2026/",
+      "title": "Crypto market December 15, 2026: Bitcoin slips below $45,000",
+      "publisher": "Cryptoticker"
     }
   ],
   "assets": {
