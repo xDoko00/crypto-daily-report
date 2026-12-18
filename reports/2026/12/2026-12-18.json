@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-18",
+  "language": "tr",
+  "title": "18 Aralık 2026, Cuma",
+  "publishedAt": "2026-12-18T07:48:43+03:00",
+  "updatedAt": "2026-12-18T07:48:43+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-18T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 44629,
+        "change24h": -0.8572922017416453
+      },
+      "ETH": {
+        "priceUsd": 1425.75,
+        "change24h": 2.0457839423363513
+      },
+      "SOL": {
+        "priceUsd": 55.51,
+        "change24h": -0.0671520757531658
+      },
+      "BNB": {
+        "priceUsd": 432.77,
+        "change24h": -0.25761317272368234
+      },
+      "XRP": {
+        "priceUsd": 0.763014,
+        "change24h": 2.5333512688756588
+      }
+    },
+    "btcDominance": 53.05341101168336,
+    "ethDominance": 10.29560012325272,
+    "totalMarketCapUsd": 1691813935696.331,
+    "volume24hUsd": 73336638731.32253,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 8,
+      "label": "Aşırı Korku",
+      "previousValue": 6,
+      "weekAgoValue": 5
+    }
+  },
+  "brief": {
+    "mood": "Riskli",
+    "why": "Belirgin tek sebep yok. Fed'in 9 Aralık'taki faiz artışı ve yüksek enflasyon kaygısı baskıyı sürdürüyor. Geçen haftaki dipten toparlanma ise bugün duraklamış görünüyor.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "Fed faiz sonrası söylemler"
+      },
+      {
+        "timeTr": null,
+        "title": "Spot Bitcoin ETF günlük akışları"
+      }
+    ],
+    "mainRisk": "Faiz artışı beklentisi ve ETF çıkışlarının yeniden hızlanması piyasadaki satış baskısını artırabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Spot Bitcoin ETF'lerine net giriş oldu mu",
+        "outcome": "Dünkü günlük akış rakamı doğrulanamadı. Haftalık görünüm toparlanmıştı, aralık ayı toplamı ise hâlâ net çıkışta."
+      },
+      {
+        "item": "Bitcoin 45.000 doların üzerinde kapattı mı",
+        "outcome": "Gün içinde 45.000 doların üzerine çıktı, ancak bugün yeniden bu seviyenin altında işlem görüyor."
+      },
+      {
+        "item": "Fear & Greed endeksi 8'in üzerinde kaldı mı",
+        "outcome": "Iska. Endeks bugün 8 ile dünkü 6'nın üzerinde ama 8'in üzerine çıkmadı, Aşırı Korku bölgesinde kalıyor."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Bitcoin ETF'leri altı haftalık çıkış serisini kırdı",
+        "summary": "ABD spot Bitcoin ETF'leri haftalık bazda 570,9 milyon dolar net giriş gördü. Aralık ayında fonlardan hâlâ yaklaşık 804,5 milyon dolar net çıkış var ve toplam fon varlıkları eylül 2024'ten bu yana en düşük seviyede.",
+        "source": {
+          "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Fed faiz artışı piyasayı hâlâ etkiliyor",
+        "summary": "Fed 9 Aralık'ta faizi çeyrek puan artırdı ve karardan sonraki iki gün Bitcoin fonlarında çıkış görüldü. Ether ETF'leri ise üst üste 11. haftada net çıkış kaydetti.",
+        "source": {
+          "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Bitcoin bir günde yüzde 3,8 toparlandı",
+        "summary": "Bitcoin dün sabah 43.956 dolardan bu sabah 45.635 dolara çıktı. Bir ay öncesine göre hâlâ yaklaşık yüzde 29 aşağıda.",
+        "source": {
+          "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/",
+          "title": "Price of Bitcoin",
+          "publisher": "Fortune"
+        }
+      }
+    ],
+    "today": [],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Fed'in yeni faiz artışı sinyalleri",
+      "ETF çıkışlarının yeniden hızlanması"
+    ]
+  },
+  "followUps": [
+    "Spot Bitcoin ETF'lerine günlük net giriş oldu mu",
+    "Bitcoin 45.000 doların üzerinde kapandı mı",
+    "Fear & Greed endeksi 8'in üzerine çıktı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "publisher": "The Block"
+    },
+    {
+      "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/",
+      "title": "Price of Bitcoin",
+      "publisher": "Fortune"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
