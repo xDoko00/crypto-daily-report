@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-19",
+  "language": "tr",
+  "title": "19 Aralık 2026, Cumartesi",
+  "publishedAt": "2026-12-19T07:48:27+03:00",
+  "updatedAt": "2026-12-19T07:48:27+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-19T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 46912,
+        "change24h": 5.243559284950214
+      },
+      "ETH": {
+        "priceUsd": 1555.54,
+        "change24h": 9.193332837554397
+      },
+      "SOL": {
+        "priceUsd": 59.68,
+        "change24h": 7.620722718618382
+      },
+      "BNB": {
+        "priceUsd": 451.92,
+        "change24h": 4.5122791204535595
+      },
+      "XRP": {
+        "priceUsd": 0.79233,
+        "change24h": 3.9530388471862103
+      }
+    },
+    "btcDominance": 53.39959606743865,
+    "ethDominance": 10.76018969019297,
+    "totalMarketCapUsd": 1768244479649.788,
+    "volume24hUsd": 71779077720.02472,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 12,
+      "label": "Aşırı Korku",
+      "previousValue": 10,
+      "weekAgoValue": 7
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Yükselişin ana sebebi short pozisyonların kapanmaya zorlandığı sıkışma. Teknoloji hisselerindeki toparlanma ve zayıflayan dolar da destek verdi, yeni alıcı girişi net değil.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "Spot Bitcoin ETF akış verisi"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD DeFi düzenleme gelişmeleri"
+      }
+    ],
+    "mainRisk": "ETF'lerden çıkış sürüyorsa yükseliş kısa süreli bir tepki hareketi olarak kalabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Spot Bitcoin ETF'lerine günlük net giriş oldu mu",
+        "outcome": "Günlük akış verisi netleşmedi, bu madde doğrulanamadı"
+      },
+      {
+        "item": "Bitcoin 45.000 doların üzerinde kapandı mı",
+        "outcome": "Evet, Bitcoin şu an 46.900 dolar civarında ve 45.000 dolarlık eşiğin üzerinde"
+      },
+      {
+        "item": "Fear & Greed endeksi 8'in üzerine çıktı mı",
+        "outcome": "Evet, endeks 12'ye yükseldi ama hâlâ Aşırı Korku bölgesinde"
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Bitcoin ve Ethereum sert yükseldi",
+        "summary": "Bitcoin yüzde 4,5 civarında, Ethereum yaklaşık yüzde 10 yükseldi. Hareket, ABD'de DeFi'ye ilişkin SEC gelişmesiyle ilişkilendiriliyor.",
+        "source": {
+          "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-17-bitcoin-surges-45-ethereum-jumps-nearly-10-major-sec-defi",
+          "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+          "publisher": "Nasdaq"
+        }
+      }
+    ],
+    "today": [],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Spot Bitcoin ETF'lerinden çıkış serisi sürebilir",
+      "Yükseliş yeni alımdan çok short kapanışlarına dayanıyor"
+    ]
+  },
+  "followUps": [
+    "Spot Bitcoin ETF'lerine net giriş oldu mu",
+    "Bitcoin 45.000 doların üzerinde kaldı mı",
+    "Fear & Greed endeksi 12'nin üzerinde kaldı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-17-bitcoin-surges-45-ethereum-jumps-nearly-10-major-sec-defi",
+      "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+      "publisher": "Nasdaq"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
