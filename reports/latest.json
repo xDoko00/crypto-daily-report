@@ -1,90 +1,90 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-19",
+  "id": "2026-12-20",
   "language": "tr",
-  "title": "19 Aralık 2026, Cumartesi",
-  "publishedAt": "2026-12-19T07:48:27+03:00",
-  "updatedAt": "2026-12-19T07:48:27+03:00",
+  "title": "20 Aralık 2026, Pazar",
+  "publishedAt": "2026-12-20T07:48:53+03:00",
+  "updatedAt": "2026-12-20T07:48:53+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-19T07:48:00+03:00",
+    "asOf": "2026-12-20T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 46912,
-        "change24h": 5.243559284950214
+        "priceUsd": 46387,
+        "change24h": -1.1422403717934289
       },
       "ETH": {
-        "priceUsd": 1555.54,
-        "change24h": 9.193332837554397
+        "priceUsd": 1546.77,
+        "change24h": -0.5959305053652793
       },
       "SOL": {
-        "priceUsd": 59.68,
-        "change24h": 7.620722718618382
+        "priceUsd": 59.33,
+        "change24h": -0.5724905276605569
       },
       "BNB": {
-        "priceUsd": 451.92,
-        "change24h": 4.5122791204535595
+        "priceUsd": 450.01,
+        "change24h": -0.4847160754144657
       },
       "XRP": {
-        "priceUsd": 0.79233,
-        "change24h": 3.9530388471862103
+        "priceUsd": 0.781602,
+        "change24h": -1.3237330583645026
       }
     },
-    "btcDominance": 53.39959606743865,
-    "ethDominance": 10.76018969019297,
-    "totalMarketCapUsd": 1768244479649.788,
-    "volume24hUsd": 71779077720.02472,
+    "btcDominance": 53.20639431805802,
+    "ethDominance": 10.772043106104247,
+    "totalMarketCapUsd": 1754173209104.5923,
+    "volume24hUsd": 40612914913.136116,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 12,
+      "value": 13,
       "label": "Aşırı Korku",
-      "previousValue": 10,
+      "previousValue": 12,
       "weekAgoValue": 7
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Yükselişin ana sebebi short pozisyonların kapanmaya zorlandığı sıkışma. Teknoloji hisselerindeki toparlanma ve zayıflayan dolar da destek verdi, yeni alıcı girişi net değil.",
+    "why": "Belirgin tek sebep yok. Bitcoin, bir önceki günkü sert toparlanmanın ardından hafif geri çekildi. Korku endeksi aşırı korku bölgesinde kalmaya devam ediyor.",
     "criticalEvents": [
       {
         "timeTr": null,
-        "title": "Spot Bitcoin ETF akış verisi"
+        "title": "Spot ETF günlük akış verisi"
       },
       {
         "timeTr": null,
-        "title": "ABD DeFi düzenleme gelişmeleri"
+        "title": "Bitcoin 46.300 dolar bölgesi"
       }
     ],
-    "mainRisk": "ETF'lerden çıkış sürüyorsa yükseliş kısa süreli bir tepki hareketi olarak kalabilir."
+    "mainRisk": "Tek günlük ETF girişi kalıcı toparlanma anlamına gelmiyor, aşırı korku sürerken satış baskısı geri dönebilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Spot Bitcoin ETF'lerine günlük net giriş oldu mu",
-        "outcome": "Günlük akış verisi netleşmedi, bu madde doğrulanamadı"
+        "item": "Spot Bitcoin ETF'lerine net giriş oldu mu",
+        "outcome": "18 Aralık'ta yaklaşık 12,55 milyon dolar net giriş geldi ve altı günlük çıkış serisi bitti. 19 Aralık verisi netleşmedi."
       },
       {
-        "item": "Bitcoin 45.000 doların üzerinde kapandı mı",
-        "outcome": "Evet, Bitcoin şu an 46.900 dolar civarında ve 45.000 dolarlık eşiğin üzerinde"
+        "item": "Bitcoin 45.000 doların üzerinde kaldı mı",
+        "outcome": "Evet, Bitcoin 46.387 dolarla 45.000 doların üzerinde kaldı. Isabet."
       },
       {
-        "item": "Fear & Greed endeksi 8'in üzerine çıktı mı",
-        "outcome": "Evet, endeks 12'ye yükseldi ama hâlâ Aşırı Korku bölgesinde"
+        "item": "Fear & Greed endeksi 12'nin üzerinde kaldı mı",
+        "outcome": "Evet, endeks 13'e çıktı ve hâlâ aşırı korku bölgesinde. Isabet."
       }
     ],
     "agenda": [
       {
-        "importance": "kritik",
-        "title": "Bitcoin ve Ethereum sert yükseldi",
-        "summary": "Bitcoin yüzde 4,5 civarında, Ethereum yaklaşık yüzde 10 yükseldi. Hareket, ABD'de DeFi'ye ilişkin SEC gelişmesiyle ilişkilendiriliyor.",
+        "importance": "onemli",
+        "title": "Spot Bitcoin ETF'lerinde çıkış serisi bitti",
+        "summary": "18 Aralık'ta spot Bitcoin ETF'lerine yaklaşık 12,55 milyon dolar net giriş oldu, altı günlük çıkış serisi sona erdi. Haber, tek bir pozitif seansın kalıcı toparlanma anlamına gelmediğini de vurguluyor.",
         "source": {
-          "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-17-bitcoin-surges-45-ethereum-jumps-nearly-10-major-sec-defi",
-          "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-          "publisher": "Nasdaq"
+          "url": "https://blockonomi.com/bitcoin-etfs-end-six-day-outflow-streak-as-btc-targets-50000",
+          "title": "Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000",
+          "publisher": "Blockonomi"
         }
       }
     ],
@@ -94,20 +94,20 @@
       "items": []
     },
     "risks": [
-      "Spot Bitcoin ETF'lerinden çıkış serisi sürebilir",
-      "Yükseliş yeni alımdan çok short kapanışlarına dayanıyor"
+      "Aşırı korku sürerken ETF girişleri süreklilik kazanmayabilir",
+      "Teknik toparlanma sinyalleri henüz doğrulanmış değil"
     ]
   },
   "followUps": [
-    "Spot Bitcoin ETF'lerine net giriş oldu mu",
+    "Spot Bitcoin ETF'lerine ikinci gün üst üste net giriş geldi mi",
     "Bitcoin 45.000 doların üzerinde kaldı mı",
-    "Fear & Greed endeksi 12'nin üzerinde kaldı mı"
+    "Fear & Greed endeksi 13'ün üzerinde kaldı mı"
   ],
   "sources": [
     {
-      "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-17-bitcoin-surges-45-ethereum-jumps-nearly-10-major-sec-defi",
-      "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-      "publisher": "Nasdaq"
+      "url": "https://blockonomi.com/bitcoin-etfs-end-six-day-outflow-streak-as-btc-targets-50000",
+      "title": "Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000",
+      "publisher": "Blockonomi"
     }
   ],
   "assets": {

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-20",
+  "language": "tr",
+  "title": "20 Aralık 2026, Pazar",
+  "publishedAt": "2026-12-20T07:48:53+03:00",
+  "updatedAt": "2026-12-20T07:48:53+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-20T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 46387,
+        "change24h": -1.1422403717934289
+      },
+      "ETH": {
+        "priceUsd": 1546.77,
+        "change24h": -0.5959305053652793
+      },
+      "SOL": {
+        "priceUsd": 59.33,
+        "change24h": -0.5724905276605569
+      },
+      "BNB": {
+        "priceUsd": 450.01,
+        "change24h": -0.4847160754144657
+      },
+      "XRP": {
+        "priceUsd": 0.781602,
+        "change24h": -1.3237330583645026
+      }
+    },
+    "btcDominance": 53.20639431805802,
+    "ethDominance": 10.772043106104247,
+    "totalMarketCapUsd": 1754173209104.5923,
+    "volume24hUsd": 40612914913.136116,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 13,
+      "label": "Aşırı Korku",
+      "previousValue": 12,
+      "weekAgoValue": 7
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Belirgin tek sebep yok. Bitcoin, bir önceki günkü sert toparlanmanın ardından hafif geri çekildi. Korku endeksi aşırı korku bölgesinde kalmaya devam ediyor.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "Spot ETF günlük akış verisi"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin 46.300 dolar bölgesi"
+      }
+    ],
+    "mainRisk": "Tek günlük ETF girişi kalıcı toparlanma anlamına gelmiyor, aşırı korku sürerken satış baskısı geri dönebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Spot Bitcoin ETF'lerine net giriş oldu mu",
+        "outcome": "18 Aralık'ta yaklaşık 12,55 milyon dolar net giriş geldi ve altı günlük çıkış serisi bitti. 19 Aralık verisi netleşmedi."
+      },
+      {
+        "item": "Bitcoin 45.000 doların üzerinde kaldı mı",
+        "outcome": "Evet, Bitcoin 46.387 dolarla 45.000 doların üzerinde kaldı. Isabet."
+      },
+      {
+        "item": "Fear & Greed endeksi 12'nin üzerinde kaldı mı",
+        "outcome": "Evet, endeks 13'e çıktı ve hâlâ aşırı korku bölgesinde. Isabet."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "onemli",
+        "title": "Spot Bitcoin ETF'lerinde çıkış serisi bitti",
+        "summary": "18 Aralık'ta spot Bitcoin ETF'lerine yaklaşık 12,55 milyon dolar net giriş oldu, altı günlük çıkış serisi sona erdi. Haber, tek bir pozitif seansın kalıcı toparlanma anlamına gelmediğini de vurguluyor.",
+        "source": {
+          "url": "https://blockonomi.com/bitcoin-etfs-end-six-day-outflow-streak-as-btc-targets-50000",
+          "title": "Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000",
+          "publisher": "Blockonomi"
+        }
+      }
+    ],
+    "today": [],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Aşırı korku sürerken ETF girişleri süreklilik kazanmayabilir",
+      "Teknik toparlanma sinyalleri henüz doğrulanmış değil"
+    ]
+  },
+  "followUps": [
+    "Spot Bitcoin ETF'lerine ikinci gün üst üste net giriş geldi mi",
+    "Bitcoin 45.000 doların üzerinde kaldı mı",
+    "Fear & Greed endeksi 13'ün üzerinde kaldı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://blockonomi.com/bitcoin-etfs-end-six-day-outflow-streak-as-btc-targets-50000",
+      "title": "Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000",
+      "publisher": "Blockonomi"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
