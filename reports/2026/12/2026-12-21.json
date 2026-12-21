@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-21",
+  "language": "tr",
+  "title": "21 Aralık 2026, Pazartesi",
+  "publishedAt": "2026-12-21T07:48:42+03:00",
+  "updatedAt": "2026-12-21T07:48:42+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-21T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 45625,
+        "change24h": -1.7037726251928798
+      },
+      "ETH": {
+        "priceUsd": 1506.94,
+        "change24h": -2.593253208773392
+      },
+      "SOL": {
+        "priceUsd": 59.12,
+        "change24h": -0.3873345517223232
+      },
+      "BNB": {
+        "priceUsd": 445.42,
+        "change24h": -1.032315727054792
+      },
+      "XRP": {
+        "priceUsd": 0.767726,
+        "change24h": -1.8039463620751501
+      }
+    },
+    "btcDominance": 53.93982184582272,
+    "ethDominance": 10.830475413805283,
+    "totalMarketCapUsd": 1697682280713.2058,
+    "volume24hUsd": 44191638400.18744,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 14,
+      "label": "Aşırı Korku",
+      "previousValue": 13,
+      "weekAgoValue": 6
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Belirgin tek sebep yok. Kuantum bilişim endişeleri, sert tutumlu Fed beklentisi ve zayıf ETF girişleri satış baskısını sürdürüyor. Hafta sonu işlem hacmi de düşük.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "ABD spot ETF akışları"
+      },
+      {
+        "timeTr": null,
+        "title": "Fed duruşuna dair açıklamalar"
+      }
+    ],
+    "mainRisk": "Korku endeksi aşırı korku bölgesinde kalırken düşük hacimli piyasada sert fiyat oynaklığı sürebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Spot Bitcoin ETF'lerine ikinci gün üst üste net giriş geldi mi",
+        "outcome": "Doğrulanamadı: hafta sonu ABD borsaları kapalı olduğu için yeni ETF akış verisi yok."
+      },
+      {
+        "item": "Bitcoin 45.000 doların üzerinde kaldı mı",
+        "outcome": "Evet, Bitcoin 45.625 dolar seviyesinde, eşiğin üzerinde kaldı."
+      },
+      {
+        "item": "Fear & Greed endeksi 13'ün üzerinde kaldı mı",
+        "outcome": "Evet, endeks 14 ile 13'ün hemen üzerinde, aşırı korku bölgesinde."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "onemli",
+        "title": "Kuantum endişesi ve sert Fed tonu baskı yaratıyor",
+        "summary": "ABD Ulusal Güvenlik Ajansı'nın kuantum sonrası şifrelemeye geçiş çağrısı ve sert tutumlu Fed, riskli varlıklarda satışı besledi. Aralıkta ETF akışları net negatif kaldı.",
+        "source": {
+          "url": "https://www.ibtimes.com.au/bitcoin-slides-towards-45000-crypto-selloff-1880534",
+          "title": "Bitcoin Price Today: BTC Sinks Toward $45,000, Down Nearly 50% In A Year As Crypto Fear Index Hits Extreme",
+          "publisher": "International Business Times"
+        }
+      }
+    ],
+    "today": [],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Düşük hacimde ani fiyat hareketleri",
+      "Kuantum güvenliği ve Fed tonu kaynaklı haber akışı"
+    ]
+  },
+  "followUps": [
+    "Bitcoin 45.000 doların üzerinde kalacak mı",
+    "Fear & Greed endeksi 14'ün üzerinde kalacak mı",
+    "Spot Bitcoin ETF'lerinde günlük net akış pozitife dönecek mi"
+  ],
+  "sources": [
+    {
+      "url": "https://www.ibtimes.com.au/bitcoin-slides-towards-45000-crypto-selloff-1880534",
+      "title": "Bitcoin Price Today: BTC Sinks Toward $45,000, Down Nearly 50% In A Year As Crypto Fear Index Hits Extreme",
+      "publisher": "International Business Times"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}

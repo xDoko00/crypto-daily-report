@@ -1,90 +1,90 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-20",
+  "id": "2026-12-21",
   "language": "tr",
-  "title": "20 Aralık 2026, Pazar",
-  "publishedAt": "2026-12-20T07:48:53+03:00",
-  "updatedAt": "2026-12-20T07:48:53+03:00",
+  "title": "21 Aralık 2026, Pazartesi",
+  "publishedAt": "2026-12-21T07:48:42+03:00",
+  "updatedAt": "2026-12-21T07:48:42+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-20T07:48:00+03:00",
+    "asOf": "2026-12-21T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 46387,
-        "change24h": -1.1422403717934289
+        "priceUsd": 45625,
+        "change24h": -1.7037726251928798
       },
       "ETH": {
-        "priceUsd": 1546.77,
-        "change24h": -0.5959305053652793
+        "priceUsd": 1506.94,
+        "change24h": -2.593253208773392
       },
       "SOL": {
-        "priceUsd": 59.33,
-        "change24h": -0.5724905276605569
+        "priceUsd": 59.12,
+        "change24h": -0.3873345517223232
       },
       "BNB": {
-        "priceUsd": 450.01,
-        "change24h": -0.4847160754144657
+        "priceUsd": 445.42,
+        "change24h": -1.032315727054792
       },
       "XRP": {
-        "priceUsd": 0.781602,
-        "change24h": -1.3237330583645026
+        "priceUsd": 0.767726,
+        "change24h": -1.8039463620751501
       }
     },
-    "btcDominance": 53.20639431805802,
-    "ethDominance": 10.772043106104247,
-    "totalMarketCapUsd": 1754173209104.5923,
-    "volume24hUsd": 40612914913.136116,
+    "btcDominance": 53.93982184582272,
+    "ethDominance": 10.830475413805283,
+    "totalMarketCapUsd": 1697682280713.2058,
+    "volume24hUsd": 44191638400.18744,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 13,
+      "value": 14,
       "label": "Aşırı Korku",
-      "previousValue": 12,
-      "weekAgoValue": 7
+      "previousValue": 13,
+      "weekAgoValue": 6
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Belirgin tek sebep yok. Bitcoin, bir önceki günkü sert toparlanmanın ardından hafif geri çekildi. Korku endeksi aşırı korku bölgesinde kalmaya devam ediyor.",
+    "why": "Belirgin tek sebep yok. Kuantum bilişim endişeleri, sert tutumlu Fed beklentisi ve zayıf ETF girişleri satış baskısını sürdürüyor. Hafta sonu işlem hacmi de düşük.",
     "criticalEvents": [
       {
         "timeTr": null,
-        "title": "Spot ETF günlük akış verisi"
+        "title": "ABD spot ETF akışları"
       },
       {
         "timeTr": null,
-        "title": "Bitcoin 46.300 dolar bölgesi"
+        "title": "Fed duruşuna dair açıklamalar"
       }
     ],
-    "mainRisk": "Tek günlük ETF girişi kalıcı toparlanma anlamına gelmiyor, aşırı korku sürerken satış baskısı geri dönebilir."
+    "mainRisk": "Korku endeksi aşırı korku bölgesinde kalırken düşük hacimli piyasada sert fiyat oynaklığı sürebilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Spot Bitcoin ETF'lerine net giriş oldu mu",
-        "outcome": "18 Aralık'ta yaklaşık 12,55 milyon dolar net giriş geldi ve altı günlük çıkış serisi bitti. 19 Aralık verisi netleşmedi."
+        "item": "Spot Bitcoin ETF'lerine ikinci gün üst üste net giriş geldi mi",
+        "outcome": "Doğrulanamadı: hafta sonu ABD borsaları kapalı olduğu için yeni ETF akış verisi yok."
       },
       {
         "item": "Bitcoin 45.000 doların üzerinde kaldı mı",
-        "outcome": "Evet, Bitcoin 46.387 dolarla 45.000 doların üzerinde kaldı. Isabet."
+        "outcome": "Evet, Bitcoin 45.625 dolar seviyesinde, eşiğin üzerinde kaldı."
       },
       {
-        "item": "Fear & Greed endeksi 12'nin üzerinde kaldı mı",
-        "outcome": "Evet, endeks 13'e çıktı ve hâlâ aşırı korku bölgesinde. Isabet."
+        "item": "Fear & Greed endeksi 13'ün üzerinde kaldı mı",
+        "outcome": "Evet, endeks 14 ile 13'ün hemen üzerinde, aşırı korku bölgesinde."
       }
     ],
     "agenda": [
       {
         "importance": "onemli",
-        "title": "Spot Bitcoin ETF'lerinde çıkış serisi bitti",
-        "summary": "18 Aralık'ta spot Bitcoin ETF'lerine yaklaşık 12,55 milyon dolar net giriş oldu, altı günlük çıkış serisi sona erdi. Haber, tek bir pozitif seansın kalıcı toparlanma anlamına gelmediğini de vurguluyor.",
+        "title": "Kuantum endişesi ve sert Fed tonu baskı yaratıyor",
+        "summary": "ABD Ulusal Güvenlik Ajansı'nın kuantum sonrası şifrelemeye geçiş çağrısı ve sert tutumlu Fed, riskli varlıklarda satışı besledi. Aralıkta ETF akışları net negatif kaldı.",
         "source": {
-          "url": "https://blockonomi.com/bitcoin-etfs-end-six-day-outflow-streak-as-btc-targets-50000",
-          "title": "Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000",
-          "publisher": "Blockonomi"
+          "url": "https://www.ibtimes.com.au/bitcoin-slides-towards-45000-crypto-selloff-1880534",
+          "title": "Bitcoin Price Today: BTC Sinks Toward $45,000, Down Nearly 50% In A Year As Crypto Fear Index Hits Extreme",
+          "publisher": "International Business Times"
         }
       }
     ],
@@ -94,20 +94,20 @@
       "items": []
     },
     "risks": [
-      "Aşırı korku sürerken ETF girişleri süreklilik kazanmayabilir",
-      "Teknik toparlanma sinyalleri henüz doğrulanmış değil"
+      "Düşük hacimde ani fiyat hareketleri",
+      "Kuantum güvenliği ve Fed tonu kaynaklı haber akışı"
     ]
   },
   "followUps": [
-    "Spot Bitcoin ETF'lerine ikinci gün üst üste net giriş geldi mi",
-    "Bitcoin 45.000 doların üzerinde kaldı mı",
-    "Fear & Greed endeksi 13'ün üzerinde kaldı mı"
+    "Bitcoin 45.000 doların üzerinde kalacak mı",
+    "Fear & Greed endeksi 14'ün üzerinde kalacak mı",
+    "Spot Bitcoin ETF'lerinde günlük net akış pozitife dönecek mi"
   ],
   "sources": [
     {
-      "url": "https://blockonomi.com/bitcoin-etfs-end-six-day-outflow-streak-as-btc-targets-50000",
-      "title": "Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000",
-      "publisher": "Blockonomi"
+      "url": "https://www.ibtimes.com.au/bitcoin-slides-towards-45000-crypto-selloff-1880534",
+      "title": "Bitcoin Price Today: BTC Sinks Toward $45,000, Down Nearly 50% In A Year As Crypto Fear Index Hits Extreme",
+      "publisher": "International Business Times"
     }
   ],
   "assets": {
