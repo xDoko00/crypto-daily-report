@@ -1,58 +1,35 @@
-# Claude Code için Kurulum Rehberi (Otomatik Onboarding)
+# Günaydın Kripto: Claude Code kurulum ve geliştirme rehberi
 
-Bu dosya, bu repoyu **Claude Code**'da açan yeni bir kullanıcıyı sıfırdan kuruluma yönlendirmen içindir. Kullanıcı büyük ihtimalle teknik değil — sabırlı, adım adım ve Türkçe ilerle. Amacın: kullanıcının her sabah 08:00'de (TSİ) Telegram kanalına/grubuna otomatik kripto raporu göndermesini sağlamak.
+Her sabah 08:00'de (TSİ) Telegram kanalına kripto raporu gönderen bot. Depoyu açan kişi çoğunlukla teknik olmayan yeni bir kullanıcıdır: Türkçe, sabırlı, adım adım ilerle; yapabildiğin her şeyi sen yap, ona yalnız kendi hesabına giriş gerektiren adımları bırak.
 
-## Bu proje nedir?
+## Nasıl çalışır
+Zamanlama GitHub Actions'tadır, bilgisayar kapalıyken de çalışır. `report.py` sırası:
+1. Sabit veriler: CoinGecko + Alternative.me ücretsiz API'leri (fiyat, dominans, Fear & Greed).
+2. Haber ve analiz: headless `claude -p` web aramasıyla şemalı JSON üretir. Anthropic API anahtarı yok; abonelik `CLAUDE_CODE_OAUTH_TOKEN` ile kullanılır.
+3. Kanonik rapor: ikisi `sema.py`'de birleşip doğrulanır, `reports/latest.json` ve `reports/YYYY/MM/` altına yazılır. Web sitesi bunu okur.
+4. Gönderim: `render.py` aynı JSON'dan Telegram HTML'i, kart verisini ve sesli özet metnini üretir; mesaj 4096 karakterde bölünür.
 
-Her sabah GitHub Actions cron ile çalışan bir bot. `report.py` dört adımda çalışır:
-1. **Sabit veriler** — CoinGecko + Alternative.me ücretsiz API'lerinden fiyat/dominans/Fear&Greed (LLM yok, halüsinasyon yok).
-2. **Haber & analiz** — headless `claude -p` web araması yaparak **şemalı JSON** üretir (Anthropic API key YOK; `CLAUDE_CODE_OAUTH_TOKEN` ile abonelikten).
-3. **Kanonik rapor** — İkisi `sema.py`'de birleşip doğrulanır ve `reports/latest.json` + `reports/YYYY/MM/` altına yazılır. Web sitesi bu dosyayı okur.
-4. **Gönderim** — `render.py` aynı JSON'dan Telegram HTML'i, kart verisini ve sesli özet metnini üretir; Telegram'a 4096 karakter bölünerek gider.
+Bozma: sayısal piyasa verisi yalnız API'den gelir, model dokunmaz; her gündem maddesinde kaynak URL'i zorunludur (ikisini de `sema.py` zorlar). Yeni alan sırası: şema → prompt → `render.py` → `test_report.py`'ye test.
 
-**Mimari kural (bozma):** sayısal piyasa verileri yalnız API'den gelir, model onlara dokunmaz; her gündem maddesinde kaynak URL'i zorunludur. İkisini de `sema.py` şeması zorlar. Yeni bir alan eklerken önce şemayı, sonra prompt'u, sonra `render.py`'yi güncelle — ve `test_report.py`'ye testini ekle.
+## Kurulum
+Kısa yol: `python setup.py` sihirbazı 1-6. adımların çoğunu (chat_id bulma, test, `.env`, GitHub) yapar; kullanıcı takılırsa bunu öner.
 
-Bilgisayar kapalıyken de çalışsın diye zamanlama buluttadır (GitHub Actions), yerel değil.
+1. **Bot:** kullanıcı Telegram'da @BotFather → `/newbot` → isim → token'ı sana verir. `getMe` ile doğrula.
+2. **Kanal ve chat_id:** kullanıcı kanalı/grubu açar, botu mesaj gönderme yetkili admin yapar, kanala bir mesaj atar ve bota `/start` yazar. `https://api.telegram.org/bot<TOKEN>/getUpdates` çıktısından kanal id'sini (channel/supergroup) ve admin id'sini (private) sen çıkar, kullanıcıya JSON okutma. İkisine de `sendMessage` ile test at. Liste boşsa mesaj bot admin olmadan önce atılmıştır: yeni mesaj attır.
+3. **Claude token:** kullanıcı kendi terminalinde `claude setup-token` çalıştırır (tarayıcı girişi, sen yapamazsın), `sk-ant-oat...` token'ını sana verir. Bulutta oturum olmadığı için şart.
+4. **`.env`:** `.env.example`'dan dört değer: `CLAUDE_CODE_OAUTH_TOKEN`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `TELEGRAM_ADMIN_CHAT_ID`.
+5. **Yerel test:** `pip install -r requirements.txt`, sonra `python report.py --test`. Rapor kanala değil admin'e gider.
+6. **GitHub:**
+   - `gh` yoksa kur (Windows: `winget install --id GitHub.cli`).
+   - `gh auth login`; uzak ya da ekransız makinede `gh auth login --hostname github.com --git-protocol https --web`, çıkan tek kullanımlık kodu ve `https://github.com/login/device` adresini kullanıcıya ver.
+   - Workflow dosyası push edileceği için `workflow` scope gerekir: `gh auth refresh --hostname github.com --scopes workflow`.
+   - `gh auth setup-git` (yoksa push kimlik sorup takılır).
+   - Commit → `gh repo create <ad> --private --source=. --push`.
+   - Dört secret: `gh secret set <AD> --body "<deger>"`.
+7. **Bulut testi:** `gh workflow run daily-report.yml -f mode=test`, `gh run watch <id> --exit-status`. Yeşilse kurulum tamam: "her sabah 08:00'de hazır".
 
-## Kurulumu şu sırayla yaptır
-
-Kullanıcıya her adımda ne yapacağını net söyle. Mümkün olan her şeyi **sen** yap; sadece kullanıcının hesabına tarayıcı girişi gerektiren adımları ona bırak.
-
-### 1. Telegram botu
-Kullanıcıyı yönlendir: Telegram'da **@BotFather** → `/newbot` → isim ver → **token'ı** sana versin. Token'ı `getMe` ile doğrula.
-
-### 2. Kanal/grup + chat_id'ler (SEN otomatik bul)
-- Kullanıcı raporun gideceği kanalı/grubu oluştursun, botu **admin** yapsın (mesaj gönderme yetkisi), kanala bir mesaj atsın.
-- Kullanıcı botuna Telegram'da **/start** yazsın (bot ona özel mesaj atabilsin diye).
-- Sen `https://api.telegram.org/bot<TOKEN>/getUpdates`'i oku, kanal id'sini (channel/supergroup) ve admin id'sini (private) **otomatik çıkar**. Kullanıcıya JSON okutma.
-- Her ikisine `sendMessage` ile test at, çalıştığını kanıtla.
-- **Not:** getUpdates boşsa, kullanıcı mesajı botu admin yaptıktan SONRA atmamış olabilir — yeni mesaj attır, tekrar oku.
-
-### 3. Claude token
-Kullanıcı kendi terminalinde `claude setup-token` çalıştırsın (tarayıcı girişi — SEN yapamazsın), çıkan `sk-ant-oat...` token'ını sana versin. Bu, bulutta kimlik doğrulama için ŞART (sunucuda yerel oturum yoktur).
-
-### 4. .env yaz
-`.env.example`'ı örnek al, dört değeri (`CLAUDE_CODE_OAUTH_TOKEN`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `TELEGRAM_ADMIN_CHAT_ID`) yaz. `.env` gitignore'ludur, ASLA commit'leme.
-
-### 5. Yerel test
-`pip install -r requirements.txt` sonra `python report.py --test` — rapor kanala DEĞİL admin'e gider. Çalıştığını göster.
-
-### 6. GitHub (SEN kur)
-- `gh` CLI yoksa kur (Windows: `winget install --id GitHub.cli`).
-- `gh auth login` — kullanıcının hesabına giriş. Headless/uzak makinedeyse **device-flow** kullan: `gh auth login --hostname github.com --git-protocol https --web` çalıştır, çıkan **tek kullanımlık kodu** ve `https://github.com/login/device` linkini kullanıcıya ver, o tarayıcıda girsin.
-- Workflow dosyası push edileceği için token'da **`workflow` scope** gerekir. Yoksa `gh auth refresh --hostname github.com --scopes workflow` (yine device kod).
-- `gh` git kimlik yardımcısını kur: `gh auth setup-git` (yoksa git push kimlik sorup takılır).
-- Commit → `gh repo create <ad> --private --source=. --push`.
-- 4 secret'ı ekle: `gh secret set <AD> --body "<deger>"` (koda gömme; Secrets şifrelidir).
-
-### 7. Bulut testi
-`gh workflow run daily-report.yml -f mode=test` ile Actions'ı test modunda tetikle, `gh run watch <id> --exit-status` ile bitişini izle. Yeşilse: token bulutta çalışıyor + Telegram gönderimi tamam demektir. Kullanıcıya "her sabah 08:00'de hazır" de.
-
-## Kritik kurallar
-- **Gizli anahtarları asla koda/commite yazma.** Sadece `.env` (gitignore) ve GitHub Secrets.
-- Herkese açık yapma gibi geri dönüşü zor işlemleri kullanıcı onayı olmadan yapma.
-- Windows'ta `subprocess` claude'u `claude.cmd` ile çağırmalı (uzantısız bash wrapper çalışmaz) — `report.py` bunu zaten halleder.
-- Token'lar bir kez sohbete girdiyse, kurulum sonunda yenilemeyi öner (BotFather `/revoke`, `claude setup-token`).
-
-## Kısa yol
-Adım 1-6'nın çoğunu tek komutta toplayan bir sihirbaz var: **`python setup.py`**. Kullanıcı takılırsa ona bunu çalıştırmasını söyle; chat_id keşfi, test, `.env` ve GitHub otomasyonunu kendisi yapar.
+## Kurallar
+- Gizli anahtar koda ya da commit'e girmez; yalnız `.env` (gitignore'da) ve GitHub Secrets.
+- Depoyu herkese açmak gibi geri dönüşü zor işler kullanıcı onayı ister.
+- Token'lar sohbete girdiyse kurulum sonunda yenilemeyi öner (BotFather `/revoke`, `claude setup-token`).
+- Windows'ta `subprocess` claude'u `claude.cmd` ile çağırmalı; `report.py` bunu zaten yapar.
