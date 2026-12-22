@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-22",
+  "language": "tr",
+  "title": "22 Aralık 2026, Salı",
+  "publishedAt": "2026-12-22T07:49:22+03:00",
+  "updatedAt": "2026-12-22T07:49:22+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-22T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 45651,
+        "change24h": -0.00252960575824823
+      },
+      "ETH": {
+        "priceUsd": 1494.98,
+        "change24h": -0.8486702255726772
+      },
+      "SOL": {
+        "priceUsd": 57.97,
+        "change24h": -2.034923390542973
+      },
+      "BNB": {
+        "priceUsd": 444.74,
+        "change24h": -0.19573423145176133
+      },
+      "XRP": {
+        "priceUsd": 0.755747,
+        "change24h": -1.609411347911929
+      }
+    },
+    "btcDominance": 53.32633971724686,
+    "ethDominance": 10.614212518329243,
+    "totalMarketCapUsd": 1720162090131.8596,
+    "volume24hUsd": 55828781558.77214,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 12,
+      "label": "Aşırı Korku",
+      "previousValue": 14,
+      "weekAgoValue": 5
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Bitcoin 24 saatlik bazda yatay. Pazartesi günü İran'ın ABD deniz ablukasını kırma açıklaması ve ocakta yeni Fed faiz artışı beklentisi fiyatları baskıladı, sonrasında kayıp büyük ölçüde geri alındı.",
+    "criticalEvents": [
+      {
+        "timeTr": "16:15",
+        "title": "ABD haftalık ADP istihdam verisi"
+      },
+      {
+        "timeTr": "18:00",
+        "title": "ABD tüketici güven endeksi"
+      }
+    ],
+    "mainRisk": "İran kaynaklı gerilimin petrolü yükseltip faiz artışı beklentisini güçlendirmesi, riskli varlıklarda yeni satış getirebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin 45.000 doların üzerinde kalacak mı",
+        "outcome": "İsabet: gün içi sarsıntıya rağmen Bitcoin bu sabah 45.000 doların üzerinde."
+      },
+      {
+        "item": "Fear & Greed endeksi 14'ün üzerinde kalacak mı",
+        "outcome": "Iska: endeks 14'ten 12'ye geriledi, aşırı korku sürüyor."
+      },
+      {
+        "item": "Spot Bitcoin ETF'lerinde günlük net akış pozitife dönecek mi",
+        "outcome": "21 Aralık sonucu henüz belli değil. Son teyitli gün olan 18 Aralık'ta 12,6 milyon dolarlık net giriş vardı."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "İran gerilimi ve faiz beklentisi piyasayı sarstı",
+        "summary": "İran'ın ABD deniz ablukasını kırmak için operasyon başlatacağını açıklaması petrolü yükseltti, Bitcoin gün içinde yaklaşık %3 geriledi. Piyasalar ocakta yeni bir Fed faiz artışına yüksek olasılık veriyor.",
+        "source": {
+          "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+          "title": "Bitcoin Falls as Iran Tensions, Fed Rate Hike Concerns Grow",
+          "publisher": "Cointelegraph"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Strategy 1.500 Bitcoin daha aldı",
+        "summary": "Şirket 14-20 Aralık haftasında 68,3 milyon dolarlık alım yaptı ve toplam varlığı 855.000 Bitcoin'e ulaştı. Zayıf piyasada kurumsal alımın sürdüğünü gösteriyor.",
+        "source": {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm",
+          "title": "Strategy Inc Form 8-K, 21 Aralık 2026",
+          "publisher": "SEC"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin ETF'lerinden haftalık 902 milyon dolar çıkış",
+        "summary": "ABD spot Bitcoin ETF'leri 14-18 Aralık haftasında yaklaşık 902 milyon dolar net çıkış gördü. En büyük çıkış BlackRock'ın IBIT fonunda oldu, bu da kurumsal talebin zayıf kaldığına işaret ediyor.",
+        "source": {
+          "url": "https://en.cryptonomist.ch/2026/12/21/spot-bitcoin-etf-flows/",
+          "title": "Spot Bitcoin ETF Flows Show $902M Weekly Outflows",
+          "publisher": "The Cryptonomist"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "16:15",
+        "title": "ABD haftalık ADP istihdam verisi"
+      },
+      {
+        "timeTr": "18:00",
+        "title": "ABD Conference Board tüketici güven endeksi"
+      },
+      {
+        "timeTr": "18:00",
+        "title": "ABD Richmond Fed imalat endeksi"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "İran ile ABD arasındaki gerilimin tırmanması ve petrolde yeni yükseliş",
+      "Spot Bitcoin ETF'lerinden çıkışların yeniden hızlanması",
+      "Tatil haftasında zayıf işlem hacmiyle sert fiyat hareketleri"
+    ]
+  },
+  "followUps": [
+    "Bitcoin 45.000 doların üzerinde kalacak mı",
+    "Fear & Greed endeksi 12'nin üzerine çıkacak mı",
+    "ABD tüketici güven endeksi önceki 103,3 değerinin altında mı kalacak",
+    "Spot Bitcoin ETF'lerinde günlük net akış pozitif olacak mı"
+  ],
+  "sources": [
+    {
+      "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+      "title": "Bitcoin Falls as Iran Tensions, Fed Rate Hike Concerns Grow",
+      "publisher": "Cointelegraph"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm",
+      "title": "Strategy Inc Form 8-K, 21 Aralık 2026",
+      "publisher": "SEC"
+    },
+    {
+      "url": "https://en.cryptonomist.ch/2026/12/21/spot-bitcoin-etf-flows/",
+      "title": "Spot Bitcoin ETF Flows Show $902M Weekly Outflows",
+      "publisher": "The Cryptonomist"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
