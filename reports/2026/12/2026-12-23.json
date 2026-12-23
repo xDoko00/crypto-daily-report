@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-23",
+  "language": "tr",
+  "title": "23 Aralık 2026, Çarşamba",
+  "publishedAt": "2026-12-23T07:50:38+03:00",
+  "updatedAt": "2026-12-23T07:50:38+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-23T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 47297,
+        "change24h": 3.562281724372103
+      },
+      "ETH": {
+        "priceUsd": 1526.18,
+        "change24h": 2.078375835079253
+      },
+      "SOL": {
+        "priceUsd": 58.73,
+        "change24h": 1.2610155993341587
+      },
+      "BNB": {
+        "priceUsd": 451.83,
+        "change24h": 1.6199458784992644
+      },
+      "XRP": {
+        "priceUsd": 0.767105,
+        "change24h": 1.5062326616036439
+      }
+    },
+    "btcDominance": 53.901121468058975,
+    "ethDominance": 10.570083518829854,
+    "totalMarketCapUsd": 1759041181126.4106,
+    "volume24hUsd": 79704709372.54349,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 10,
+      "label": "Aşırı Korku",
+      "previousValue": 12,
+      "weekAgoValue": 6
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Belirgin tek sebep yok: yükselişi büyük ölçüde düşüş bekleyenlerin pozisyonlarını zorunlu kapatması büyüttü. Anthropic'in kuantum sonrası şifreleme notları da ilgiyi artırdı.",
+    "criticalEvents": [
+      {
+        "timeTr": "16:30",
+        "title": "ABD çekirdek PCE enflasyonu"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD 3. çeyrek büyüme verisi"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları"
+      }
+    ],
+    "mainRisk": "PCE enflasyonu beklentiden yüksek gelirse, zorunlu alımlarla büyüyen yükseliş hızla geri verilebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin 45.000 doların üzerinde kalacak mı",
+        "outcome": "İsabet: gün içinde bu seviyeyi çok hafif aşağı test etse de toparlandı ve 47.000 doların üzerine çıktı."
+      },
+      {
+        "item": "Fear & Greed endeksi 12'nin üzerine çıkacak mı",
+        "outcome": "Iska: endeks yükselmedi, 12'den 10'a geriledi ve aşırı korku bölgesinde kaldı."
+      },
+      {
+        "item": "ABD tüketici güven endeksi önceki 103,3 değerinin altında mı kalacak",
+        "outcome": "İsabet: endeks 92,2 geldi. Kasım değeri de 102,4 olarak güncellenmişti."
+      },
+      {
+        "item": "Spot Bitcoin ETF'lerinde günlük net akış pozitif olacak mı",
+        "outcome": "21 Aralık'ta yaklaşık 217 milyon dolar net çıkış oldu. 22 Aralık toplamı henüz netleşmediği için sonuç açık."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Bitcoin'de sert tepki yükselişi",
+        "summary": "Bitcoin salı günü 45.000 dolar civarından 47.000 doların üzerine hızla çıktı. Düşüşe oynayanların zorunlu alımları hareketi büyüttü; tek bir tetikleyici doğrulanmadı.",
+        "source": {
+          "url": "https://cryptonews.net/news/bitcoin/33936872/",
+          "title": "Bitcoin (BTC) Short Squeeze Rips Price Back Above $47,000",
+          "publisher": "Cryptonews.net"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Yapay zekadan kripto şifreleme notları",
+        "summary": "Anthropic, Claude'un yazdığı 200'den fazla araştırma notunu yayımladı; Bitcoin ve Zcash'in kuantum bilgisayarlara karşı korunması da ele alındı. Haber sonrası Zcash sert yükseldi.",
+        "source": {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+          "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "ABD'de tüketici güveni sert düştü",
+        "summary": "Conference Board endeksi aralıkta 10,2 puan gerileyerek 92,2 oldu. Ekonomiye dair zayıflayan güven, riskli varlıklar için de izlenen bir işaret.",
+        "source": {
+          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+          "title": "US Consumer Confidence Retreated in December",
+          "publisher": "The Conference Board / PR Newswire"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "16:30",
+        "title": "ABD kasım PCE enflasyonu, kişisel gelir ve harcama"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD 3. çeyrek büyüme verisi"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları"
+      },
+      {
+        "timeTr": "16:30",
+        "title": "ABD dayanıklı mal siparişleri"
+      },
+      {
+        "timeTr": "18:00",
+        "title": "ABD yeni konut satışları"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Yükselişin kalıcı alımdan çok zorunlu pozisyon kapatmaya dayanması",
+      "ABD enflasyon verisiyle sert dalgalanma",
+      "Tatil haftasında azalan işlemlerin fiyat hareketlerini büyütmesi"
+    ]
+  },
+  "followUps": [
+    "Bitcoin 47.000 doların üzerinde tutunabildi mi",
+    "ABD çekirdek PCE verisi beklentiyi aştı mı",
+    "Fear & Greed endeksi 10'un üzerine çıktı mı",
+    "Spot Bitcoin ETF'lerinde son açıklanan günlük net akış pozitif mi"
+  ],
+  "sources": [
+    {
+      "url": "https://cryptonews.net/news/bitcoin/33936872/",
+      "title": "Bitcoin (BTC) Short Squeeze Rips Price Back Above $47,000",
+      "publisher": "Cryptonews.net"
+    },
+    {
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+      "publisher": "The Block"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+      "title": "US Consumer Confidence Retreated in December",
+      "publisher": "The Conference Board / PR Newswire"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
