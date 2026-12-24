@@ -1,141 +1,135 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-23",
+  "id": "2026-12-24",
   "language": "tr",
-  "title": "23 Aralık 2026, Çarşamba",
-  "publishedAt": "2026-12-23T07:50:38+03:00",
-  "updatedAt": "2026-12-23T07:50:38+03:00",
+  "title": "24 Aralık 2026, Perşembe",
+  "publishedAt": "2026-12-24T07:49:36+03:00",
+  "updatedAt": "2026-12-24T07:49:36+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-23T07:48:00+03:00",
+    "asOf": "2026-12-24T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 47297,
-        "change24h": 3.562281724372103
+        "priceUsd": 47142,
+        "change24h": -0.3763694208861199
       },
       "ETH": {
-        "priceUsd": 1526.18,
-        "change24h": 2.078375835079253
+        "priceUsd": 1530.46,
+        "change24h": 0.25902908232270333
       },
       "SOL": {
-        "priceUsd": 58.73,
-        "change24h": 1.2610155993341587
+        "priceUsd": 59.06,
+        "change24h": 0.5274911462266121
       },
       "BNB": {
-        "priceUsd": 451.83,
-        "change24h": 1.6199458784992644
+        "priceUsd": 453.22,
+        "change24h": 0.26614142944001823
       },
       "XRP": {
-        "priceUsd": 0.767105,
-        "change24h": 1.5062326616036439
+        "priceUsd": 0.77946,
+        "change24h": 1.5204286148344308
       }
     },
-    "btcDominance": 53.901121468058975,
-    "ethDominance": 10.570083518829854,
-    "totalMarketCapUsd": 1759041181126.4106,
-    "volume24hUsd": 79704709372.54349,
+    "btcDominance": 53.7561825496436,
+    "ethDominance": 10.608987097207864,
+    "totalMarketCapUsd": 1762505951972.2998,
+    "volume24hUsd": 54617031892.23614,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 10,
+      "value": 13,
       "label": "Aşırı Korku",
-      "previousValue": 12,
-      "weekAgoValue": 6
+      "previousValue": 10,
+      "weekAgoValue": 8
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Belirgin tek sebep yok: yükselişi büyük ölçüde düşüş bekleyenlerin pozisyonlarını zorunlu kapatması büyüttü. Anthropic'in kuantum sonrası şifreleme notları da ilgiyi artırdı.",
+    "why": "Anthropic'in kuantum araştırmasıyla gelen salı günkü sert yükseliş hız kesti. Beklentiyi aşan ABD çekirdek enflasyonu faiz artışı endişesini canlı tutunca Bitcoin yatay seyretti, büyük altcoinlerde de hareket sınırlı kaldı.",
     "criticalEvents": [
       {
-        "timeTr": "16:30",
-        "title": "ABD çekirdek PCE enflasyonu"
+        "timeTr": "21:00",
+        "title": "ABD borsaları Noel arifesinde erken kapanıyor"
       },
       {
-        "timeTr": "16:30",
-        "title": "ABD 3. çeyrek büyüme verisi"
-      },
-      {
-        "timeTr": "16:30",
-        "title": "ABD haftalık işsizlik başvuruları"
+        "timeTr": null,
+        "title": "Dev Bitcoin opsiyon vadesi öncesi son gün"
       }
     ],
-    "mainRisk": "PCE enflasyonu beklentiden yüksek gelirse, zorunlu alımlarla büyüyen yükseliş hızla geri verilebilir."
+    "mainRisk": "Tatilde zayıflayan işlem hacmi, büyük opsiyon vadesi öncesinde sert fiyat hareketlerine yol açabilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Bitcoin 45.000 doların üzerinde kalacak mı",
-        "outcome": "İsabet: gün içinde bu seviyeyi çok hafif aşağı test etse de toparlandı ve 47.000 doların üzerine çıktı."
+        "item": "Bitcoin 47.000 doların üzerinde tutunabildi mi",
+        "outcome": "Kıl payı: gün içinde eşiğin altına sarktı, bu sabah ise yeniden hemen üzerinde."
       },
       {
-        "item": "Fear & Greed endeksi 12'nin üzerine çıkacak mı",
-        "outcome": "Iska: endeks yükselmedi, 12'den 10'a geriledi ve aşırı korku bölgesinde kaldı."
+        "item": "ABD çekirdek PCE verisi beklentiyi aştı mı",
+        "outcome": "Evet: yıllık çekirdek PCE %3,4 geldi, beklenti %3,3 idi."
       },
       {
-        "item": "ABD tüketici güven endeksi önceki 103,3 değerinin altında mı kalacak",
-        "outcome": "İsabet: endeks 92,2 geldi. Kasım değeri de 102,4 olarak güncellenmişti."
+        "item": "Fear & Greed endeksi 10'un üzerine çıktı mı",
+        "outcome": "Evet: endeks 10'dan 13'e yükseldi, ancak hâlâ aşırı korku bölgesinde."
       },
       {
-        "item": "Spot Bitcoin ETF'lerinde günlük net akış pozitif olacak mı",
-        "outcome": "21 Aralık'ta yaklaşık 217 milyon dolar net çıkış oldu. 22 Aralık toplamı henüz netleşmediği için sonuç açık."
+        "item": "Spot Bitcoin ETF'lerinde son açıklanan günlük net akış pozitif mi",
+        "outcome": "Hayır: doğrulanabilen son veri olan 22 Aralık'ta 77,4 milyon dolar net çıkış var."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Bitcoin'de sert tepki yükselişi",
-        "summary": "Bitcoin salı günü 45.000 dolar civarından 47.000 doların üzerine hızla çıktı. Düşüşe oynayanların zorunlu alımları hareketi büyüttü; tek bir tetikleyici doğrulanmadı.",
+        "title": "ABD çekirdek enflasyonu üç yılın zirvesinde",
+        "summary": "Fed'in yakından izlediği çekirdek PCE kasımda yıllık %3,4 ile beklentiyi aştı. Bu tablo, ocak ayında faiz artışı ihtimalini güçlendirerek riskli varlıklar üzerinde baskı yaratabilir.",
         "source": {
-          "url": "https://cryptonews.net/news/bitcoin/33936872/",
-          "title": "Bitcoin (BTC) Short Squeeze Rips Price Back Above $47,000",
-          "publisher": "Cryptonews.net"
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "publisher": "CNBC"
         }
       },
       {
         "importance": "onemli",
-        "title": "Yapay zekadan kripto şifreleme notları",
-        "summary": "Anthropic, Claude'un yazdığı 200'den fazla araştırma notunu yayımladı; Bitcoin ve Zcash'in kuantum bilgisayarlara karşı korunması da ele alındı. Haber sonrası Zcash sert yükseldi.",
+        "title": "Noel günü dev opsiyon vadesi",
+        "summary": "Deribit'te 9 milyar doları aşan Bitcoin opsiyonunun vadesi yarın TSİ 11:00'de doluyor. Vade öncesi ve sonrasında oynaklık artabilir.",
         "source": {
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-          "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-          "publisher": "The Block"
+          "url": "https://finance.yahoo.com/markets/options/articles/bitcoin-bulls-face-9-billion-211000966.html",
+          "title": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+          "publisher": "TheStreet / Yahoo Finance"
         }
       },
       {
         "importance": "onemli",
-        "title": "ABD'de tüketici güveni sert düştü",
-        "summary": "Conference Board endeksi aralıkta 10,2 puan gerileyerek 92,2 oldu. Ekonomiye dair zayıflayan güven, riskli varlıklar için de izlenen bir işaret.",
+        "title": "Claude, Bitcoin'in kuantum planını inceledi",
+        "summary": "Anthropic'in yayımladığı inceleme, önerilen kuantuma dayanıklı yedek yöntemin matematiksel olarak sağlam olduğunu, ancak uygulama ve hız riskleri taşıdığını belirtiyor. Konu, Bitcoin'in uzun vadeli güvenliği açısından önemli.",
         "source": {
-          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-          "title": "US Consumer Confidence Retreated in December",
-          "publisher": "The Conference Board / PR Newswire"
+          "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+          "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+          "publisher": "CoinDesk"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "CFTC'den kripto vadeli işlem kuralları hazırlığı",
+        "summary": "CFTC Başkanı Michael Selig, personele süresiz vadeli kripto sözleşmeleri ve tokenize teminat için kural hazırlama talimatı verdi. Amaç, bu işlemleri ABD piyasasına çekmek.",
+        "source": {
+          "url": "https://www.tokenpost.com/news/regulation/80889",
+          "title": "CFTC Chair Directs Staff to Develop Crypto Perpetual Contract Rules",
+          "publisher": "TokenPost"
         }
       }
     ],
     "today": [
       {
-        "timeTr": "16:30",
-        "title": "ABD kasım PCE enflasyonu, kişisel gelir ve harcama"
+        "timeTr": "21:00",
+        "title": "ABD borsalarında Noel arifesi erken kapanışı"
       },
       {
-        "timeTr": "16:30",
-        "title": "ABD 3. çeyrek büyüme verisi"
-      },
-      {
-        "timeTr": "16:30",
-        "title": "ABD haftalık işsizlik başvuruları"
-      },
-      {
-        "timeTr": "16:30",
-        "title": "ABD dayanıklı mal siparişleri"
-      },
-      {
-        "timeTr": "18:00",
-        "title": "ABD yeni konut satışları"
+        "timeTr": null,
+        "title": "MON ve SOSO token kilit açılışları"
       }
     ],
     "turkey": {
@@ -143,32 +137,36 @@
       "items": []
     },
     "risks": [
-      "Yükselişin kalıcı alımdan çok zorunlu pozisyon kapatmaya dayanması",
-      "ABD enflasyon verisiyle sert dalgalanma",
-      "Tatil haftasında azalan işlemlerin fiyat hareketlerini büyütmesi"
+      "Tatil döneminde sığ piyasada sert iğneler görülebilir.",
+      "Yarınki opsiyon vadesi oynaklığı artırabilir.",
+      "Faiz artışı beklentisi ve ETF çıkışları baskıyı sürdürebilir."
     ]
   },
   "followUps": [
-    "Bitcoin 47.000 doların üzerinde tutunabildi mi",
-    "ABD çekirdek PCE verisi beklentiyi aştı mı",
-    "Fear & Greed endeksi 10'un üzerine çıktı mı",
-    "Spot Bitcoin ETF'lerinde son açıklanan günlük net akış pozitif mi"
+    "Bitcoin yarın sabah 46.000 doların üzerinde mi",
+    "Spot Bitcoin ETF'lerinde son açıklanan günlük net akış pozitif mi",
+    "Fear & Greed endeksi 13'ün üzerine çıktı mı"
   ],
   "sources": [
     {
-      "url": "https://cryptonews.net/news/bitcoin/33936872/",
-      "title": "Bitcoin (BTC) Short Squeeze Rips Price Back Above $47,000",
-      "publisher": "Cryptonews.net"
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "publisher": "CNBC"
     },
     {
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-      "publisher": "The Block"
+      "url": "https://finance.yahoo.com/markets/options/articles/bitcoin-bulls-face-9-billion-211000966.html",
+      "title": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+      "publisher": "TheStreet / Yahoo Finance"
     },
     {
-      "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-      "title": "US Consumer Confidence Retreated in December",
-      "publisher": "The Conference Board / PR Newswire"
+      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "publisher": "CoinDesk"
+    },
+    {
+      "url": "https://www.tokenpost.com/news/regulation/80889",
+      "title": "CFTC Chair Directs Staff to Develop Crypto Perpetual Contract Rules",
+      "publisher": "TokenPost"
     }
   ],
   "assets": {

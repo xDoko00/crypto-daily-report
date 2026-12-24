@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-24",
+  "language": "tr",
+  "title": "24 Aralık 2026, Perşembe",
+  "publishedAt": "2026-12-24T07:49:36+03:00",
+  "updatedAt": "2026-12-24T07:49:36+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-24T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 47142,
+        "change24h": -0.3763694208861199
+      },
+      "ETH": {
+        "priceUsd": 1530.46,
+        "change24h": 0.25902908232270333
+      },
+      "SOL": {
+        "priceUsd": 59.06,
+        "change24h": 0.5274911462266121
+      },
+      "BNB": {
+        "priceUsd": 453.22,
+        "change24h": 0.26614142944001823
+      },
+      "XRP": {
+        "priceUsd": 0.77946,
+        "change24h": 1.5204286148344308
+      }
+    },
+    "btcDominance": 53.7561825496436,
+    "ethDominance": 10.608987097207864,
+    "totalMarketCapUsd": 1762505951972.2998,
+    "volume24hUsd": 54617031892.23614,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 13,
+      "label": "Aşırı Korku",
+      "previousValue": 10,
+      "weekAgoValue": 8
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Anthropic'in kuantum araştırmasıyla gelen salı günkü sert yükseliş hız kesti. Beklentiyi aşan ABD çekirdek enflasyonu faiz artışı endişesini canlı tutunca Bitcoin yatay seyretti, büyük altcoinlerde de hareket sınırlı kaldı.",
+    "criticalEvents": [
+      {
+        "timeTr": "21:00",
+        "title": "ABD borsaları Noel arifesinde erken kapanıyor"
+      },
+      {
+        "timeTr": null,
+        "title": "Dev Bitcoin opsiyon vadesi öncesi son gün"
+      }
+    ],
+    "mainRisk": "Tatilde zayıflayan işlem hacmi, büyük opsiyon vadesi öncesinde sert fiyat hareketlerine yol açabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin 47.000 doların üzerinde tutunabildi mi",
+        "outcome": "Kıl payı: gün içinde eşiğin altına sarktı, bu sabah ise yeniden hemen üzerinde."
+      },
+      {
+        "item": "ABD çekirdek PCE verisi beklentiyi aştı mı",
+        "outcome": "Evet: yıllık çekirdek PCE %3,4 geldi, beklenti %3,3 idi."
+      },
+      {
+        "item": "Fear & Greed endeksi 10'un üzerine çıktı mı",
+        "outcome": "Evet: endeks 10'dan 13'e yükseldi, ancak hâlâ aşırı korku bölgesinde."
+      },
+      {
+        "item": "Spot Bitcoin ETF'lerinde son açıklanan günlük net akış pozitif mi",
+        "outcome": "Hayır: doğrulanabilen son veri olan 22 Aralık'ta 77,4 milyon dolar net çıkış var."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "ABD çekirdek enflasyonu üç yılın zirvesinde",
+        "summary": "Fed'in yakından izlediği çekirdek PCE kasımda yıllık %3,4 ile beklentiyi aştı. Bu tablo, ocak ayında faiz artışı ihtimalini güçlendirerek riskli varlıklar üzerinde baskı yaratabilir.",
+        "source": {
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "publisher": "CNBC"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Noel günü dev opsiyon vadesi",
+        "summary": "Deribit'te 9 milyar doları aşan Bitcoin opsiyonunun vadesi yarın TSİ 11:00'de doluyor. Vade öncesi ve sonrasında oynaklık artabilir.",
+        "source": {
+          "url": "https://finance.yahoo.com/markets/options/articles/bitcoin-bulls-face-9-billion-211000966.html",
+          "title": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+          "publisher": "TheStreet / Yahoo Finance"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Claude, Bitcoin'in kuantum planını inceledi",
+        "summary": "Anthropic'in yayımladığı inceleme, önerilen kuantuma dayanıklı yedek yöntemin matematiksel olarak sağlam olduğunu, ancak uygulama ve hız riskleri taşıdığını belirtiyor. Konu, Bitcoin'in uzun vadeli güvenliği açısından önemli.",
+        "source": {
+          "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+          "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+          "publisher": "CoinDesk"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "CFTC'den kripto vadeli işlem kuralları hazırlığı",
+        "summary": "CFTC Başkanı Michael Selig, personele süresiz vadeli kripto sözleşmeleri ve tokenize teminat için kural hazırlama talimatı verdi. Amaç, bu işlemleri ABD piyasasına çekmek.",
+        "source": {
+          "url": "https://www.tokenpost.com/news/regulation/80889",
+          "title": "CFTC Chair Directs Staff to Develop Crypto Perpetual Contract Rules",
+          "publisher": "TokenPost"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "21:00",
+        "title": "ABD borsalarında Noel arifesi erken kapanışı"
+      },
+      {
+        "timeTr": null,
+        "title": "MON ve SOSO token kilit açılışları"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Tatil döneminde sığ piyasada sert iğneler görülebilir.",
+      "Yarınki opsiyon vadesi oynaklığı artırabilir.",
+      "Faiz artışı beklentisi ve ETF çıkışları baskıyı sürdürebilir."
+    ]
+  },
+  "followUps": [
+    "Bitcoin yarın sabah 46.000 doların üzerinde mi",
+    "Spot Bitcoin ETF'lerinde son açıklanan günlük net akış pozitif mi",
+    "Fear & Greed endeksi 13'ün üzerine çıktı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "publisher": "CNBC"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/options/articles/bitcoin-bulls-face-9-billion-211000966.html",
+      "title": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+      "publisher": "TheStreet / Yahoo Finance"
+    },
+    {
+      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "publisher": "CoinDesk"
+    },
+    {
+      "url": "https://www.tokenpost.com/news/regulation/80889",
+      "title": "CFTC Chair Directs Staff to Develop Crypto Perpetual Contract Rules",
+      "publisher": "TokenPost"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
