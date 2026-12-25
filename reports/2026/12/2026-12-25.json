@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-25",
+  "language": "tr",
+  "title": "25 Aralık 2026, Cuma",
+  "publishedAt": "2026-12-25T07:49:42+03:00",
+  "updatedAt": "2026-12-25T07:49:42+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-25T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 49282,
+        "change24h": 4.585219362762646
+      },
+      "ETH": {
+        "priceUsd": 1563.94,
+        "change24h": 2.2332898071107516
+      },
+      "SOL": {
+        "priceUsd": 61.4,
+        "change24h": 3.9874483463228056
+      },
+      "BNB": {
+        "priceUsd": 464.11,
+        "change24h": 2.3845642332115107
+      },
+      "XRP": {
+        "priceUsd": 0.810975,
+        "change24h": 4.07910468771467
+      }
+    },
+    "btcDominance": 54.40779668326974,
+    "ethDominance": 10.499536790887145,
+    "totalMarketCapUsd": 1821764963403.3494,
+    "volume24hUsd": 77692415357.11505,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 15,
+      "label": "Aşırı Korku",
+      "previousValue": 13,
+      "weekAgoValue": 10
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Düşüşten alım yapanlar ve kapanmak zorunda kalan kısa pozisyonlar, tatilin sığ piyasasında yükselişi hızlandırdı. ABD-Çin ticaret ateşkesinin altı ay uzaması da risk iştahını destekledi.",
+    "criticalEvents": [
+      {
+        "timeTr": "11:00",
+        "title": "Dev Bitcoin opsiyon vadesi"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD borsaları Noel tatilinde kapalı"
+      }
+    ],
+    "mainRisk": "Endeks hâlâ aşırı korkuda; sığ tatil piyasasında opsiyon vadesiyle birlikte yükseliş hızla geri verilebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin yarın sabah 46.000 doların üzerinde mi",
+        "outcome": "Evet: Bitcoin bu sabah eşiğin belirgin şekilde üzerinde."
+      },
+      {
+        "item": "Spot Bitcoin ETF'lerinde son açıklanan günlük net akış pozitif mi",
+        "outcome": "Evet: doğrulanan son tam gün olan 23 Aralık'ta 19,8 milyon dolar net giriş var."
+      },
+      {
+        "item": "Fear & Greed endeksi 13'ün üzerine çıktı mı",
+        "outcome": "Evet: endeks 15'e yükseldi, ancak hâlâ aşırı korku bölgesinde."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Kısa pozisyon tasfiyeleri yükselişi hızlandırdı",
+        "summary": "Bitcoin Noel arifesinde 50.000 dolara yaklaşırken bir saatte yaklaşık 100 milyon dolarlık kısa pozisyon tasfiye edildi. Zorunlu kapanışlardan gelen alım, piyasaya yeni para girişiyle aynı şey değil.",
+        "source": {
+          "url": "https://blockonomi.com/bitcoin-rises-above-49k-as-eth-nears-1600-shorts-lose-100m/",
+          "title": "Bitcoin Rises Above $49K as ETH Nears $1,600, Shorts Lose $100M",
+          "publisher": "Blockonomi"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "ABD-Çin ticaret ateşkesi temmuza uzadı",
+        "summary": "İki ülke ateşkesi 10 Temmuz 2027'ye kadar uzattı; bu sürede yeni tarife artışı yapılmayacak. Kısa vadeli ticaret belirsizliğinin azalması riskli varlıkları destekliyor.",
+        "source": {
+          "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills",
+          "title": "Trump, Xi extend U.S.-China trade truce, even as Congress passes sweeping chip controls",
+          "publisher": "Fortune"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Noel günü opsiyon vadesi doluyor",
+        "summary": "Deribit'te yaklaşık 9,2 milyar dolarlık Bitcoin opsiyonunun vadesi bugün TSİ 11:00'de doluyor. Vade çevresinde oynaklık artabilir.",
+        "source": {
+          "url": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
+          "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire",
+          "publisher": "investingLive"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Paribu saldırı sonrası işlemleri yeniden açtı",
+        "summary": "22 Aralık'ta sıcak cüzdanlardan yaklaşık 13,6 milyon dolarlık kripto çıkarıldı; şirket kaybın tamamını karşılayacağını açıkladı. Yatırma işlemleri açıldı, çekimler 23 Aralık'ta kademeli olarak başladı.",
+        "source": {
+          "url": "https://egirisim.com/2026/12/23/paribuya-siber-saldiri-136-milyon-dolarlik-kaybi-sirket-karsilayacak/",
+          "title": "Paribu'ya siber saldırı: 13,6 milyon dolarlık kaybı şirket karşılayacak",
+          "publisher": "egirişim"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "11:00",
+        "title": "Deribit'te Bitcoin ve Ethereum opsiyon vadesi"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD borsaları Noel tatili nedeniyle kapalı"
+      },
+      {
+        "timeTr": null,
+        "title": "XPL token kilit açılışı"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Tatilde sığ piyasa sert fiyat iğnelerine açık.",
+      "Yükselişte zorunlu pozisyon kapatmaların payı var, kalıcılığı belirsiz.",
+      "Haftanın ilk üç gününde ETF'lerden toplamda net çıkış oldu."
+    ]
+  },
+  "followUps": [
+    "Bitcoin yarın sabah 48.000 doların üzerinde mi",
+    "Spot Bitcoin ETF'lerinde 24 Aralık net akışı pozitif mi",
+    "Fear & Greed endeksi 15'in üzerine çıktı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://blockonomi.com/bitcoin-rises-above-49k-as-eth-nears-1600-shorts-lose-100m/",
+      "title": "Bitcoin Rises Above $49K as ETH Nears $1,600, Shorts Lose $100M",
+      "publisher": "Blockonomi"
+    },
+    {
+      "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills",
+      "title": "Trump, Xi extend U.S.-China trade truce, even as Congress passes sweeping chip controls",
+      "publisher": "Fortune"
+    },
+    {
+      "url": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
+      "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire",
+      "publisher": "investingLive"
+    },
+    {
+      "url": "https://egirisim.com/2026/12/23/paribuya-siber-saldiri-136-milyon-dolarlik-kaybi-sirket-karsilayacak/",
+      "title": "Paribu'ya siber saldırı: 13,6 milyon dolarlık kaybı şirket karşılayacak",
+      "publisher": "egirişim"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
