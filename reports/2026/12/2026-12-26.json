@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-26",
+  "language": "tr",
+  "title": "26 Aralık 2026, Cumartesi",
+  "publishedAt": "2026-12-26T07:49:17+03:00",
+  "updatedAt": "2026-12-26T07:49:17+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-26T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 48917,
+        "change24h": -0.642081390393663
+      },
+      "ETH": {
+        "priceUsd": 1556.44,
+        "change24h": -0.35068102406393786
+      },
+      "SOL": {
+        "priceUsd": 59.7,
+        "change24h": -2.604730670096049
+      },
+      "BNB": {
+        "priceUsd": 460.22,
+        "change24h": -0.822155392194921
+      },
+      "XRP": {
+        "priceUsd": 0.801123,
+        "change24h": -1.0197367605079237
+      }
+    },
+    "btcDominance": 54.33001641038784,
+    "ethDominance": 10.51072545126189,
+    "totalMarketCapUsd": 1809221630140.6694,
+    "volume24hUsd": 59650609887.892136,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 15,
+      "label": "Aşırı Korku",
+      "previousValue": 15,
+      "weekAgoValue": 12
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Belirgin tek sebep yok: Noel günü opsiyon vadesi ve ETF girişleriyle 50 bin doları aşan Bitcoin bu yükselişi koruyamadı. Korku endeksinin hâlâ aşırı korkuda olması alıcıların temkinli kaldığını gösteriyor.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "Coinbase açığında kayıp tutarı henüz açıklanmadı"
+      },
+      {
+        "timeTr": null,
+        "title": "Hafta sonu: ABD spot ETF işlemleri kapalı"
+      }
+    ],
+    "mainRisk": "Borsa ve protokol açıklarına dair yeni haberler, zaten zayıf olan güveni daha da sarsabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin yarın sabah 48.000 doların üzerinde mi",
+        "outcome": "İsabet: Evet, Bitcoin bu sabah 48.917 dolarda, 48.000 doların üzerinde."
+      },
+      {
+        "item": "Spot Bitcoin ETF'lerinde 24 Aralık net akışı pozitif mi",
+        "outcome": "İsabet: Evet, 281,7 milyon dolar net giriş oldu. Bu, iki haftayı aşkın sürenin en güçlü günü."
+      },
+      {
+        "item": "Fear & Greed endeksi 15'in üzerine çıktı mı",
+        "outcome": "Iska: Hayır, endeks 15'te kaldı ve aşırı korku sürüyor."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Coinbase şirket fonlarının çalındığını doğruladı",
+        "summary": "Borsa, para yatırma işlemindeki bir hatanın kullanıldığını, açığın kapatıldığını ve müşteri varlıklarının etkilenmediğini açıkladı. Zincir analistlerinin işaret ettiği yaklaşık 80 milyon dolarlık çekim şirketçe doğrulanmadı.",
+        "source": {
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+          "title": "Coinbase Confirms Exploit Amid $80M Withdrawal Reports",
+          "publisher": "Cointelegraph"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Bitcoin ETF'lerine güçlü giriş",
+        "summary": "ABD spot Bitcoin ETF'lerine 24 Aralık'ta 281,7 milyon dolar girdi ve hafta 7,6 milyon dolar artıda kapandı. Aralık ayının toplamında ise hâlâ 1,7 milyar dolar net çıkış var.",
+        "source": {
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+          "title": "Bitcoin ETFs take in $281M on Christmas Eve to reverse weekly losses",
+          "publisher": "Cointelegraph"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Glassnode: Dip henüz görülmemiş olabilir",
+        "summary": "Analiz şirketi, uzun süreli yatay seyri en olası senaryo olarak görüyor ancak yeni bir dip riskinin sürdüğünü belirtiyor. Bu uyarı, Noel yükselişine temkinli yaklaşmak için bir neden.",
+        "source": {
+          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+          "title": "Bitcoin taps $50K as Glassnode warns market bottom may not be in",
+          "publisher": "Cointelegraph"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": null,
+        "title": "Coinbase'den kayıp tutarına ilişkin yeni açıklama gelip gelmeyeceği"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin'in hafta sonu düşük hacimde 50 bin doları yeniden deneyip denemeyeceği"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Hafta sonu işlem hacmi düşerse fiyat hareketleri sertleşebilir.",
+      "Coinbase olayı ve son protokol açıkları güvenlik kaygısını artırabilir."
+    ]
+  },
+  "followUps": [
+    "Bitcoin yarın sabah 49.000 doların üzerinde mi",
+    "Coinbase çalınan tutarı resmi olarak açıkladı mı",
+    "Fear & Greed endeksi 15'in üzerine çıktı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "title": "Coinbase Confirms Exploit Amid $80M Withdrawal Reports",
+      "publisher": "Cointelegraph"
+    },
+    {
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+      "title": "Bitcoin ETFs take in $281M on Christmas Eve to reverse weekly losses",
+      "publisher": "Cointelegraph"
+    },
+    {
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+      "title": "Bitcoin taps $50K as Glassnode warns market bottom may not be in",
+      "publisher": "Cointelegraph"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
