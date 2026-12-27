@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-27",
+  "language": "tr",
+  "title": "27 Aralık 2026, Pazar",
+  "publishedAt": "2026-12-27T07:48:49+03:00",
+  "updatedAt": "2026-12-27T07:48:49+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-27T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 49181,
+        "change24h": 0.5286639625879975
+      },
+      "ETH": {
+        "priceUsd": 1577.42,
+        "change24h": 1.331026535484508
+      },
+      "SOL": {
+        "priceUsd": 59.84,
+        "change24h": 0.18805376843695143
+      },
+      "BNB": {
+        "priceUsd": 466.93,
+        "change24h": 1.435286740538848
+      },
+      "XRP": {
+        "priceUsd": 0.802259,
+        "change24h": 0.1271230900826439
+      }
+    },
+    "btcDominance": 55.274498287564235,
+    "ethDominance": 10.777170883485452,
+    "totalMarketCapUsd": 1785983736176.0247,
+    "volume24hUsd": 32005307473.622063,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 16,
+      "label": "Aşırı Korku",
+      "previousValue": 15,
+      "weekAgoValue": 13
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Belirgin tek sebep yok: hafta sonu ve tatil döneminde büyük coinler yataya yakın seyrediyor. Korku endeksi 16 ile hâlâ aşırı korku bölgesinde, yani alıcılar temkinli.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "Coinbase hırsızlığında yeni açıklama beklentisi"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin'in 50.000 dolar sınırındaki seyri"
+      }
+    ],
+    "mainRisk": "Tatil döneminde zayıf işlem hacmi, olumsuz bir haberde fiyat hareketlerini sertleştirebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin yarın sabah 49.000 doların üzerinde mi",
+        "outcome": "Evet, isabet: Bitcoin 49.181 dolarla eşiğin üzerinde."
+      },
+      {
+        "item": "Coinbase çalınan tutarı resmi olarak açıkladı mı",
+        "outcome": "Hayır: şirket yalnızca küçük bir kurumsal tutar dedi. Yaklaşık 86 milyon dolar rakamı zincir üstü analiz tahmini."
+      },
+      {
+        "item": "Fear & Greed endeksi 15'in üzerine çıktı mı",
+        "outcome": "Evet, isabet: endeks 16'ya yükseldi ama aşırı korku sürüyor."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Coinbase'den şirket parası çalındı",
+        "summary": "Coinbase, para yatırma sistemindeki bir hatanın kötüye kullanıldığını, hatanın giderildiğini ve müşteri varlıklarının etkilenmediğini açıkladı. Analiz şirketi Lookonchain kaybı yaklaşık 86 milyon dolar olarak tahmin ediyor.",
+        "source": {
+          "url": "https://en.sedaily.com/finance/2026/12/27/coinbase-loses-86-million-in-company-funds-to-attackers",
+          "title": "Coinbase Loses $86 Million in Company Funds to Attackers",
+          "publisher": "Seoul Economic Daily"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Yapay zeka destekli kripto soygunu ortaya çıktı",
+        "summary": "WSJ haberine göre Kuzey Koreli korsanlar yapay zeka araçlarıyla 400 milyon dolardan fazla kripto çaldı. Sahte görüntülü aramalarla kurbanların cihazlarına zararlı yazılım yüklettiler.",
+        "source": {
+          "url": "https://jpost.com/international/article-919428",
+          "title": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report",
+          "publisher": "The Jerusalem Post"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Çin madencilik yasağını cihaz üretimine genişletmek istiyor",
+        "summary": "22 Aralık'ta yayımlanan taslak, madencilik cihazı üretimi ve madencilik havuzlarını da yasak kapsamına alıyor. Taslak henüz yürürlükte değil, görüşe 21 Ocak 2027'ye kadar açık.",
+        "source": {
+          "url": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
+          "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
+          "publisher": "Bitcoin.com News"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": null,
+        "title": "Coinbase'den kayıp tutarı ve saldırı ayrıntısı gelecek mi"
+      },
+      {
+        "timeTr": null,
+        "title": "Bitcoin 50.000 doları yeniden deneyecek mi"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Tatil döneminde düşük hacim sert dalgalanmalara zemin hazırlayabilir.",
+      "Borsa güvenliği ve yapay zeka destekli dolandırıcılık endişeleri güveni zayıflatabilir."
+    ]
+  },
+  "followUps": [
+    "Bitcoin yarın sabah 49.000 doların üzerinde mi",
+    "Coinbase kayıp tutarını resmi olarak açıkladı mı",
+    "Fear & Greed endeksi 16'nın üzerine çıktı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://en.sedaily.com/finance/2026/12/27/coinbase-loses-86-million-in-company-funds-to-attackers",
+      "title": "Coinbase Loses $86 Million in Company Funds to Attackers",
+      "publisher": "Seoul Economic Daily"
+    },
+    {
+      "url": "https://jpost.com/international/article-919428",
+      "title": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report",
+      "publisher": "The Jerusalem Post"
+    },
+    {
+      "url": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
+      "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
+      "publisher": "Bitcoin.com News"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
