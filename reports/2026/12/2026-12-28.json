@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-28",
+  "language": "tr",
+  "title": "28 Aralık 2026, Pazartesi",
+  "publishedAt": "2026-12-28T07:49:10+03:00",
+  "updatedAt": "2026-12-28T07:49:10+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-28T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 48321,
+        "change24h": -1.7619651411378316
+      },
+      "ETH": {
+        "priceUsd": 1556.34,
+        "change24h": -1.3397996884815604
+      },
+      "SOL": {
+        "priceUsd": 59.09,
+        "change24h": -1.267823079244653
+      },
+      "BNB": {
+        "priceUsd": 458.78,
+        "change24h": -1.7389143100101763
+      },
+      "XRP": {
+        "priceUsd": 0.778775,
+        "change24h": -2.9186714331413013
+      }
+    },
+    "btcDominance": 55.07858445227555,
+    "ethDominance": 10.785767807702376,
+    "totalMarketCapUsd": 1762214762311.9146,
+    "volume24hUsd": 44004983753.00953,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 13,
+      "label": "Aşırı Korku",
+      "previousValue": 16,
+      "weekAgoValue": 14
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Belirgin tek sebep yok: Noel yükselişi hız kesti. Tatil döneminin zayıf işlem hacmi ve Fed'in faiz artırımlarını sürdüreceği beklentisi yatırımcıları temkinli tutuyor.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "ABD mal ticareti öncü verisi"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD toptan ve perakende stok verileri"
+      }
+    ],
+    "mainRisk": "Zayıf tatil hacminde küçük satışlar bile fiyatlarda sert hareketlere yol açabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin yarın sabah 49.000 doların üzerinde mi",
+        "outcome": "Iska: Bitcoin bu sabah 49.000 doların altında."
+      },
+      {
+        "item": "Coinbase kayıp tutarını resmi olarak açıkladı mı",
+        "outcome": "Iska: Şirket saldırıyı doğruladı ancak resmi bir tutar açıklamadı."
+      },
+      {
+        "item": "Fear & Greed endeksi 16'nın üzerine çıktı mı",
+        "outcome": "Iska: Endeks yükselmedi, 13'e geriledi ve aşırı korku bölgesinde kaldı."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "Coinbase'de Noel günü saldırısı",
+        "summary": "Ödeme işleme açığı kullanıldı; zincir üstü verilere göre kayıp yaklaşık 86 milyon dolar. Şirket tutarı doğrulamadı, müşteri fonlarının etkilenmediğini belirtiyor.",
+        "source": {
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+          "publisher": "The Block"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Paribu'da sıcak cüzdan saldırısı",
+        "summary": "Paribu, 22 Aralık'taki saldırıda yaklaşık 13,58 milyon dolar kaybettiğini açıkladı. Şirket kaybın yarısından fazlasını kendi kaynaklarından karşıladığını söylüyor.",
+        "source": {
+          "url": "https://cryptonews.net/news/security/33952180/",
+          "title": "Paribu says AI-assisted attackers took about $13.6 million from its hot wallet",
+          "publisher": "Cryptonews.net"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Çin'e çip kısıtlaması yasalaşma yolunda",
+        "summary": "Trump, Çin'e gelişmiş yapay zeka çipi satışını sıkılaştıran tasarıyı imzalamayacağını ancak yasalaşmasına izin vereceğini açıkladı. Karar ABD-Çin gerilimi açısından izleniyor.",
+        "source": {
+          "url": "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/",
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "publisher": "The Spokesman-Review"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": null,
+        "title": "ABD mal ticareti öncü verisi"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD toptan ve perakende stok verileri"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "Tatil döneminde düşük hacim oynaklığı artırabilir.",
+      "Çarşamba günkü Fed tutanakları faiz artırımı beklentisini güçlendirebilir.",
+      "Borsalara yönelik art arda gelen saldırılar güveni zedeleyebilir."
+    ]
+  },
+  "followUps": [
+    "Bitcoin yarın sabah 48.000 doların üzerinde mi",
+    "Coinbase kayıp tutarını resmi olarak açıkladı mı",
+    "Fear & Greed endeksi 13'ün üzerine çıktı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+      "publisher": "The Block"
+    },
+    {
+      "url": "https://cryptonews.net/news/security/33952180/",
+      "title": "Paribu says AI-assisted attackers took about $13.6 million from its hot wallet",
+      "publisher": "Cryptonews.net"
+    },
+    {
+      "url": "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/",
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "publisher": "The Spokesman-Review"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}

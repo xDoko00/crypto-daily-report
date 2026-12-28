@@ -1,121 +1,121 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-27",
+  "id": "2026-12-28",
   "language": "tr",
-  "title": "27 Aralık 2026, Pazar",
-  "publishedAt": "2026-12-27T07:48:49+03:00",
-  "updatedAt": "2026-12-27T07:48:49+03:00",
+  "title": "28 Aralık 2026, Pazartesi",
+  "publishedAt": "2026-12-28T07:49:10+03:00",
+  "updatedAt": "2026-12-28T07:49:10+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-27T07:48:00+03:00",
+    "asOf": "2026-12-28T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 49181,
-        "change24h": 0.5286639625879975
+        "priceUsd": 48321,
+        "change24h": -1.7619651411378316
       },
       "ETH": {
-        "priceUsd": 1577.42,
-        "change24h": 1.331026535484508
+        "priceUsd": 1556.34,
+        "change24h": -1.3397996884815604
       },
       "SOL": {
-        "priceUsd": 59.84,
-        "change24h": 0.18805376843695143
+        "priceUsd": 59.09,
+        "change24h": -1.267823079244653
       },
       "BNB": {
-        "priceUsd": 466.93,
-        "change24h": 1.435286740538848
+        "priceUsd": 458.78,
+        "change24h": -1.7389143100101763
       },
       "XRP": {
-        "priceUsd": 0.802259,
-        "change24h": 0.1271230900826439
+        "priceUsd": 0.778775,
+        "change24h": -2.9186714331413013
       }
     },
-    "btcDominance": 55.274498287564235,
-    "ethDominance": 10.777170883485452,
-    "totalMarketCapUsd": 1785983736176.0247,
-    "volume24hUsd": 32005307473.622063,
+    "btcDominance": 55.07858445227555,
+    "ethDominance": 10.785767807702376,
+    "totalMarketCapUsd": 1762214762311.9146,
+    "volume24hUsd": 44004983753.00953,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 16,
+      "value": 13,
       "label": "Aşırı Korku",
-      "previousValue": 15,
-      "weekAgoValue": 13
+      "previousValue": 16,
+      "weekAgoValue": 14
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Belirgin tek sebep yok: hafta sonu ve tatil döneminde büyük coinler yataya yakın seyrediyor. Korku endeksi 16 ile hâlâ aşırı korku bölgesinde, yani alıcılar temkinli.",
+    "why": "Belirgin tek sebep yok: Noel yükselişi hız kesti. Tatil döneminin zayıf işlem hacmi ve Fed'in faiz artırımlarını sürdüreceği beklentisi yatırımcıları temkinli tutuyor.",
     "criticalEvents": [
       {
         "timeTr": null,
-        "title": "Coinbase hırsızlığında yeni açıklama beklentisi"
+        "title": "ABD mal ticareti öncü verisi"
       },
       {
         "timeTr": null,
-        "title": "Bitcoin'in 50.000 dolar sınırındaki seyri"
+        "title": "ABD toptan ve perakende stok verileri"
       }
     ],
-    "mainRisk": "Tatil döneminde zayıf işlem hacmi, olumsuz bir haberde fiyat hareketlerini sertleştirebilir."
+    "mainRisk": "Zayıf tatil hacminde küçük satışlar bile fiyatlarda sert hareketlere yol açabilir."
   },
   "sections": {
     "yesterday": [
       {
         "item": "Bitcoin yarın sabah 49.000 doların üzerinde mi",
-        "outcome": "Evet, isabet: Bitcoin 49.181 dolarla eşiğin üzerinde."
+        "outcome": "Iska: Bitcoin bu sabah 49.000 doların altında."
       },
       {
-        "item": "Coinbase çalınan tutarı resmi olarak açıkladı mı",
-        "outcome": "Hayır: şirket yalnızca küçük bir kurumsal tutar dedi. Yaklaşık 86 milyon dolar rakamı zincir üstü analiz tahmini."
+        "item": "Coinbase kayıp tutarını resmi olarak açıkladı mı",
+        "outcome": "Iska: Şirket saldırıyı doğruladı ancak resmi bir tutar açıklamadı."
       },
       {
-        "item": "Fear & Greed endeksi 15'in üzerine çıktı mı",
-        "outcome": "Evet, isabet: endeks 16'ya yükseldi ama aşırı korku sürüyor."
+        "item": "Fear & Greed endeksi 16'nın üzerine çıktı mı",
+        "outcome": "Iska: Endeks yükselmedi, 13'e geriledi ve aşırı korku bölgesinde kaldı."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Coinbase'den şirket parası çalındı",
-        "summary": "Coinbase, para yatırma sistemindeki bir hatanın kötüye kullanıldığını, hatanın giderildiğini ve müşteri varlıklarının etkilenmediğini açıkladı. Analiz şirketi Lookonchain kaybı yaklaşık 86 milyon dolar olarak tahmin ediyor.",
+        "title": "Coinbase'de Noel günü saldırısı",
+        "summary": "Ödeme işleme açığı kullanıldı; zincir üstü verilere göre kayıp yaklaşık 86 milyon dolar. Şirket tutarı doğrulamadı, müşteri fonlarının etkilenmediğini belirtiyor.",
         "source": {
-          "url": "https://en.sedaily.com/finance/2026/12/27/coinbase-loses-86-million-in-company-funds-to-attackers",
-          "title": "Coinbase Loses $86 Million in Company Funds to Attackers",
-          "publisher": "Seoul Economic Daily"
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+          "publisher": "The Block"
         }
       },
       {
         "importance": "onemli",
-        "title": "Yapay zeka destekli kripto soygunu ortaya çıktı",
-        "summary": "WSJ haberine göre Kuzey Koreli korsanlar yapay zeka araçlarıyla 400 milyon dolardan fazla kripto çaldı. Sahte görüntülü aramalarla kurbanların cihazlarına zararlı yazılım yüklettiler.",
+        "title": "Paribu'da sıcak cüzdan saldırısı",
+        "summary": "Paribu, 22 Aralık'taki saldırıda yaklaşık 13,58 milyon dolar kaybettiğini açıkladı. Şirket kaybın yarısından fazlasını kendi kaynaklarından karşıladığını söylüyor.",
         "source": {
-          "url": "https://jpost.com/international/article-919428",
-          "title": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report",
-          "publisher": "The Jerusalem Post"
+          "url": "https://cryptonews.net/news/security/33952180/",
+          "title": "Paribu says AI-assisted attackers took about $13.6 million from its hot wallet",
+          "publisher": "Cryptonews.net"
         }
       },
       {
         "importance": "bilgi",
-        "title": "Çin madencilik yasağını cihaz üretimine genişletmek istiyor",
-        "summary": "22 Aralık'ta yayımlanan taslak, madencilik cihazı üretimi ve madencilik havuzlarını da yasak kapsamına alıyor. Taslak henüz yürürlükte değil, görüşe 21 Ocak 2027'ye kadar açık.",
+        "title": "Çin'e çip kısıtlaması yasalaşma yolunda",
+        "summary": "Trump, Çin'e gelişmiş yapay zeka çipi satışını sıkılaştıran tasarıyı imzalamayacağını ancak yasalaşmasına izin vereceğini açıkladı. Karar ABD-Çin gerilimi açısından izleniyor.",
         "source": {
-          "url": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
-          "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
-          "publisher": "Bitcoin.com News"
+          "url": "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/",
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "publisher": "The Spokesman-Review"
         }
       }
     ],
     "today": [
       {
         "timeTr": null,
-        "title": "Coinbase'den kayıp tutarı ve saldırı ayrıntısı gelecek mi"
+        "title": "ABD mal ticareti öncü verisi"
       },
       {
         "timeTr": null,
-        "title": "Bitcoin 50.000 doları yeniden deneyecek mi"
+        "title": "ABD toptan ve perakende stok verileri"
       }
     ],
     "turkey": {
@@ -123,30 +123,31 @@
       "items": []
     },
     "risks": [
-      "Tatil döneminde düşük hacim sert dalgalanmalara zemin hazırlayabilir.",
-      "Borsa güvenliği ve yapay zeka destekli dolandırıcılık endişeleri güveni zayıflatabilir."
+      "Tatil döneminde düşük hacim oynaklığı artırabilir.",
+      "Çarşamba günkü Fed tutanakları faiz artırımı beklentisini güçlendirebilir.",
+      "Borsalara yönelik art arda gelen saldırılar güveni zedeleyebilir."
     ]
   },
   "followUps": [
-    "Bitcoin yarın sabah 49.000 doların üzerinde mi",
+    "Bitcoin yarın sabah 48.000 doların üzerinde mi",
     "Coinbase kayıp tutarını resmi olarak açıkladı mı",
-    "Fear & Greed endeksi 16'nın üzerine çıktı mı"
+    "Fear & Greed endeksi 13'ün üzerine çıktı mı"
   ],
   "sources": [
     {
-      "url": "https://en.sedaily.com/finance/2026/12/27/coinbase-loses-86-million-in-company-funds-to-attackers",
-      "title": "Coinbase Loses $86 Million in Company Funds to Attackers",
-      "publisher": "Seoul Economic Daily"
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+      "publisher": "The Block"
     },
     {
-      "url": "https://jpost.com/international/article-919428",
-      "title": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report",
-      "publisher": "The Jerusalem Post"
+      "url": "https://cryptonews.net/news/security/33952180/",
+      "title": "Paribu says AI-assisted attackers took about $13.6 million from its hot wallet",
+      "publisher": "Cryptonews.net"
     },
     {
-      "url": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
-      "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
-      "publisher": "Bitcoin.com News"
+      "url": "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/",
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "publisher": "The Spokesman-Review"
     }
   ],
   "assets": {
