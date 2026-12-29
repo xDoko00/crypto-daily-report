@@ -39,6 +39,16 @@
         "kanal_mesaj_id": 2301,
         "notlar": []
       }
+    },
+    "63jYJqSRqf8": {
+      "baslik": "Ben Konuştum, Yapay Zeka Teknik Analiz Yaptı!",
+      "yayin": "2026-12-28T17:00:02+00:00",
+      "aciklama": "ChatGPT Skydive'a teknik analiz yaptırdım: ben konuştum, yapay zeka TradingView'da grafiği çizdi. 4 görev verdim, her seferinde iş biraz daha zorlaştı. Bir de tuzak kurdum.\n\n🎓 Ücretsiz eğitim serim: https://akademi.dogukanlive.com\n\nVerdiğim görevler:\n• Bitcoin grafiğinde RSI, 2 destek ve 2 direnç\n• Yanlış desteği \"en güçlü destek burası\" diye savundum, bakalım yiyecek mi?\n• Pine Script ile 60 günlük en yüksek ve en düşük göstergesi\n• Solana'da düşüş testi: Çizdiği çizgiler ayakta kaldı mı?\n\nSkyd",
+      "ilk": {
+        "durum": "taslak",
+        "zaman": "2026-12-29T00:50:23+00:00",
+        "sebep": ""
+      }
     }
   }
 }
