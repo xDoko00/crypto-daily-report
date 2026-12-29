@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-29",
+  "language": "tr",
+  "title": "29 Aralık 2026, Salı",
+  "publishedAt": "2026-12-29T07:49:18+03:00",
+  "updatedAt": "2026-12-29T07:49:18+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2026-12-29T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 49206,
+        "change24h": 1.8872998435998272
+      },
+      "ETH": {
+        "priceUsd": 1582.2,
+        "change24h": 1.7280908127641468
+      },
+      "SOL": {
+        "priceUsd": 60.22,
+        "change24h": 1.96289385041427
+      },
+      "BNB": {
+        "priceUsd": 463.46,
+        "change24h": 1.0930794025425807
+      },
+      "XRP": {
+        "priceUsd": 0.772419,
+        "change24h": -0.7985533051575135
+      }
+    },
+    "btcDominance": 54.465251744715545,
+    "ethDominance": 10.64651468454156,
+    "totalMarketCapUsd": 1816103029945.7937,
+    "volume24hUsd": 53440324384.89923,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 12,
+      "label": "Aşırı Korku",
+      "previousValue": 13,
+      "weekAgoValue": 12
+    }
+  },
+  "brief": {
+    "mood": "Temkinli",
+    "why": "Pazartesi günü ABD'nin Küba'ya saldırısı ve Mt. Gox'un büyük Bitcoin transferiyle gerileyen fiyatlar sonradan toparlandı. Toparlanmanın belirgin tek sebebi yok, tatil döneminde işlemlerin azalması oynaklığı artırıyor.",
+    "criticalEvents": [
+      {
+        "timeTr": "17:00",
+        "title": "ABD konut fiyat endeksleri"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD-Küba geriliminde yeni adımlar"
+      },
+      {
+        "timeTr": null,
+        "title": "Mt. Gox cüzdan hareketleri"
+      }
+    ],
+    "mainRisk": "Küba geriliminin büyümesi veya taşınan Mt. Gox bitcoinlerinin satışa yönelmesi, zayıf tatil piyasasında sert düşüş getirebilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin yarın sabah 48.000 doların üzerinde mi",
+        "outcome": "Evet, bu sabah 49.206 dolar. Gün içinde 48.000 doların altını gördükten sonra toparlandı."
+      },
+      {
+        "item": "Coinbase kayıp tutarını resmi olarak açıkladı mı",
+        "outcome": "Hayır. Şirket yalnız kendi kasasından küçük bir miktar alındığını söyledi. Yaklaşık 86 milyon dolarlık rakam zincir analistlerinin tahmini."
+      },
+      {
+        "item": "Fear & Greed endeksi 13'ün üzerine çıktı mı",
+        "outcome": "Hayır, endeks 13'ten 12'ye indi ve aşırı korku bölgesinde kaldı."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "ABD, Küba'daki askeri tesisleri vurdu",
+        "summary": "ABD uçakları Havana'daki askeri tesisleri bombaladı ve piyasalarda tedirginlik yarattı. Petrol ise kısa süreli sıçramanın ardından günü düşüşle kapattı.",
+        "source": {
+          "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+          "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+          "publisher": "CNBC"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Mt. Gox 34.358 Bitcoin taşıdı",
+        "summary": "İflas eden borsaya ait cüzdanlardan yaklaşık 1,66 milyar dolarlık Bitcoin yeni adreslere aktarıldı. Amaç açıklanmadı, transfer satış yapıldığı anlamına gelmiyor.",
+        "source": {
+          "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+          "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+          "publisher": "CoinDesk"
+        }
+      },
+      {
+        "importance": "bilgi",
+        "title": "Güney Kore'den kripto listelemelerine yeni güvenlik şartı planı",
+        "summary": "Finans otoritesi, 2027'nin ikinci yarısından itibaren listeleme incelemelerinde yapay zeka ve kuantum bilgisayar kaynaklı tehditlere hazırlığı da dikkate almayı planlıyor.",
+        "source": {
+          "url": "https://en.bloomingbit.io/feed/news/127476",
+          "title": "South Korea to Add Quantum-Hacking Resilience to Crypto Listing Reviews, Pursue Legislation",
+          "publisher": "Bloomingbit"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "17:00",
+        "title": "ABD ekim ayı konut fiyat endeksleri (FHFA ve Case-Shiller)"
+      }
+    ],
+    "turkey": {
+      "hasNews": false,
+      "items": []
+    },
+    "risks": [
+      "ABD-Küba gerilimi ve Orta Doğu kaynaklı jeopolitik belirsizlik",
+      "Yarın TSİ 22:00'de açıklanacak Fed tutanakları öncesinde dalgalanma",
+      "Tatil döneminde düşük işlem hacminin fiyat hareketlerini büyütmesi"
+    ]
+  },
+  "followUps": [
+    "Bitcoin yarın sabah 48.000 doların üzerinde mi",
+    "Mt. Gox'tan taşınan bitcoinlerin bir borsaya gittiği görüldü mü",
+    "ABD'den Küba'ya yeni bir saldırı ya da Küba'dan karşılık geldi mi",
+    "Fear & Greed endeksi 12'nin üzerine çıktı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+      "publisher": "CNBC"
+    },
+    {
+      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "publisher": "CoinDesk"
+    },
+    {
+      "url": "https://en.bloomingbit.io/feed/news/127476",
+      "title": "South Korea to Add Quantum-Hacking Resilience to Crypto Listing Reviews, Pursue Legislation",
+      "publisher": "Bloomingbit"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}

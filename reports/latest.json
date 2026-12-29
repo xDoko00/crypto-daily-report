@@ -1,121 +1,121 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-28",
+  "id": "2026-12-29",
   "language": "tr",
-  "title": "28 Aralık 2026, Pazartesi",
-  "publishedAt": "2026-12-28T07:49:10+03:00",
-  "updatedAt": "2026-12-28T07:49:10+03:00",
+  "title": "29 Aralık 2026, Salı",
+  "publishedAt": "2026-12-29T07:49:18+03:00",
+  "updatedAt": "2026-12-29T07:49:18+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-28T07:48:00+03:00",
+    "asOf": "2026-12-29T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 48321,
-        "change24h": -1.7619651411378316
+        "priceUsd": 49206,
+        "change24h": 1.8872998435998272
       },
       "ETH": {
-        "priceUsd": 1556.34,
-        "change24h": -1.3397996884815604
+        "priceUsd": 1582.2,
+        "change24h": 1.7280908127641468
       },
       "SOL": {
-        "priceUsd": 59.09,
-        "change24h": -1.267823079244653
+        "priceUsd": 60.22,
+        "change24h": 1.96289385041427
       },
       "BNB": {
-        "priceUsd": 458.78,
-        "change24h": -1.7389143100101763
+        "priceUsd": 463.46,
+        "change24h": 1.0930794025425807
       },
       "XRP": {
-        "priceUsd": 0.778775,
-        "change24h": -2.9186714331413013
+        "priceUsd": 0.772419,
+        "change24h": -0.7985533051575135
       }
     },
-    "btcDominance": 55.07858445227555,
-    "ethDominance": 10.785767807702376,
-    "totalMarketCapUsd": 1762214762311.9146,
-    "volume24hUsd": 44004983753.00953,
+    "btcDominance": 54.465251744715545,
+    "ethDominance": 10.64651468454156,
+    "totalMarketCapUsd": 1816103029945.7937,
+    "volume24hUsd": 53440324384.89923,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 13,
+      "value": 12,
       "label": "Aşırı Korku",
-      "previousValue": 16,
-      "weekAgoValue": 14
+      "previousValue": 13,
+      "weekAgoValue": 12
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Belirgin tek sebep yok: Noel yükselişi hız kesti. Tatil döneminin zayıf işlem hacmi ve Fed'in faiz artırımlarını sürdüreceği beklentisi yatırımcıları temkinli tutuyor.",
+    "why": "Pazartesi günü ABD'nin Küba'ya saldırısı ve Mt. Gox'un büyük Bitcoin transferiyle gerileyen fiyatlar sonradan toparlandı. Toparlanmanın belirgin tek sebebi yok, tatil döneminde işlemlerin azalması oynaklığı artırıyor.",
     "criticalEvents": [
       {
-        "timeTr": null,
-        "title": "ABD mal ticareti öncü verisi"
+        "timeTr": "17:00",
+        "title": "ABD konut fiyat endeksleri"
       },
       {
         "timeTr": null,
-        "title": "ABD toptan ve perakende stok verileri"
+        "title": "ABD-Küba geriliminde yeni adımlar"
+      },
+      {
+        "timeTr": null,
+        "title": "Mt. Gox cüzdan hareketleri"
       }
     ],
-    "mainRisk": "Zayıf tatil hacminde küçük satışlar bile fiyatlarda sert hareketlere yol açabilir."
+    "mainRisk": "Küba geriliminin büyümesi veya taşınan Mt. Gox bitcoinlerinin satışa yönelmesi, zayıf tatil piyasasında sert düşüş getirebilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Bitcoin yarın sabah 49.000 doların üzerinde mi",
-        "outcome": "Iska: Bitcoin bu sabah 49.000 doların altında."
+        "item": "Bitcoin yarın sabah 48.000 doların üzerinde mi",
+        "outcome": "Evet, bu sabah 49.206 dolar. Gün içinde 48.000 doların altını gördükten sonra toparlandı."
       },
       {
         "item": "Coinbase kayıp tutarını resmi olarak açıkladı mı",
-        "outcome": "Iska: Şirket saldırıyı doğruladı ancak resmi bir tutar açıklamadı."
+        "outcome": "Hayır. Şirket yalnız kendi kasasından küçük bir miktar alındığını söyledi. Yaklaşık 86 milyon dolarlık rakam zincir analistlerinin tahmini."
       },
       {
-        "item": "Fear & Greed endeksi 16'nın üzerine çıktı mı",
-        "outcome": "Iska: Endeks yükselmedi, 13'e geriledi ve aşırı korku bölgesinde kaldı."
+        "item": "Fear & Greed endeksi 13'ün üzerine çıktı mı",
+        "outcome": "Hayır, endeks 13'ten 12'ye indi ve aşırı korku bölgesinde kaldı."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Coinbase'de Noel günü saldırısı",
-        "summary": "Ödeme işleme açığı kullanıldı; zincir üstü verilere göre kayıp yaklaşık 86 milyon dolar. Şirket tutarı doğrulamadı, müşteri fonlarının etkilenmediğini belirtiyor.",
+        "title": "ABD, Küba'daki askeri tesisleri vurdu",
+        "summary": "ABD uçakları Havana'daki askeri tesisleri bombaladı ve piyasalarda tedirginlik yarattı. Petrol ise kısa süreli sıçramanın ardından günü düşüşle kapattı.",
         "source": {
-          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-          "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
-          "publisher": "The Block"
+          "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+          "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+          "publisher": "CNBC"
         }
       },
       {
         "importance": "onemli",
-        "title": "Paribu'da sıcak cüzdan saldırısı",
-        "summary": "Paribu, 22 Aralık'taki saldırıda yaklaşık 13,58 milyon dolar kaybettiğini açıkladı. Şirket kaybın yarısından fazlasını kendi kaynaklarından karşıladığını söylüyor.",
+        "title": "Mt. Gox 34.358 Bitcoin taşıdı",
+        "summary": "İflas eden borsaya ait cüzdanlardan yaklaşık 1,66 milyar dolarlık Bitcoin yeni adreslere aktarıldı. Amaç açıklanmadı, transfer satış yapıldığı anlamına gelmiyor.",
         "source": {
-          "url": "https://cryptonews.net/news/security/33952180/",
-          "title": "Paribu says AI-assisted attackers took about $13.6 million from its hot wallet",
-          "publisher": "Cryptonews.net"
+          "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+          "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+          "publisher": "CoinDesk"
         }
       },
       {
         "importance": "bilgi",
-        "title": "Çin'e çip kısıtlaması yasalaşma yolunda",
-        "summary": "Trump, Çin'e gelişmiş yapay zeka çipi satışını sıkılaştıran tasarıyı imzalamayacağını ancak yasalaşmasına izin vereceğini açıkladı. Karar ABD-Çin gerilimi açısından izleniyor.",
+        "title": "Güney Kore'den kripto listelemelerine yeni güvenlik şartı planı",
+        "summary": "Finans otoritesi, 2027'nin ikinci yarısından itibaren listeleme incelemelerinde yapay zeka ve kuantum bilgisayar kaynaklı tehditlere hazırlığı da dikkate almayı planlıyor.",
         "source": {
-          "url": "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/",
-          "title": "Trump will not sign China AI chip bill but will let it become law",
-          "publisher": "The Spokesman-Review"
+          "url": "https://en.bloomingbit.io/feed/news/127476",
+          "title": "South Korea to Add Quantum-Hacking Resilience to Crypto Listing Reviews, Pursue Legislation",
+          "publisher": "Bloomingbit"
         }
       }
     ],
     "today": [
       {
-        "timeTr": null,
-        "title": "ABD mal ticareti öncü verisi"
-      },
-      {
-        "timeTr": null,
-        "title": "ABD toptan ve perakende stok verileri"
+        "timeTr": "17:00",
+        "title": "ABD ekim ayı konut fiyat endeksleri (FHFA ve Case-Shiller)"
       }
     ],
     "turkey": {
@@ -123,31 +123,32 @@
       "items": []
     },
     "risks": [
-      "Tatil döneminde düşük hacim oynaklığı artırabilir.",
-      "Çarşamba günkü Fed tutanakları faiz artırımı beklentisini güçlendirebilir.",
-      "Borsalara yönelik art arda gelen saldırılar güveni zedeleyebilir."
+      "ABD-Küba gerilimi ve Orta Doğu kaynaklı jeopolitik belirsizlik",
+      "Yarın TSİ 22:00'de açıklanacak Fed tutanakları öncesinde dalgalanma",
+      "Tatil döneminde düşük işlem hacminin fiyat hareketlerini büyütmesi"
     ]
   },
   "followUps": [
     "Bitcoin yarın sabah 48.000 doların üzerinde mi",
-    "Coinbase kayıp tutarını resmi olarak açıkladı mı",
-    "Fear & Greed endeksi 13'ün üzerine çıktı mı"
+    "Mt. Gox'tan taşınan bitcoinlerin bir borsaya gittiği görüldü mü",
+    "ABD'den Küba'ya yeni bir saldırı ya da Küba'dan karşılık geldi mi",
+    "Fear & Greed endeksi 12'nin üzerine çıktı mı"
   ],
   "sources": [
     {
-      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-      "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
-      "publisher": "The Block"
+      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+      "publisher": "CNBC"
     },
     {
-      "url": "https://cryptonews.net/news/security/33952180/",
-      "title": "Paribu says AI-assisted attackers took about $13.6 million from its hot wallet",
-      "publisher": "Cryptonews.net"
+      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "publisher": "CoinDesk"
     },
     {
-      "url": "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/",
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "publisher": "The Spokesman-Review"
+      "url": "https://en.bloomingbit.io/feed/news/127476",
+      "title": "South Korea to Add Quantum-Hacking Resilience to Crypto Listing Reviews, Pursue Legislation",
+      "publisher": "Bloomingbit"
     }
   ],
   "assets": {
