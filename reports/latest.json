@@ -1,121 +1,121 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-29",
+  "id": "2026-12-30",
   "language": "tr",
-  "title": "29 Aralık 2026, Salı",
-  "publishedAt": "2026-12-29T07:49:18+03:00",
-  "updatedAt": "2026-12-29T07:49:18+03:00",
+  "title": "30 Aralık 2026, Çarşamba",
+  "publishedAt": "2026-12-30T07:49:18+03:00",
+  "updatedAt": "2026-12-30T07:49:18+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-29T07:48:00+03:00",
+    "asOf": "2026-12-30T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 49206,
-        "change24h": 1.8872998435998272
+        "priceUsd": 47898,
+        "change24h": -2.625248235247507
       },
       "ETH": {
-        "priceUsd": 1582.2,
-        "change24h": 1.7280908127641468
+        "priceUsd": 1542.4,
+        "change24h": -2.4795315077005124
       },
       "SOL": {
-        "priceUsd": 60.22,
-        "change24h": 1.96289385041427
+        "priceUsd": 59.04,
+        "change24h": -1.9286013729484388
       },
       "BNB": {
-        "priceUsd": 463.46,
-        "change24h": 1.0930794025425807
+        "priceUsd": 455.16,
+        "change24h": -1.7510992435780879
       },
       "XRP": {
-        "priceUsd": 0.772419,
-        "change24h": -0.7985533051575135
+        "priceUsd": 0.747613,
+        "change24h": -3.181924017222235
       }
     },
-    "btcDominance": 54.465251744715545,
-    "ethDominance": 10.64651468454156,
-    "totalMarketCapUsd": 1816103029945.7937,
-    "volume24hUsd": 53440324384.89923,
+    "btcDominance": 54.10768394347698,
+    "ethDominance": 10.584722847063617,
+    "totalMarketCapUsd": 1779859443298.6519,
+    "volume24hUsd": 50597076450.91226,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 12,
+      "value": 10,
       "label": "Aşırı Korku",
-      "previousValue": 13,
-      "weekAgoValue": 12
+      "previousValue": 12,
+      "weekAgoValue": 10
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "Pazartesi günü ABD'nin Küba'ya saldırısı ve Mt. Gox'un büyük Bitcoin transferiyle gerileyen fiyatlar sonradan toparlandı. Toparlanmanın belirgin tek sebebi yok, tatil döneminde işlemlerin azalması oynaklığı artırıyor.",
+    "why": "ABD tahvil faizlerindeki yükseliş ve 2027 için yeni faiz artışı beklentisi riskli varlıklardan uzaklaştırdı. Küba saldırısı sonrası jeopolitik belirsizlik de tedirginliği artırıyor.",
     "criticalEvents": [
       {
-        "timeTr": "17:00",
-        "title": "ABD konut fiyat endeksleri"
+        "timeTr": "22:00",
+        "title": "Fed toplantı tutanakları"
       },
       {
         "timeTr": null,
-        "title": "ABD-Küba geriliminde yeni adımlar"
-      },
-      {
-        "timeTr": null,
-        "title": "Mt. Gox cüzdan hareketleri"
+        "title": "ABD-Küba gerginliğinde yeni açıklamalar"
       }
     ],
-    "mainRisk": "Küba geriliminin büyümesi veya taşınan Mt. Gox bitcoinlerinin satışa yönelmesi, zayıf tatil piyasasında sert düşüş getirebilir."
+    "mainRisk": "Fed tutanakları yeni faiz artışlarına işaret ederse, yıl sonunun düşük işlem hacminde satışlar sertleşebilir."
   },
   "sections": {
     "yesterday": [
       {
         "item": "Bitcoin yarın sabah 48.000 doların üzerinde mi",
-        "outcome": "Evet, bu sabah 49.206 dolar. Gün içinde 48.000 doların altını gördükten sonra toparlandı."
+        "outcome": "Hayır, Bitcoin bu sabah 48.000 doların hemen altında."
       },
       {
-        "item": "Coinbase kayıp tutarını resmi olarak açıkladı mı",
-        "outcome": "Hayır. Şirket yalnız kendi kasasından küçük bir miktar alındığını söyledi. Yaklaşık 86 milyon dolarlık rakam zincir analistlerinin tahmini."
+        "item": "Mt. Gox'tan taşınan bitcoinlerin bir borsaya gittiği görüldü mü",
+        "outcome": "Hayır, incelenen haberlerde borsaya aktarım ya da satış görülmedi."
       },
       {
-        "item": "Fear & Greed endeksi 13'ün üzerine çıktı mı",
-        "outcome": "Hayır, endeks 13'ten 12'ye indi ve aşırı korku bölgesinde kaldı."
+        "item": "ABD'den Küba'ya yeni bir saldırı ya da Küba'dan karşılık geldi mi",
+        "outcome": "Hayır, yeni saldırı ya da askeri karşılık haberi yok. Küba ordusunun savaşa hazır olduğunu açıkladı."
+      },
+      {
+        "item": "Fear & Greed endeksi 12'nin üzerine çıktı mı",
+        "outcome": "Hayır, endeks 12'den 10'a geriledi ve aşırı korku bölgesinde kaldı."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "ABD, Küba'daki askeri tesisleri vurdu",
-        "summary": "ABD uçakları Havana'daki askeri tesisleri bombaladı ve piyasalarda tedirginlik yarattı. Petrol ise kısa süreli sıçramanın ardından günü düşüşle kapattı.",
+        "title": "Tahvil faizleri yükseldi, Bitcoin 48.000 doların altını gördü",
+        "summary": "ABD 10 yıllık tahvil faizi 2027'de ek sıkılaşma beklentisiyle yüzde 5,1'e yaklaştı. Pazartesi günkü Bitcoin ETF girişleri satış baskısını dengelemeye yetmedi.",
         "source": {
-          "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
-          "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
-          "publisher": "CNBC"
+          "url": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405",
+          "title": "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite",
+          "publisher": "Economies.com"
         }
       },
       {
         "importance": "onemli",
-        "title": "Mt. Gox 34.358 Bitcoin taşıdı",
-        "summary": "İflas eden borsaya ait cüzdanlardan yaklaşık 1,66 milyar dolarlık Bitcoin yeni adreslere aktarıldı. Amaç açıklanmadı, transfer satış yapıldığı anlamına gelmiyor.",
+        "title": "Küba saldırısı BM'de tartışıldı, ABD eleştiri aldı",
+        "summary": "Güvenlik Konseyi'nde Fransa ve Danimarka saldırının uluslararası hukuku ihlal ettiğini söyledi, İngiltere de destek vermedi. Gerginliğin sürmesi piyasalar için belirsizlik kaynağı.",
         "source": {
-          "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-          "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-          "publisher": "CoinDesk"
+          "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
+          "title": "US and Cuba clash at UN Security Council as Britain says it 'can't support' Havana strike",
+          "publisher": "ABC News"
         }
       },
       {
-        "importance": "bilgi",
-        "title": "Güney Kore'den kripto listelemelerine yeni güvenlik şartı planı",
-        "summary": "Finans otoritesi, 2027'nin ikinci yarısından itibaren listeleme incelemelerinde yapay zeka ve kuantum bilgisayar kaynaklı tehditlere hazırlığı da dikkate almayı planlıyor.",
+        "importance": "onemli",
+        "title": "Mahkeme, tek hisseye dayalı vadesiz sözleşme onayını durdurdu",
+        "summary": "New York'ta bir federal yargıç, CFTC'nin Kalshi, Coinbase ve Bitnomial'a verdiği onayı askıya aldı. Karar kripto borsalarının yeni ürün planlarını etkiliyor, CFTC temyize gideceğini açıkladı.",
         "source": {
-          "url": "https://en.bloomingbit.io/feed/news/127476",
-          "title": "South Korea to Add Quantum-Hacking Resilience to Crypto Listing Reviews, Pursue Legislation",
-          "publisher": "Bloomingbit"
+          "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+          "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency 'acted unlawfully'",
+          "publisher": "The Block"
         }
       }
     ],
     "today": [
       {
-        "timeTr": "17:00",
-        "title": "ABD ekim ayı konut fiyat endeksleri (FHFA ve Case-Shiller)"
+        "timeTr": "22:00",
+        "title": "Fed'in 8-9 Aralık toplantısının tutanakları yayımlanacak"
       }
     ],
     "turkey": {
@@ -123,32 +123,32 @@
       "items": []
     },
     "risks": [
-      "ABD-Küba gerilimi ve Orta Doğu kaynaklı jeopolitik belirsizlik",
-      "Yarın TSİ 22:00'de açıklanacak Fed tutanakları öncesinde dalgalanma",
-      "Tatil döneminde düşük işlem hacminin fiyat hareketlerini büyütmesi"
+      "Fed tutanaklarından sert faiz mesajı çıkması",
+      "ABD-Küba gerginliğinin tırmanması",
+      "Yıl sonunda düşük işlem hacmi nedeniyle sert fiyat hareketleri"
     ]
   },
   "followUps": [
     "Bitcoin yarın sabah 48.000 doların üzerinde mi",
-    "Mt. Gox'tan taşınan bitcoinlerin bir borsaya gittiği görüldü mü",
+    "Fed tutanaklarında 2027 için yeni faiz artışı sinyali çıktı mı",
     "ABD'den Küba'ya yeni bir saldırı ya da Küba'dan karşılık geldi mi",
-    "Fear & Greed endeksi 12'nin üzerine çıktı mı"
+    "Fear & Greed endeksi 10'un üzerine çıktı mı"
   ],
   "sources": [
     {
-      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
-      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
-      "publisher": "CNBC"
+      "url": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405",
+      "title": "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite",
+      "publisher": "Economies.com"
     },
     {
-      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-      "publisher": "CoinDesk"
+      "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
+      "title": "US and Cuba clash at UN Security Council as Britain says it 'can't support' Havana strike",
+      "publisher": "ABC News"
     },
     {
-      "url": "https://en.bloomingbit.io/feed/news/127476",
-      "title": "South Korea to Add Quantum-Hacking Resilience to Crypto Listing Reviews, Pursue Legislation",
-      "publisher": "Bloomingbit"
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency 'acted unlawfully'",
+      "publisher": "The Block"
     }
   ],
   "assets": {
