@@ -1,121 +1,129 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-30",
+  "id": "2026-12-31",
   "language": "tr",
-  "title": "30 Aralık 2026, Çarşamba",
-  "publishedAt": "2026-12-30T07:49:18+03:00",
-  "updatedAt": "2026-12-30T07:49:18+03:00",
+  "title": "31 Aralık 2026, Perşembe",
+  "publishedAt": "2026-12-31T07:50:21+03:00",
+  "updatedAt": "2026-12-31T07:50:21+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-30T07:48:00+03:00",
+    "asOf": "2026-12-31T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 47898,
-        "change24h": -2.625248235247507
+        "priceUsd": 51232,
+        "change24h": 6.9595428415212695
       },
       "ETH": {
-        "priceUsd": 1542.4,
-        "change24h": -2.4795315077005124
+        "priceUsd": 1645.46,
+        "change24h": 6.704718713800778
       },
       "SOL": {
-        "priceUsd": 59.04,
-        "change24h": -1.9286013729484388
+        "priceUsd": 61.18,
+        "change24h": 3.6293935267930433
       },
       "BNB": {
-        "priceUsd": 455.16,
-        "change24h": -1.7510992435780879
+        "priceUsd": 476.35,
+        "change24h": 4.660680125875165
       },
       "XRP": {
-        "priceUsd": 0.747613,
-        "change24h": -3.181924017222235
+        "priceUsd": 0.76845,
+        "change24h": 2.796385439475062
       }
     },
-    "btcDominance": 54.10768394347698,
-    "ethDominance": 10.584722847063617,
-    "totalMarketCapUsd": 1779859443298.6519,
-    "volume24hUsd": 50597076450.91226,
+    "btcDominance": 54.957313245344075,
+    "ethDominance": 10.737361535519433,
+    "totalMarketCapUsd": 1871799977118.1318,
+    "volume24hUsd": 73791640591.42987,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 10,
+      "value": 19,
       "label": "Aşırı Korku",
-      "previousValue": 12,
-      "weekAgoValue": 10
+      "previousValue": 10,
+      "weekAgoValue": 13
     }
   },
   "brief": {
     "mood": "Temkinli",
-    "why": "ABD tahvil faizlerindeki yükseliş ve 2027 için yeni faiz artışı beklentisi riskli varlıklardan uzaklaştırdı. Küba saldırısı sonrası jeopolitik belirsizlik de tedirginliği artırıyor.",
+    "why": "Geliştiricilerin kuantum güvenliği tartışmasında uzlaşıya yönelik adım atması alımları destekledi. Düşüş bekleyen pozisyonların zorla kapanması da Fed'in şahin tutanaklarına rağmen yükselişi büyüttü.",
     "criticalEvents": [
       {
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları"
+      },
+      {
         "timeTr": "22:00",
-        "title": "Fed toplantı tutanakları"
+        "title": "ABD tahvil piyasasında erken kapanış"
       },
       {
         "timeTr": null,
-        "title": "ABD-Küba gerginliğinde yeni açıklamalar"
+        "title": "ABD-Küba geriliminde yeni adımlar"
       }
     ],
-    "mainRisk": "Fed tutanakları yeni faiz artışlarına işaret ederse, yıl sonunun düşük işlem hacminde satışlar sertleşebilir."
+    "mainRisk": "Yıl sonu tatilindeki zayıf işlem hacmi, sert yükselişin aynı hızla geri verilmesine yol açabilir."
   },
   "sections": {
     "yesterday": [
       {
         "item": "Bitcoin yarın sabah 48.000 doların üzerinde mi",
-        "outcome": "Hayır, Bitcoin bu sabah 48.000 doların hemen altında."
+        "outcome": "Evet, üzerinde: Bitcoin bu sabah 51.232 dolarda."
       },
       {
-        "item": "Mt. Gox'tan taşınan bitcoinlerin bir borsaya gittiği görüldü mü",
-        "outcome": "Hayır, incelenen haberlerde borsaya aktarım ya da satış görülmedi."
+        "item": "Fed tutanaklarında 2027 için yeni faiz artışı sinyali çıktı mı",
+        "outcome": "Evet, çıktı: Neredeyse tüm üyeler yeni faiz artışlarının büyük olasılıkla uygun olacağını düşünüyor."
       },
       {
         "item": "ABD'den Küba'ya yeni bir saldırı ya da Küba'dan karşılık geldi mi",
-        "outcome": "Hayır, yeni saldırı ya da askeri karşılık haberi yok. Küba ordusunun savaşa hazır olduğunu açıkladı."
+        "outcome": "Yeni bir ABD saldırısı ya da Küba'dan askeri karşılık bildirilmedi. Küba'nın tepkisi diplomatik adımlar ve sert açıklamalarla sınırlı kaldı."
       },
       {
-        "item": "Fear & Greed endeksi 12'nin üzerine çıktı mı",
-        "outcome": "Hayır, endeks 12'den 10'a geriledi ve aşırı korku bölgesinde kaldı."
+        "item": "Fear & Greed endeksi 10'un üzerine çıktı mı",
+        "outcome": "Evet, çıktı: Endeks 10'dan 19'a yükseldi ama hâlâ aşırı korku bölgesinde."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Tahvil faizleri yükseldi, Bitcoin 48.000 doların altını gördü",
-        "summary": "ABD 10 yıllık tahvil faizi 2027'de ek sıkılaşma beklentisiyle yüzde 5,1'e yaklaştı. Pazartesi günkü Bitcoin ETF girişleri satış baskısını dengelemeye yetmedi.",
+        "title": "Bitcoin 51.000 doları aştı, açığa satışlar tasfiye oldu",
+        "summary": "Kuantum güvenliği tartışmasında bir geliştirici ekibi uzlaşı önerisi sundu ve Bitcoin 26 günün zirvesini gördü. Bitcoin'de yaklaşık 426 milyon dolarlık tasfiyenin yüzde 82'si düşüş bekleyen pozisyonlardı.",
         "source": {
-          "url": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405",
-          "title": "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite",
-          "publisher": "Economies.com"
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-26-day-high-031703207.html",
+          "title": "Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security",
+          "publisher": "Stocktwits / Yahoo Finance"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "Fed tutanakları yeni faiz artışlarına işaret etti",
+        "summary": "Üyelerin neredeyse tamamı yeni artışların büyük olasılıkla gerekeceğini düşünüyor, çoğu enflasyondaki iyileşmenin durduğu görüşünde. Yüksek faiz beklentisi riskli varlıklar üzerinde baskı yaratabilir.",
+        "source": {
+          "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html",
+          "title": "Fed minutes signal more rate hikes ahead in 2027",
+          "publisher": "Proactive / Yahoo Finance"
         }
       },
       {
         "importance": "onemli",
-        "title": "Küba saldırısı BM'de tartışıldı, ABD eleştiri aldı",
-        "summary": "Güvenlik Konseyi'nde Fransa ve Danimarka saldırının uluslararası hukuku ihlal ettiğini söyledi, İngiltere de destek vermedi. Gerginliğin sürmesi piyasalar için belirsizlik kaynağı.",
+        "title": "ABD kurumlarından şifreleme uyarısı",
+        "summary": "Aralarında NSA ve NIST'in de olduğu beş kurum, yapay zeka laboratuvarlarının matematik bulguları nedeniyle bazı şifreleme yöntemlerinden daha hızlı çıkılmasını istedi. Açıklamalarda kullanımdaki bir sisteme saldırı bildirilmedi.",
         "source": {
-          "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
-          "title": "US and Cuba clash at UN Security Council as Britain says it 'can't support' Havana strike",
-          "publisher": "ABC News"
-        }
-      },
-      {
-        "importance": "onemli",
-        "title": "Mahkeme, tek hisseye dayalı vadesiz sözleşme onayını durdurdu",
-        "summary": "New York'ta bir federal yargıç, CFTC'nin Kalshi, Coinbase ve Bitnomial'a verdiği onayı askıya aldı. Karar kripto borsalarının yeni ürün planlarını etkiliyor, CFTC temyize gideceğini açıkladı.",
-        "source": {
-          "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-          "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency 'acted unlawfully'",
-          "publisher": "The Block"
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+          "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+          "publisher": "The Hacker News"
         }
       }
     ],
     "today": [
       {
+        "timeTr": "16:30",
+        "title": "ABD haftalık işsizlik başvuruları açıklanacak"
+      },
+      {
         "timeTr": "22:00",
-        "title": "Fed'in 8-9 Aralık toplantısının tutanakları yayımlanacak"
+        "title": "ABD tahvil piyasası yılbaşı öncesi erken kapanacak"
       }
     ],
     "turkey": {
@@ -123,32 +131,32 @@
       "items": []
     },
     "risks": [
-      "Fed tutanaklarından sert faiz mesajı çıkması",
-      "ABD-Küba gerginliğinin tırmanması",
-      "Yıl sonunda düşük işlem hacmi nedeniyle sert fiyat hareketleri"
+      "Tatil haftasındaki düşük hacim fiyat hareketlerini sertleştirebilir.",
+      "Fed'in faiz artışlarını sürdürme eğilimi yükselişi sınırlayabilir.",
+      "ABD-Küba gerilimi tırmanırsa riskten kaçış artabilir."
     ]
   },
   "followUps": [
-    "Bitcoin yarın sabah 48.000 doların üzerinde mi",
-    "Fed tutanaklarında 2027 için yeni faiz artışı sinyali çıktı mı",
-    "ABD'den Küba'ya yeni bir saldırı ya da Küba'dan karşılık geldi mi",
-    "Fear & Greed endeksi 10'un üzerine çıktı mı"
+    "Bitcoin yarın sabah 50.000 doların üzerinde mi",
+    "Fear & Greed endeksi 19'un üzerine çıktı mı",
+    "ABD haftalık işsizlik başvuruları önceki 181 bin seviyesini aştı mı",
+    "ABD-Küba hattında yeni bir saldırı ya da askeri karşılık oldu mu"
   ],
   "sources": [
     {
-      "url": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405",
-      "title": "Bitcoin falls below $48,000 amid rising Treasury yields and declining risk appetite",
-      "publisher": "Economies.com"
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-26-day-high-031703207.html",
+      "title": "Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security",
+      "publisher": "Stocktwits / Yahoo Finance"
     },
     {
-      "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
-      "title": "US and Cuba clash at UN Security Council as Britain says it 'can't support' Havana strike",
-      "publisher": "ABC News"
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html",
+      "title": "Fed minutes signal more rate hikes ahead in 2027",
+      "publisher": "Proactive / Yahoo Finance"
     },
     {
-      "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency 'acted unlawfully'",
-      "publisher": "The Block"
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "publisher": "The Hacker News"
     }
   ],
   "assets": {
