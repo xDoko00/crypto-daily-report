@@ -1,162 +1,181 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-31",
+  "id": "2027-01-01",
   "language": "tr",
-  "title": "31 Aralık 2026, Perşembe",
-  "publishedAt": "2026-12-31T07:50:21+03:00",
-  "updatedAt": "2026-12-31T07:50:21+03:00",
+  "title": "1 Ocak 2027, Cuma",
+  "publishedAt": "2027-01-01T07:51:58+03:00",
+  "updatedAt": "2027-01-01T07:51:58+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2026-12-31T07:48:00+03:00",
+    "asOf": "2027-01-01T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 51232,
-        "change24h": 6.9595428415212695
+        "priceUsd": 49094,
+        "change24h": -4.157895288577262
       },
       "ETH": {
-        "priceUsd": 1645.46,
-        "change24h": 6.704718713800778
+        "priceUsd": 1587.58,
+        "change24h": -3.506188428682843
       },
       "SOL": {
-        "priceUsd": 61.18,
-        "change24h": 3.6293935267930433
+        "priceUsd": 59.82,
+        "change24h": -2.251685412279159
       },
       "BNB": {
-        "priceUsd": 476.35,
-        "change24h": 4.660680125875165
+        "priceUsd": 463.69,
+        "change24h": -2.6622153473053145
       },
       "XRP": {
-        "priceUsd": 0.76845,
-        "change24h": 2.796385439475062
+        "priceUsd": 0.738976,
+        "change24h": -3.8245085005148844
       }
     },
-    "btcDominance": 54.957313245344075,
-    "ethDominance": 10.737361535519433,
-    "totalMarketCapUsd": 1871799977118.1318,
-    "volume24hUsd": 73791640591.42987,
+    "btcDominance": 54.40186736735666,
+    "ethDominance": 10.695374490968497,
+    "totalMarketCapUsd": 1813777118485.8606,
+    "volume24hUsd": 60089611340.80469,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
       "value": 19,
       "label": "Aşırı Korku",
-      "previousValue": 10,
-      "weekAgoValue": 13
+      "previousValue": 19,
+      "weekAgoValue": 15
     }
   },
   "brief": {
-    "mood": "Temkinli",
-    "why": "Geliştiricilerin kuantum güvenliği tartışmasında uzlaşıya yönelik adım atması alımları destekledi. Düşüş bekleyen pozisyonların zorla kapanması da Fed'in şahin tutanaklarına rağmen yükselişi büyüttü.",
+    "mood": "Riskli",
+    "why": "ABD'nin İran'a yeni saldırıları değerlendirdiği haberi petrolü sert yükseltti, enflasyon ve faiz artışı endişesi büyüdü. ABD tahvil faizleri çıkarken hisselerle birlikte kripto da baskı altında kaldı.",
     "criticalEvents": [
       {
-        "timeTr": "16:30",
-        "title": "ABD haftalık işsizlik başvuruları"
-      },
-      {
-        "timeTr": "22:00",
-        "title": "ABD tahvil piyasasında erken kapanış"
+        "timeTr": null,
+        "title": "ABD ve Türkiye piyasaları yılbaşı tatilinde"
       },
       {
         "timeTr": null,
-        "title": "ABD-Küba geriliminde yeni adımlar"
+        "title": "SPK'nın 2027 kripto tutarları yürürlükte"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD'nin İran kararı bekleniyor"
       }
     ],
-    "mainRisk": "Yıl sonu tatilindeki zayıf işlem hacmi, sert yükselişin aynı hızla geri verilmesine yol açabilir."
+    "mainRisk": "ABD-İran geriliminin tırmanması, tatil nedeniyle zayıf işlem ortamında sert fiyat hareketlerine yol açabilir."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Bitcoin yarın sabah 48.000 doların üzerinde mi",
-        "outcome": "Evet, üzerinde: Bitcoin bu sabah 51.232 dolarda."
+        "item": "Bitcoin yarın sabah 50.000 doların üzerinde mi",
+        "outcome": "Hayır. Bitcoin 49.094 dolarda, 50.000 doların altında."
       },
       {
-        "item": "Fed tutanaklarında 2027 için yeni faiz artışı sinyali çıktı mı",
-        "outcome": "Evet, çıktı: Neredeyse tüm üyeler yeni faiz artışlarının büyük olasılıkla uygun olacağını düşünüyor."
+        "item": "Fear & Greed endeksi 19'un üzerine çıktı mı",
+        "outcome": "Hayır. Endeks 19'da kaldı ve aşırı korku bölgesinde."
       },
       {
-        "item": "ABD'den Küba'ya yeni bir saldırı ya da Küba'dan karşılık geldi mi",
-        "outcome": "Yeni bir ABD saldırısı ya da Küba'dan askeri karşılık bildirilmedi. Küba'nın tepkisi diplomatik adımlar ve sert açıklamalarla sınırlı kaldı."
+        "item": "ABD haftalık işsizlik başvuruları önceki 181 bin seviyesini aştı mı",
+        "outcome": "Evet. Başvurular 188 bine çıktı, önceki hafta 182 bine revize edildi. Beklenti 190 bindi."
       },
       {
-        "item": "Fear & Greed endeksi 10'un üzerine çıktı mı",
-        "outcome": "Evet, çıktı: Endeks 10'dan 19'a yükseldi ama hâlâ aşırı korku bölgesinde."
+        "item": "ABD-Küba hattında yeni bir saldırı ya da askeri karşılık oldu mu",
+        "outcome": "Ulaşılan haberlerde yeni bir saldırı ya da askeri karşılık yok. Gerilim ise sürüyor."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "Bitcoin 51.000 doları aştı, açığa satışlar tasfiye oldu",
-        "summary": "Kuantum güvenliği tartışmasında bir geliştirici ekibi uzlaşı önerisi sundu ve Bitcoin 26 günün zirvesini gördü. Bitcoin'de yaklaşık 426 milyon dolarlık tasfiyenin yüzde 82'si düşüş bekleyen pozisyonlardı.",
+        "title": "İran endişesiyle petrol yüzde 7 sıçradı",
+        "summary": "ABD yönetiminin İran'a büyük çaplı yeni saldırıları değerlendirdiği haberi Brent petrolü 90,33 dolara taşıdı. Pahalı petrol enflasyon endişesini artırarak riskli varlıkları baskılıyor.",
         "source": {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-26-day-high-031703207.html",
-          "title": "Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security",
-          "publisher": "Stocktwits / Yahoo Finance"
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+          "publisher": "CNBC"
         }
       },
       {
         "importance": "kritik",
-        "title": "Fed tutanakları yeni faiz artışlarına işaret etti",
-        "summary": "Üyelerin neredeyse tamamı yeni artışların büyük olasılıkla gerekeceğini düşünüyor, çoğu enflasyondaki iyileşmenin durduğu görüşünde. Yüksek faiz beklentisi riskli varlıklar üzerinde baskı yaratabilir.",
+        "title": "ABD tahvil faizi yükseldi, borsalar yılı düşüşle kapattı",
+        "summary": "ABD 10 yıllık tahvil faizi yüzde 5,21'e çıktı, S&P 500 yüzde 0,9 geriledi. Fed'in aralık tutanakları, yetkililerin neredeyse tamamının 2027'de yeni faiz artışı beklediğine işaret ediyor.",
         "source": {
-          "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html",
-          "title": "Fed minutes signal more rate hikes ahead in 2027",
-          "publisher": "Proactive / Yahoo Finance"
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/",
+          "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+          "publisher": "Pittsburgh Post-Gazette"
         }
       },
       {
         "importance": "onemli",
-        "title": "ABD kurumlarından şifreleme uyarısı",
-        "summary": "Aralarında NSA ve NIST'in de olduğu beş kurum, yapay zeka laboratuvarlarının matematik bulguları nedeniyle bazı şifreleme yöntemlerinden daha hızlı çıkılmasını istedi. Açıklamalarda kullanımdaki bir sisteme saldırı bildirilmedi.",
+        "title": "ABD'de işsizlik başvuruları 188 bine çıktı",
+        "summary": "Haftalık başvurular 6 bin arttı ama beklentinin altında kaldı. Bazı eyaletlerdeki siber saldırı kaynaklı sistem kesintileri son verilerin güvenilirliğini azaltıyor.",
         "source": {
-          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-          "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-          "publisher": "The Hacker News"
+          "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
+          "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+          "publisher": "Reuters"
         }
       }
     ],
     "today": [
       {
-        "timeTr": "16:30",
-        "title": "ABD haftalık işsizlik başvuruları açıklanacak"
+        "timeTr": null,
+        "title": "Yılbaşı tatili: ABD ve Türkiye piyasaları kapalı, işlem hacmi zayıf kalabilir"
       },
       {
-        "timeTr": "22:00",
-        "title": "ABD tahvil piyasası yılbaşı öncesi erken kapanacak"
+        "timeTr": null,
+        "title": "ABD'den İran'a ilişkin olası açıklamalar"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD-Küba hattındaki gelişmeler"
       }
     ],
     "turkey": {
-      "hasNews": false,
-      "items": []
+      "hasNews": true,
+      "items": [
+        {
+          "title": "SPK kripto için 2027 tutarlarını belirledi",
+          "summary": "Kripto platformlarında asgari kuruluş sermayesi 320 milyon TL, saklama kuruluşlarında 800 milyon TL oldu. Tam otomatik onaylanabilecek müşteri transferinde üst sınır 1,5 milyon TL.",
+          "source": {
+            "url": "https://www.cumhuriyet.com.tr/siyaset/spk-2027-yilinda-uygulanacak-yeni-mali-sinirlari-belirledi-2569701",
+            "title": "SPK, 2027 yılında uygulanacak yeni mali sınırları belirledi",
+            "publisher": "Cumhuriyet"
+          }
+        }
+      ]
     },
     "risks": [
-      "Tatil haftasındaki düşük hacim fiyat hareketlerini sertleştirebilir.",
-      "Fed'in faiz artışlarını sürdürme eğilimi yükselişi sınırlayabilir.",
-      "ABD-Küba gerilimi tırmanırsa riskten kaçış artabilir."
+      "İran'a yönelik olası bir saldırı petrolü ve enflasyon endişesini daha da artırabilir.",
+      "Fed'in faiz artışlarını sürdüreceği beklentisi riskli varlıklar üzerinde baskı yaratabilir.",
+      "Tatil döneminde zayıf likidite fiyat dalgalanmalarını büyütebilir."
     ]
   },
   "followUps": [
-    "Bitcoin yarın sabah 50.000 doların üzerinde mi",
+    "Bitcoin yarın sabah 49.000 doların üzerinde mi",
     "Fear & Greed endeksi 19'un üzerine çıktı mı",
-    "ABD haftalık işsizlik başvuruları önceki 181 bin seviyesini aştı mı",
+    "ABD, İran'a yönelik saldırı kararı açıkladı mı",
     "ABD-Küba hattında yeni bir saldırı ya da askeri karşılık oldu mu"
   ],
   "sources": [
     {
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-26-day-high-031703207.html",
-      "title": "Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security",
-      "publisher": "Stocktwits / Yahoo Finance"
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "publisher": "CNBC"
     },
     {
-      "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html",
-      "title": "Fed minutes signal more rate hikes ahead in 2027",
-      "publisher": "Proactive / Yahoo Finance"
+      "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/",
+      "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+      "publisher": "Pittsburgh Post-Gazette"
     },
     {
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "publisher": "The Hacker News"
+      "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
+      "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+      "publisher": "Reuters"
+    },
+    {
+      "url": "https://www.cumhuriyet.com.tr/siyaset/spk-2027-yilinda-uygulanacak-yeni-mali-sinirlari-belirledi-2569701",
+      "title": "SPK, 2027 yılında uygulanacak yeni mali sınırları belirledi",
+      "publisher": "Cumhuriyet"
     }
   ],
   "assets": {

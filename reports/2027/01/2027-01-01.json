@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "2027-01-01",
+  "language": "tr",
+  "title": "1 Ocak 2027, Cuma",
+  "publishedAt": "2027-01-01T07:51:58+03:00",
+  "updatedAt": "2027-01-01T07:51:58+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2027-01-01T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 49094,
+        "change24h": -4.157895288577262
+      },
+      "ETH": {
+        "priceUsd": 1587.58,
+        "change24h": -3.506188428682843
+      },
+      "SOL": {
+        "priceUsd": 59.82,
+        "change24h": -2.251685412279159
+      },
+      "BNB": {
+        "priceUsd": 463.69,
+        "change24h": -2.6622153473053145
+      },
+      "XRP": {
+        "priceUsd": 0.738976,
+        "change24h": -3.8245085005148844
+      }
+    },
+    "btcDominance": 54.40186736735666,
+    "ethDominance": 10.695374490968497,
+    "totalMarketCapUsd": 1813777118485.8606,
+    "volume24hUsd": 60089611340.80469,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 19,
+      "label": "Aşırı Korku",
+      "previousValue": 19,
+      "weekAgoValue": 15
+    }
+  },
+  "brief": {
+    "mood": "Riskli",
+    "why": "ABD'nin İran'a yeni saldırıları değerlendirdiği haberi petrolü sert yükseltti, enflasyon ve faiz artışı endişesi büyüdü. ABD tahvil faizleri çıkarken hisselerle birlikte kripto da baskı altında kaldı.",
+    "criticalEvents": [
+      {
+        "timeTr": null,
+        "title": "ABD ve Türkiye piyasaları yılbaşı tatilinde"
+      },
+      {
+        "timeTr": null,
+        "title": "SPK'nın 2027 kripto tutarları yürürlükte"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD'nin İran kararı bekleniyor"
+      }
+    ],
+    "mainRisk": "ABD-İran geriliminin tırmanması, tatil nedeniyle zayıf işlem ortamında sert fiyat hareketlerine yol açabilir."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin yarın sabah 50.000 doların üzerinde mi",
+        "outcome": "Hayır. Bitcoin 49.094 dolarda, 50.000 doların altında."
+      },
+      {
+        "item": "Fear & Greed endeksi 19'un üzerine çıktı mı",
+        "outcome": "Hayır. Endeks 19'da kaldı ve aşırı korku bölgesinde."
+      },
+      {
+        "item": "ABD haftalık işsizlik başvuruları önceki 181 bin seviyesini aştı mı",
+        "outcome": "Evet. Başvurular 188 bine çıktı, önceki hafta 182 bine revize edildi. Beklenti 190 bindi."
+      },
+      {
+        "item": "ABD-Küba hattında yeni bir saldırı ya da askeri karşılık oldu mu",
+        "outcome": "Ulaşılan haberlerde yeni bir saldırı ya da askeri karşılık yok. Gerilim ise sürüyor."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "İran endişesiyle petrol yüzde 7 sıçradı",
+        "summary": "ABD yönetiminin İran'a büyük çaplı yeni saldırıları değerlendirdiği haberi Brent petrolü 90,33 dolara taşıdı. Pahalı petrol enflasyon endişesini artırarak riskli varlıkları baskılıyor.",
+        "source": {
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+          "publisher": "CNBC"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "ABD tahvil faizi yükseldi, borsalar yılı düşüşle kapattı",
+        "summary": "ABD 10 yıllık tahvil faizi yüzde 5,21'e çıktı, S&P 500 yüzde 0,9 geriledi. Fed'in aralık tutanakları, yetkililerin neredeyse tamamının 2027'de yeni faiz artışı beklediğine işaret ediyor.",
+        "source": {
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/",
+          "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+          "publisher": "Pittsburgh Post-Gazette"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "ABD'de işsizlik başvuruları 188 bine çıktı",
+        "summary": "Haftalık başvurular 6 bin arttı ama beklentinin altında kaldı. Bazı eyaletlerdeki siber saldırı kaynaklı sistem kesintileri son verilerin güvenilirliğini azaltıyor.",
+        "source": {
+          "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
+          "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+          "publisher": "Reuters"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": null,
+        "title": "Yılbaşı tatili: ABD ve Türkiye piyasaları kapalı, işlem hacmi zayıf kalabilir"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD'den İran'a ilişkin olası açıklamalar"
+      },
+      {
+        "timeTr": null,
+        "title": "ABD-Küba hattındaki gelişmeler"
+      }
+    ],
+    "turkey": {
+      "hasNews": true,
+      "items": [
+        {
+          "title": "SPK kripto için 2027 tutarlarını belirledi",
+          "summary": "Kripto platformlarında asgari kuruluş sermayesi 320 milyon TL, saklama kuruluşlarında 800 milyon TL oldu. Tam otomatik onaylanabilecek müşteri transferinde üst sınır 1,5 milyon TL.",
+          "source": {
+            "url": "https://www.cumhuriyet.com.tr/siyaset/spk-2027-yilinda-uygulanacak-yeni-mali-sinirlari-belirledi-2569701",
+            "title": "SPK, 2027 yılında uygulanacak yeni mali sınırları belirledi",
+            "publisher": "Cumhuriyet"
+          }
+        }
+      ]
+    },
+    "risks": [
+      "İran'a yönelik olası bir saldırı petrolü ve enflasyon endişesini daha da artırabilir.",
+      "Fed'in faiz artışlarını sürdüreceği beklentisi riskli varlıklar üzerinde baskı yaratabilir.",
+      "Tatil döneminde zayıf likidite fiyat dalgalanmalarını büyütebilir."
+    ]
+  },
+  "followUps": [
+    "Bitcoin yarın sabah 49.000 doların üzerinde mi",
+    "Fear & Greed endeksi 19'un üzerine çıktı mı",
+    "ABD, İran'a yönelik saldırı kararı açıkladı mı",
+    "ABD-Küba hattında yeni bir saldırı ya da askeri karşılık oldu mu"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "publisher": "CNBC"
+    },
+    {
+      "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/",
+      "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+      "publisher": "Pittsburgh Post-Gazette"
+    },
+    {
+      "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
+      "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+      "publisher": "Reuters"
+    },
+    {
+      "url": "https://www.cumhuriyet.com.tr/siyaset/spk-2027-yilinda-uygulanacak-yeni-mali-sinirlari-belirledi-2569701",
+      "title": "SPK, 2027 yılında uygulanacak yeni mali sınırları belirledi",
+      "publisher": "Cumhuriyet"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
