@@ -1,46 +1,46 @@
 {
   "schemaVersion": 1,
-  "id": "2027-01-01",
+  "id": "2027-01-02",
   "language": "tr",
-  "title": "1 Ocak 2027, Cuma",
-  "publishedAt": "2027-01-01T07:51:58+03:00",
-  "updatedAt": "2027-01-01T07:51:58+03:00",
+  "title": "2 Ocak 2027, Cumartesi",
+  "publishedAt": "2027-01-02T07:49:17+03:00",
+  "updatedAt": "2027-01-02T07:49:17+03:00",
   "status": "published",
   "author": {
     "name": "Doğukan Doğan",
     "url": "https://dogukanlive.com/hakkimda"
   },
   "market": {
-    "asOf": "2027-01-01T07:48:00+03:00",
+    "asOf": "2027-01-02T07:48:00+03:00",
     "coins": {
       "BTC": {
-        "priceUsd": 49094,
-        "change24h": -4.157895288577262
+        "priceUsd": 47005,
+        "change24h": -4.225598056958399
       },
       "ETH": {
-        "priceUsd": 1587.58,
-        "change24h": -3.506188428682843
+        "priceUsd": 1536.0,
+        "change24h": -3.232268390952714
       },
       "SOL": {
-        "priceUsd": 59.82,
-        "change24h": -2.251685412279159
+        "priceUsd": 57.7,
+        "change24h": -3.4889035683973653
       },
       "BNB": {
-        "priceUsd": 463.69,
-        "change24h": -2.6622153473053145
+        "priceUsd": 447.45,
+        "change24h": -3.4451117921592167
       },
       "XRP": {
-        "priceUsd": 0.738976,
-        "change24h": -3.8245085005148844
+        "priceUsd": 0.721041,
+        "change24h": -2.411019446373962
       }
     },
-    "btcDominance": 54.40186736735666,
-    "ethDominance": 10.695374490968497,
-    "totalMarketCapUsd": 1813777118485.8606,
-    "volume24hUsd": 60089611340.80469,
+    "btcDominance": 53.75008425078115,
+    "ethDominance": 10.677270558219805,
+    "totalMarketCapUsd": 1757315337306.7617,
+    "volume24hUsd": 47281798959.657425,
     "dataSource": "CoinGecko + Alternative.me",
     "fearGreed": {
-      "value": 19,
+      "value": 12,
       "label": "Aşırı Korku",
       "previousValue": 19,
       "weekAgoValue": 15
@@ -48,134 +48,129 @@
   },
   "brief": {
     "mood": "Riskli",
-    "why": "ABD'nin İran'a yeni saldırıları değerlendirdiği haberi petrolü sert yükseltti, enflasyon ve faiz artışı endişesi büyüdü. ABD tahvil faizleri çıkarken hisselerle birlikte kripto da baskı altında kaldı.",
+    "why": "ABD ve İsrail'in İran'a yeniden başlattığı saldırılar ve İran'ın misillemesi riskli varlıklardan kaçışı tetikledi. Kaldıraçlı alım pozisyonlarının zorla kapatılması da düşüşü derinleştirdi.",
     "criticalEvents": [
       {
-        "timeTr": null,
-        "title": "ABD ve Türkiye piyasaları yılbaşı tatilinde"
+        "timeTr": "17:00",
+        "title": "Trump'ın İran saldırıları sonrası basın toplantısı"
       },
       {
         "timeTr": null,
-        "title": "SPK'nın 2027 kripto tutarları yürürlükte"
-      },
-      {
-        "timeTr": null,
-        "title": "ABD'nin İran kararı bekleniyor"
+        "title": "İran'ın BM Güvenlik Konseyi'ni acil toplantı çağrısı"
       }
     ],
-    "mainRisk": "ABD-İran geriliminin tırmanması, tatil nedeniyle zayıf işlem ortamında sert fiyat hareketlerine yol açabilir."
+    "mainRisk": "Çatışmanın Körfez'deki enerji tesislerine ve Hürmüz Boğazı'na yayılıp petrol fiyatını daha da yükseltmesi."
   },
   "sections": {
     "yesterday": [
       {
-        "item": "Bitcoin yarın sabah 50.000 doların üzerinde mi",
-        "outcome": "Hayır. Bitcoin 49.094 dolarda, 50.000 doların altında."
+        "item": "Bitcoin yarın sabah 49.000 doların üzerinde mi",
+        "outcome": "Olmadı: Bitcoin İran saldırılarıyla geriledi ve bu sabah yaklaşık 47.000 dolarda."
       },
       {
         "item": "Fear & Greed endeksi 19'un üzerine çıktı mı",
-        "outcome": "Hayır. Endeks 19'da kaldı ve aşırı korku bölgesinde."
+        "outcome": "Olmadı: endeks yükselmek yerine 19'dan 12'ye indi, aşırı korku sürüyor."
       },
       {
-        "item": "ABD haftalık işsizlik başvuruları önceki 181 bin seviyesini aştı mı",
-        "outcome": "Evet. Başvurular 188 bine çıktı, önceki hafta 182 bine revize edildi. Beklenti 190 bindi."
+        "item": "ABD, İran'a yönelik saldırı kararı açıkladı mı",
+        "outcome": "Evet: Trump saldırıları duyurdu, ABD ve İsrail İran'da birçok hedefi vurdu."
       },
       {
         "item": "ABD-Küba hattında yeni bir saldırı ya da askeri karşılık oldu mu",
-        "outcome": "Ulaşılan haberlerde yeni bir saldırı ya da askeri karşılık yok. Gerilim ise sürüyor."
+        "outcome": "Yeni bir saldırı ya da Küba'dan askeri karşılık bildirilmedi. Havana ciddi bir diyaloğa açık olduğunu söylüyor."
       }
     ],
     "agenda": [
       {
         "importance": "kritik",
-        "title": "İran endişesiyle petrol yüzde 7 sıçradı",
-        "summary": "ABD yönetiminin İran'a büyük çaplı yeni saldırıları değerlendirdiği haberi Brent petrolü 90,33 dolara taşıdı. Pahalı petrol enflasyon endişesini artırarak riskli varlıkları baskılıyor.",
+        "title": "ABD ve İsrail İran'a yeniden saldırdı",
+        "summary": "Füze, uçak ve İHA saldırılarında dini lider Mücteba Hamaney'in de hedef alındığı bildirildi, akıbeti net değil. Trump operasyonun henüz bitmediğini söyledi.",
         "source": {
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-          "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-          "publisher": "CNBC"
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+          "publisher": "CBS News"
         }
       },
       {
         "importance": "kritik",
-        "title": "ABD tahvil faizi yükseldi, borsalar yılı düşüşle kapattı",
-        "summary": "ABD 10 yıllık tahvil faizi yüzde 5,21'e çıktı, S&P 500 yüzde 0,9 geriledi. Fed'in aralık tutanakları, yetkililerin neredeyse tamamının 2027'de yeni faiz artışı beklediğine işaret ediyor.",
+        "title": "İran misilleme yaptı, Trump enerji tesisleri için uyardı",
+        "summary": "İran füzeyle karşılık verdi. Trump, bölgedeki enerji tesisleri vurulursa İran'ın enerji altyapısını yok edeceği tehdidinde bulundu; bu, petrol ve enflasyon riskini büyütüyor.",
         "source": {
-          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/",
-          "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-          "publisher": "Pittsburgh Post-Gazette"
+          "url": "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/",
+          "title": "Crypto news: Bitcoin falls below $47,000",
+          "publisher": "CryptoTicker"
         }
       },
       {
         "importance": "onemli",
-        "title": "ABD'de işsizlik başvuruları 188 bine çıktı",
-        "summary": "Haftalık başvurular 6 bin arttı ama beklentinin altında kaldı. Bazı eyaletlerdeki siber saldırı kaynaklı sistem kesintileri son verilerin güvenilirliğini azaltıyor.",
+        "title": "Kriptoda sert tasfiye dalgası",
+        "summary": "Coinglass verisine göre 24 saatte 465 milyon doları aşan pozisyon zorla kapatıldı, bunun yaklaşık 400 milyon doları yükseliş beklentili işlemlerdi.",
         "source": {
-          "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
-          "title": "US weekly jobless claims edge up from cyber-attack induced lows",
-          "publisher": "Reuters"
+          "url": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/",
+          "title": "Bitcoin Sinks to $46.5K as US and Israel Strike Iran",
+          "publisher": "Bitcoin.com News"
         }
       }
     ],
     "today": [
       {
-        "timeTr": null,
-        "title": "Yılbaşı tatili: ABD ve Türkiye piyasaları kapalı, işlem hacmi zayıf kalabilir"
+        "timeTr": "17:00",
+        "title": "Trump'ın Mar-a-Lago'daki basın toplantısı"
       },
       {
         "timeTr": null,
-        "title": "ABD'den İran'a ilişkin olası açıklamalar"
+        "title": "BM Güvenlik Konseyi'nin İran'ın acil toplantı talebine yanıtı"
       },
       {
         "timeTr": null,
-        "title": "ABD-Küba hattındaki gelişmeler"
+        "title": "İran'ın yeni misillemeleri ve Hürmüz Boğazı'ndaki durum"
       }
     ],
     "turkey": {
       "hasNews": true,
       "items": [
         {
-          "title": "SPK kripto için 2027 tutarlarını belirledi",
-          "summary": "Kripto platformlarında asgari kuruluş sermayesi 320 milyon TL, saklama kuruluşlarında 800 milyon TL oldu. Tam otomatik onaylanabilecek müşteri transferinde üst sınır 1,5 milyon TL.",
+          "title": "SPK'nın 2027 kripto tutarları yürürlüğe girdi",
+          "summary": "1 Ocak itibarıyla kripto platformları için asgari kuruluş sermayesi 320 milyon liraya, saklama kuruluşları için 800 milyon liraya yükseldi.",
           "source": {
-            "url": "https://www.cumhuriyet.com.tr/siyaset/spk-2027-yilinda-uygulanacak-yeni-mali-sinirlari-belirledi-2569701",
-            "title": "SPK, 2027 yılında uygulanacak yeni mali sınırları belirledi",
-            "publisher": "Cumhuriyet"
+            "url": "https://www.millinizam.com/ekonomi/spk-2027-kripto-platform-sermaye-320-milyon-lira/54103/",
+            "title": "SPK'nın 2027 kripto sermaye şartı açıklandı",
+            "publisher": "Milli Nizam"
           }
         }
       ]
     },
     "risks": [
-      "İran'a yönelik olası bir saldırı petrolü ve enflasyon endişesini daha da artırabilir.",
-      "Fed'in faiz artışlarını sürdüreceği beklentisi riskli varlıklar üzerinde baskı yaratabilir.",
-      "Tatil döneminde zayıf likidite fiyat dalgalanmalarını büyütebilir."
+      "Yeni saldırı ve misillemeler hafta sonunun sığ piyasasında sert fiyat hareketlerine yol açabilir.",
+      "Petrolde kalıcı yükseliş enflasyon kaygısını artırıp faiz indirimi beklentilerini zayıflatabilir."
     ]
   },
   "followUps": [
-    "Bitcoin yarın sabah 49.000 doların üzerinde mi",
-    "Fear & Greed endeksi 19'un üzerine çıktı mı",
-    "ABD, İran'a yönelik saldırı kararı açıkladı mı",
-    "ABD-Küba hattında yeni bir saldırı ya da askeri karşılık oldu mu"
+    "Bitcoin yarın sabah 47.000 doların üzerinde mi",
+    "İran, Körfez'deki bir enerji tesisini vurdu mu",
+    "Hamaney'in akıbeti resmi olarak netleşti mi",
+    "Fear & Greed endeksi 12'nin üzerine çıktı mı"
   ],
   "sources": [
     {
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "publisher": "CNBC"
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+      "publisher": "CBS News"
     },
     {
-      "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/",
-      "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-      "publisher": "Pittsburgh Post-Gazette"
+      "url": "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/",
+      "title": "Crypto news: Bitcoin falls below $47,000",
+      "publisher": "CryptoTicker"
     },
     {
-      "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
-      "title": "US weekly jobless claims edge up from cyber-attack induced lows",
-      "publisher": "Reuters"
+      "url": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/",
+      "title": "Bitcoin Sinks to $46.5K as US and Israel Strike Iran",
+      "publisher": "Bitcoin.com News"
     },
     {
-      "url": "https://www.cumhuriyet.com.tr/siyaset/spk-2027-yilinda-uygulanacak-yeni-mali-sinirlari-belirledi-2569701",
-      "title": "SPK, 2027 yılında uygulanacak yeni mali sınırları belirledi",
-      "publisher": "Cumhuriyet"
+      "url": "https://www.millinizam.com/ekonomi/spk-2027-kripto-platform-sermaye-320-milyon-lira/54103/",
+      "title": "SPK'nın 2027 kripto sermaye şartı açıklandı",
+      "publisher": "Milli Nizam"
     }
   ],
   "assets": {

@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "2027-01-02",
+  "language": "tr",
+  "title": "2 Ocak 2027, Cumartesi",
+  "publishedAt": "2027-01-02T07:49:17+03:00",
+  "updatedAt": "2027-01-02T07:49:17+03:00",
+  "status": "published",
+  "author": {
+    "name": "Doğukan Doğan",
+    "url": "https://dogukanlive.com/hakkimda"
+  },
+  "market": {
+    "asOf": "2027-01-02T07:48:00+03:00",
+    "coins": {
+      "BTC": {
+        "priceUsd": 47005,
+        "change24h": -4.225598056958399
+      },
+      "ETH": {
+        "priceUsd": 1536.0,
+        "change24h": -3.232268390952714
+      },
+      "SOL": {
+        "priceUsd": 57.7,
+        "change24h": -3.4889035683973653
+      },
+      "BNB": {
+        "priceUsd": 447.45,
+        "change24h": -3.4451117921592167
+      },
+      "XRP": {
+        "priceUsd": 0.721041,
+        "change24h": -2.411019446373962
+      }
+    },
+    "btcDominance": 53.75008425078115,
+    "ethDominance": 10.677270558219805,
+    "totalMarketCapUsd": 1757315337306.7617,
+    "volume24hUsd": 47281798959.657425,
+    "dataSource": "CoinGecko + Alternative.me",
+    "fearGreed": {
+      "value": 12,
+      "label": "Aşırı Korku",
+      "previousValue": 19,
+      "weekAgoValue": 15
+    }
+  },
+  "brief": {
+    "mood": "Riskli",
+    "why": "ABD ve İsrail'in İran'a yeniden başlattığı saldırılar ve İran'ın misillemesi riskli varlıklardan kaçışı tetikledi. Kaldıraçlı alım pozisyonlarının zorla kapatılması da düşüşü derinleştirdi.",
+    "criticalEvents": [
+      {
+        "timeTr": "17:00",
+        "title": "Trump'ın İran saldırıları sonrası basın toplantısı"
+      },
+      {
+        "timeTr": null,
+        "title": "İran'ın BM Güvenlik Konseyi'ni acil toplantı çağrısı"
+      }
+    ],
+    "mainRisk": "Çatışmanın Körfez'deki enerji tesislerine ve Hürmüz Boğazı'na yayılıp petrol fiyatını daha da yükseltmesi."
+  },
+  "sections": {
+    "yesterday": [
+      {
+        "item": "Bitcoin yarın sabah 49.000 doların üzerinde mi",
+        "outcome": "Olmadı: Bitcoin İran saldırılarıyla geriledi ve bu sabah yaklaşık 47.000 dolarda."
+      },
+      {
+        "item": "Fear & Greed endeksi 19'un üzerine çıktı mı",
+        "outcome": "Olmadı: endeks yükselmek yerine 19'dan 12'ye indi, aşırı korku sürüyor."
+      },
+      {
+        "item": "ABD, İran'a yönelik saldırı kararı açıkladı mı",
+        "outcome": "Evet: Trump saldırıları duyurdu, ABD ve İsrail İran'da birçok hedefi vurdu."
+      },
+      {
+        "item": "ABD-Küba hattında yeni bir saldırı ya da askeri karşılık oldu mu",
+        "outcome": "Yeni bir saldırı ya da Küba'dan askeri karşılık bildirilmedi. Havana ciddi bir diyaloğa açık olduğunu söylüyor."
+      }
+    ],
+    "agenda": [
+      {
+        "importance": "kritik",
+        "title": "ABD ve İsrail İran'a yeniden saldırdı",
+        "summary": "Füze, uçak ve İHA saldırılarında dini lider Mücteba Hamaney'in de hedef alındığı bildirildi, akıbeti net değil. Trump operasyonun henüz bitmediğini söyledi.",
+        "source": {
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+          "publisher": "CBS News"
+        }
+      },
+      {
+        "importance": "kritik",
+        "title": "İran misilleme yaptı, Trump enerji tesisleri için uyardı",
+        "summary": "İran füzeyle karşılık verdi. Trump, bölgedeki enerji tesisleri vurulursa İran'ın enerji altyapısını yok edeceği tehdidinde bulundu; bu, petrol ve enflasyon riskini büyütüyor.",
+        "source": {
+          "url": "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/",
+          "title": "Crypto news: Bitcoin falls below $47,000",
+          "publisher": "CryptoTicker"
+        }
+      },
+      {
+        "importance": "onemli",
+        "title": "Kriptoda sert tasfiye dalgası",
+        "summary": "Coinglass verisine göre 24 saatte 465 milyon doları aşan pozisyon zorla kapatıldı, bunun yaklaşık 400 milyon doları yükseliş beklentili işlemlerdi.",
+        "source": {
+          "url": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/",
+          "title": "Bitcoin Sinks to $46.5K as US and Israel Strike Iran",
+          "publisher": "Bitcoin.com News"
+        }
+      }
+    ],
+    "today": [
+      {
+        "timeTr": "17:00",
+        "title": "Trump'ın Mar-a-Lago'daki basın toplantısı"
+      },
+      {
+        "timeTr": null,
+        "title": "BM Güvenlik Konseyi'nin İran'ın acil toplantı talebine yanıtı"
+      },
+      {
+        "timeTr": null,
+        "title": "İran'ın yeni misillemeleri ve Hürmüz Boğazı'ndaki durum"
+      }
+    ],
+    "turkey": {
+      "hasNews": true,
+      "items": [
+        {
+          "title": "SPK'nın 2027 kripto tutarları yürürlüğe girdi",
+          "summary": "1 Ocak itibarıyla kripto platformları için asgari kuruluş sermayesi 320 milyon liraya, saklama kuruluşları için 800 milyon liraya yükseldi.",
+          "source": {
+            "url": "https://www.millinizam.com/ekonomi/spk-2027-kripto-platform-sermaye-320-milyon-lira/54103/",
+            "title": "SPK'nın 2027 kripto sermaye şartı açıklandı",
+            "publisher": "Milli Nizam"
+          }
+        }
+      ]
+    },
+    "risks": [
+      "Yeni saldırı ve misillemeler hafta sonunun sığ piyasasında sert fiyat hareketlerine yol açabilir.",
+      "Petrolde kalıcı yükseliş enflasyon kaygısını artırıp faiz indirimi beklentilerini zayıflatabilir."
+    ]
+  },
+  "followUps": [
+    "Bitcoin yarın sabah 47.000 doların üzerinde mi",
+    "İran, Körfez'deki bir enerji tesisini vurdu mu",
+    "Hamaney'in akıbeti resmi olarak netleşti mi",
+    "Fear & Greed endeksi 12'nin üzerine çıktı mı"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+      "publisher": "CBS News"
+    },
+    {
+      "url": "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/",
+      "title": "Crypto news: Bitcoin falls below $47,000",
+      "publisher": "CryptoTicker"
+    },
+    {
+      "url": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/",
+      "title": "Bitcoin Sinks to $46.5K as US and Israel Strike Iran",
+      "publisher": "Bitcoin.com News"
+    },
+    {
+      "url": "https://www.millinizam.com/ekonomi/spk-2027-kripto-platform-sermaye-320-milyon-lira/54103/",
+      "title": "SPK'nın 2027 kripto sermaye şartı açıklandı",
+      "publisher": "Milli Nizam"
+    }
+  ],
+  "assets": {
+    "cardUrl": null,
+    "audioUrl": null
+  },
+  "disclaimer": "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
